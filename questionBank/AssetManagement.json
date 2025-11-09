@@ -1,0 +1,530 @@
+[
+    {
+        "question": "What is the main Assets folder in a Unity project used for?",
+        "options": [
+            "Storing compiled game builds",
+            "Storing all project assets and source files that Unity imports",
+            "Storing Unity Editor configuration files",
+            "Storing temporary cache data"
+        ],
+        "correctAnswer": "Storing all project assets and source files that Unity imports",
+        "explanation": "The Assets folder is the primary location where all importable assets are stored. Unity automatically detects and imports files placed in this folder."
+    },
+    {
+        "question": "What is the purpose of the .meta file in Unity projects?",
+        "options": [
+            "To store compressed asset data",
+            "To store metadata about assets including import settings",
+            "To store scene configuration",
+            "To store build settings"
+        ],
+        "correctAnswer": "To store metadata about assets including import settings",
+        "explanation": "Each asset has an associated .meta file that contains metadata like import settings and links to other assets. These files should be version controlled."
+    },
+    {
+        "question": "When you import an asset into Unity, where does the processed data get stored?",
+        "options": [
+            "In the Assets folder",
+            "In the Library folder",
+            "In the ProjectSettings folder",
+            "In the Temp folder"
+        ],
+        "correctAnswer": "In the Library folder",
+        "explanation": "Unity imports assets from the Assets folder and stores the processed, platform-specific data in the Library folder. This folder can be safely deleted and regenerated."
+    },
+    {
+        "question": "What is a Prefab in Unity?",
+        "options": [
+            "A temporary placeholder for assets",
+            "A reusable template of a GameObject with components and properties that can be instantiated",
+            "A type of scene file",
+            "A compressed asset format"
+        ],
+        "correctAnswer": "A reusable template of a GameObject with components and properties that can be instantiated",
+        "explanation": "A Prefab is an asset that stores a complete GameObject configuration. You can create instances of it in scenes or at runtime, with changes to the Prefab affecting all instances."
+    },
+    {
+        "question": "How do you create a Prefab in Unity?",
+        "options": [
+            "By selecting File > New Prefab",
+            "By dragging a GameObject from the Scene Hierarchy to the Project folder",
+            "By right-clicking in the Scenes folder",
+            "By importing a 3D model"
+        ],
+        "correctAnswer": "By dragging a GameObject from the Scene Hierarchy to the Project folder",
+        "explanation": "You create a Prefab by dragging a GameObject from the Scene Hierarchy into a folder in the Project window. This creates an asset file that stores the GameObject's configuration."
+    },
+    {
+        "question": "What is the difference between a connected Prefab and an unconnected Prefab instance?",
+        "options": [
+            "Connected instances receive updates from the Prefab asset; unconnected instances do not",
+            "There is no difference",
+            "Connected Prefabs are stored in the Assets folder",
+            "Unconnected Prefabs cannot be edited"
+        ],
+        "correctAnswer": "Connected instances receive updates from the Prefab asset; unconnected instances do not",
+        "explanation": "When you instantiate a Prefab in a scene, the instance remains connected and receives updates when the Prefab asset is modified. Breaking the link creates an unconnected instance."
+    },
+    {
+        "question": "What does the Instantiate() function do in Unity?",
+        "options": [
+            "Loads a scene",
+            "Creates a copy of a GameObject or Prefab at runtime",
+            "Deletes a GameObject",
+            "Saves a scene"
+        ],
+        "correctAnswer": "Creates a copy of a GameObject or Prefab at runtime",
+        "explanation": "Instantiate() creates a new instance of a GameObject or Prefab in the scene at runtime, useful for dynamic object creation like projectiles or enemies."
+    },
+    {
+        "question": "What are the common asset organization structures in Unity?",
+        "options": [
+            "Only one structure is recommended",
+            "By asset type, by feature/role, or mixed approaches",
+            "Only by scene",
+            "By file size"
+        ],
+        "correctAnswer": "By asset type, by feature/role, or mixed approaches",
+        "explanation": "Common structures include organizing by asset type (all models in one folder), by feature (Player folder contains related assets), or a hybrid approach. The choice depends on project needs."
+    },
+    {
+        "question": "What special folders have reserved names in Unity?",
+        "options": [
+            "Scenes, Scripts, Assets",
+            "Resources, Standard Assets, Editor, Gizmos, Plugins",
+            "Only Assets folder",
+            "Models, Textures, Prefabs"
+        ],
+        "correctAnswer": "Resources, Standard Assets, Editor, Gizmos, Plugins",
+        "explanation": "These special folders have reserved names with specific purposes. Resources folder allows loading via Resources.Load(), Editor folder contains editor-only scripts, and others serve specific functions."
+    },
+    {
+        "question": "What is the Resources folder used for?",
+        "options": [
+            "Storing scene files",
+            "For assets that need to be loaded dynamically using Resources.Load() at runtime",
+            "For storing compiled scripts",
+            "For storing editor layouts"
+        ],
+        "correctAnswer": "For assets that need to be loaded dynamically using Resources.Load() at runtime",
+        "explanation": "Assets in the Resources folder can be loaded at runtime using Resources.Load(). Multiple Resources folders can exist in different locations."
+    },
+    {
+        "question": "What file formats does Unity support for 3D models?",
+        "options": [
+            "Only .obj and .fbx",
+            ".fbx, .obj, .dae, .gltf, .glb, and proprietary formats with converters",
+            "Only .blend",
+            ".fbx only"
+        ],
+        "correctAnswer": ".fbx, .obj, .dae, .gltf, .glb, and proprietary formats with converters",
+        "explanation": "Unity supports multiple model formats. FBX is the recommended format. GLTF/GLB are increasingly popular. Proprietary formats like .blend require the software installed or FBX conversion."
+    },
+    {
+        "question": "Why is FBX the recommended model format for Unity?",
+        "options": [
+            "It's the smallest file size",
+            "It's Unity's internal format with broad feature support and compatibility",
+            "It's the only format that supports animation",
+            "It doesn't require import settings"
+        ],
+        "correctAnswer": "It's Unity's internal format with broad feature support and compatibility",
+        "explanation": "FBX is the recommended format because Unity internally uses FBX as its importing chain, providing the best feature support and consistency across platforms."
+    },
+    {
+        "question": "What is a Sprite in Unity?",
+        "options": [
+            "A 3D model",
+            "A 2D image used in 2D games",
+            "An animation clip",
+            "A particle effect"
+        ],
+        "correctAnswer": "A 2D image used in 2D games",
+        "explanation": "Sprites are 2D graphic assets used in 2D games. They are rendered by Sprite Renderer components and can be animated or manipulated."
+    },
+    {
+        "question": "What is the Sprite Editor used for?",
+        "options": [
+            "To write sprite scripts",
+            "To modify sprite properties like slicing, pivots, and borders",
+            "To compile sprites",
+            "To create new sprites"
+        ],
+        "correctAnswer": "To modify sprite properties like slicing, pivots, and borders",
+        "explanation": "The Sprite Editor allows you to slice sprite sheets, define pivot points, set borders for 9-slicing, and adjust other sprite properties."
+    },
+    {
+        "question": "What is 9-slicing used for in sprite graphics?",
+        "options": [
+            "To rotate sprites 9 times",
+            "To reuse a sprite at various sizes while keeping corners unchanged and stretching/tiling sides",
+            "To split sprites into 9 parts",
+            "To apply 9 different filters"
+        ],
+        "correctAnswer": "To reuse a sprite at various sizes while keeping corners unchanged and stretching/tiling sides",
+        "explanation": "9-slicing divides a sprite into 9 sections. Corners stay the same size while edges stretch/tile, allowing UI elements to scale without distortion."
+    },
+    {
+        "question": "What are the main audio file formats that Unity supports?",
+        "options": [
+            ".mp3 only",
+            ".wav, .mp3, .ogg, .aiff, .flac",
+            "Only tracker formats",
+            ".mp3 and .wav only"
+        ],
+        "correctAnswer": ".wav, .mp3, .ogg, .aiff, .flac",
+        "explanation": "Unity supports multiple audio formats including WAV (uncompressed), MP3, OGG (Vorbis), AIFF, and FLAC. It also supports tracker formats like .xm, .mod, .it, .s3m."
+    },
+    {
+        "question": "What are the main audio compression formats in Unity?",
+        "options": [
+            "PCM, Vorbis, MP3, ADPCM",
+            "Only MP3",
+            "Only WAV",
+            "Vorbis only"
+        ],
+        "correctAnswer": "PCM, Vorbis, MP3, ADPCM",
+        "explanation": "Unity uses different compression formats: PCM (uncompressed), Vorbis (compressed), MP3 (compressed), and ADPCM. Choice depends on file size, quality, and platform needs."
+    },
+    {
+        "question": "When should you use PCM audio compression?",
+        "options": [
+            "For all audio files",
+            "For short, frequently-used sounds where CPU handling is important",
+            "Only for music",
+            "For compressed file sizes"
+        ],
+        "correctAnswer": "For short, frequently-used sounds where CPU handling is important",
+        "explanation": "PCM is uncompressed, making it easy for the CPU to handle but larger in file size. It's suitable for short sounds like effects or footsteps."
+    },
+    {
+        "question": "When should you use compressed audio (Vorbis/MP3) in Unity?",
+        "options": [
+            "For all audio",
+            "For long files like background music or dialogue where file size is important",
+            "Only for sound effects",
+            "For real-time audio only"
+        ],
+        "correctAnswer": "For long files like background music or dialogue where file size is important",
+        "explanation": "Compressed formats save space but require CPU decompression. They're ideal for long audio like background music where file size is a concern."
+    },
+    {
+        "question": "What is the texture compression used for in Unity?",
+        "options": [
+            "To make textures load faster",
+            "To reduce memory usage and file size while maintaining reasonable quality",
+            "To improve texture quality",
+            "To change texture colors"
+        ],
+        "correctAnswer": "To reduce memory usage and file size while maintaining reasonable quality",
+        "explanation": "Texture compression reduces memory footprint and file size. Different compression types offer different quality/size tradeoffs and platform support."
+    },
+    {
+        "question": "What does the Max Size import setting do for textures?",
+        "options": [
+            "Sets the display size of the texture",
+            "Limits the maximum imported texture dimensions in pixels",
+            "Sets memory allocation",
+            "Defines compression ratio"
+        ],
+        "correctAnswer": "Limits the maximum imported texture dimensions in pixels",
+        "explanation": "Max Size allows you to downscale textures on import. Unity won't upscale beyond the Max Size, only downscale if needed."
+    },
+    {
+        "question": "What is Crunch compression for textures?",
+        "options": [
+            "A type of color compression",
+            "A lossy compression format on top of DXT/ETC that reduces disk space and download size with fast runtime decompression",
+            "A method to increase texture quality",
+            "A filter for texture editing"
+        ],
+        "correctAnswer": "A lossy compression format on top of DXT/ETC that reduces disk space and download size with fast runtime decompression",
+        "explanation": "Crunch compression provides very small file sizes with fast decompression at runtime, though compression time is longer. Ideal for shipping builds."
+    },
+    {
+        "question": "What is a Scene file in Unity?",
+        "options": [
+            "A temporary file",
+            "An asset file containing GameObjects, lights, cameras, and other scene elements",
+            "A script file",
+            "A configuration file"
+        ],
+        "correctAnswer": "An asset file containing GameObjects, lights, cameras, and other scene elements",
+        "explanation": "A Scene file (.unity) stores all the GameObjects, components, and settings for a particular level or section of the game."
+    },
+    {
+        "question": "How do you load a scene in Unity using code?",
+        "options": [
+            "By using Scene.Load()",
+            "By using SceneManager.LoadScene() with the scene name or build index",
+            "By using GameObject.LoadScene()",
+            "By creating a new scene"
+        ],
+        "correctAnswer": "By using SceneManager.LoadScene() with the scene name or build index",
+        "explanation": "SceneManager.LoadScene() loads a scene by name or build index. By default it uses Single mode which replaces the current scene. Use LoadSceneMode.Additive to keep current scenes."
+    },
+    {
+        "question": "What is the difference between LoadScene and LoadSceneAsync?",
+        "options": [
+            "LoadSceneAsync is faster",
+            "LoadScene loads immediately in the next frame; LoadSceneAsync loads over multiple frames to avoid frame rate drops",
+            "LoadSceneAsync is for mobile only",
+            "There is no difference"
+        ],
+        "correctAnswer": "LoadScene loads immediately in the next frame; LoadSceneAsync loads over multiple frames to avoid frame rate drops",
+        "explanation": "LoadSceneAsync spreads the loading across frames to prevent frame rate stuttering, allowing progress tracking. LoadScene is simpler but can cause frame drops."
+    },
+    {
+        "question": "What are the two LoadSceneMode options?",
+        "options": [
+            "Fast and Slow",
+            "Single (replaces current scene) and Additive (keeps current scene and adds new one)",
+            "Online and Offline",
+            "Compressed and Uncompressed"
+        ],
+        "correctAnswer": "Single (replaces current scene) and Additive (keeps current scene and adds new one)",
+        "explanation": "Single mode unloads the current scene and loads the new one. Additive mode loads the new scene while keeping existing scenes active, useful for persistent UI."
+    },
+    {
+        "question": "What does SceneManager.UnloadScene() do?",
+        "options": [
+            "Loads a scene",
+            "Destroys all GameObjects in a scene and removes it from the SceneManager",
+            "Pauses a scene",
+            "Hides a scene"
+        ],
+        "correctAnswer": "Destroys all GameObjects in a scene and removes it from the SceneManager",
+        "explanation": "UnloadScene removes a scene and destroys all its GameObjects. Note: Assets are not unloaded; use Resources.UnloadUnusedAssets() to free asset memory."
+    },
+    {
+        "question": "What are the default 3D primitive GameObjects that Unity provides?",
+        "options": [
+            "Cube, Sphere, Cylinder, Plane, Capsule, Torus",
+            "Only Cube and Sphere",
+            "Cube, Sphere, Cylinder, Plane, Capsule, Quad",
+            "Only Plane"
+        ],
+        "correctAnswer": "Cube, Sphere, Cylinder, Plane, Capsule, Quad",
+        "explanation": "Unity provides built-in 3D primitives: Cube, Sphere, Cylinder, Plane, Capsule, and Quad. Each comes with a mesh renderer and appropriate collider."
+    },
+    {
+        "question": "What can you use GameObject.CreatePrimitive() for?",
+        "options": [
+            "Creating primitive shapes at runtime",
+            "Only in the editor",
+            "For importing models",
+            "For creating UI elements"
+        ],
+        "correctAnswer": "Creating primitive shapes at runtime",
+        "explanation": "CreatePrimitive() allows you to create geometric shapes (Cube, Sphere, etc.) dynamically during gameplay with mesh renderers and colliders included."
+    },
+    {
+        "question": "What is a Model asset in Unity?",
+        "options": [
+            "A 3D mesh imported from external 3D modeling software",
+            "A script file",
+            "A scene file",
+            "A UI element"
+        ],
+        "correctAnswer": "A 3D mesh imported from external 3D modeling software",
+        "explanation": "Models are 3D geometric meshes imported from files like FBX, OBJ, or other 3D formats. They contain vertex and face data for rendering."
+    },
+    {
+        "question": "What import settings are important to consider for models?",
+        "options": [
+            "Color and brightness only",
+            "Scale, rotation, animation, rigging, normals, and mesh compression",
+            "Only file name",
+            "Only file size"
+        ],
+        "correctAnswer": "Scale, rotation, animation, rigging, normals, and mesh compression",
+        "explanation": "Model import settings control how the 3D data is interpreted: scale factor, rotation, whether animations are imported, skeletal rigging, normal calculation, and mesh optimization."
+    },
+    {
+        "question": "What does the Rig setting in model import control?",
+        "options": [
+            "The color of the model",
+            "How the model's skeleton is interpreted for animation - Generic, Humanoid, or None",
+            "The model's size",
+            "Texture mapping"
+        ],
+        "correctAnswer": "How the model's skeleton is interpreted for animation - Generic, Humanoid, or None",
+        "explanation": "The Rig setting determines animation type: Generic for non-humanoid rigs, Humanoid for biped characters (enables retargeting and IK), or None for static models."
+    },
+    {
+        "question": "What does the Normals import setting do?",
+        "options": [
+            "Controls lighting quality on the model surface",
+            "Changes the model's color",
+            "Determines file size",
+            "Adds transparency"
+        ],
+        "correctAnswer": "Controls lighting quality on the model surface",
+        "explanation": "Normals are calculated or imported to determine how light interacts with the model surface. Options include Import, Calculate, or Import and Calculate."
+    },
+    {
+        "question": "What is the Asset Database in Unity?",
+        "options": [
+            "A backup system",
+            "A system that manages metadata about all assets in the project",
+            "A network database",
+            "A compression system"
+        ],
+        "correctAnswer": "A system that manages metadata about all assets in the project",
+        "explanation": "The Asset Database stores metadata about assets, import settings, and dependencies. It helps Unity track asset relationships and manage imports efficiently."
+    },
+    {
+        "question": "What happens when you rename or move assets using the Project window instead of the file system?",
+        "options": [
+            "The .meta file gets deleted",
+            "Unity automatically updates the .meta file and all references to the asset",
+            "The asset breaks",
+            "Nothing changes"
+        ],
+        "correctAnswer": "Unity automatically updates the .meta file and all references to the asset",
+        "explanation": "Using the Project window's move/rename functions keeps the .meta file synchronized and updates all references in the project, preventing broken links."
+    },
+    {
+        "question": "What is the best practice for asset file format in production?",
+        "options": [
+            "Always use proprietary formats",
+            "Use FBX format whenever possible for models, WAV for audio",
+            "Only use the fastest format",
+            "Format doesn't matter"
+        ],
+        "correctAnswer": "Use FBX format whenever possible for models, WAV for audio",
+        "explanation": "FBX is recommended for models due to its broad support and consistency. WAV or uncompressed formats are recommended as source files before compression for best quality."
+    },
+    {
+        "question": "What is the purpose of the Standard Assets folder?",
+        "options": [
+            "To store all game assets",
+            "To contain pre-made assets and scripts that import with priority",
+            "To store backup files",
+            "To organize scenes"
+        ],
+        "correctAnswer": "To contain pre-made assets and scripts that import with priority",
+        "explanation": "Standard Assets is a special folder (only one allowed at root) containing pre-made assets and scripts. It's imported before other assets."
+    },
+    {
+        "question": "What is the purpose of the Editor folder?",
+        "options": [
+            "To store game scenes",
+            "To contain scripts and assets that only run in the editor, not in builds",
+            "To store build files",
+            "To store player preferences"
+        ],
+        "correctAnswer": "To contain scripts and assets that only run in the editor, not in builds",
+        "explanation": "Editor folders contain editor-only scripts and tools. Content in these folders is not included in game builds, making them ideal for development tools."
+    },
+    {
+        "question": "What is the purpose of the Plugins folder?",
+        "options": [
+            "To store audio files",
+            "To contain native plugins (DLLs, .so files) and third-party libraries",
+            "To store scripts only",
+            "To store scenes"
+        ],
+        "correctAnswer": "To contain native plugins (DLLs, .so files) and third-party libraries",
+        "explanation": "The Plugins folder stores native code plugins and third-party libraries that enhance Unity's functionality or integrate with external systems."
+    },
+    {
+        "question": "What is the purpose of the Gizmos folder?",
+        "options": [
+            "To store 3D models",
+            "To contain images displayed as editor gizmos in the Scene view",
+            "To store scripts",
+            "To store particles"
+        ],
+        "correctAnswer": "To contain images displayed as editor gizmos in the Scene view",
+        "explanation": "Images placed in the Gizmos folder appear as gizmos in the Scene view, useful for editor visualization and debugging tools."
+    },
+    {
+        "question": "What is the Library folder used for?",
+        "options": [
+            "Storing source assets",
+            "Storing processed, platform-specific asset data and cached information",
+            "Storing scripts",
+            "Storing scenes"
+        ],
+        "correctAnswer": "Storing processed, platform-specific asset data and cached information",
+        "explanation": "The Library folder contains platform-specific processed data generated from Assets. It's regenerated when deleted, so it shouldn't be version controlled."
+    },
+    {
+        "question": "What asset types can be bundled together for distribution?",
+        "options": [
+            "Only scenes",
+            "Only scripts",
+            "Asset Bundles allow combining any asset types for targeted distribution",
+            "Only audio"
+        ],
+        "correctAnswer": "Asset Bundles allow combining any asset types for targeted distribution",
+        "explanation": "Asset Bundles are compressed containers of assets that can be downloaded and loaded dynamically, useful for mobile distribution and DLC."
+    },
+    {
+        "question": "What is the benefit of organizing assets into folders by type?",
+        "options": [
+            "No benefit",
+            "Faster loading times",
+            "Easier to find assets by category and manage dependencies",
+            "Reduces file size"
+        ],
+        "correctAnswer": "Easier to find assets by category and manage dependencies",
+        "explanation": "Organizing by type (Models, Textures, Sounds, etc.) makes the project more maintainable and helps visualize asset dependencies."
+    },
+    {
+        "question": "What is the benefit of organizing assets into folders by feature?",
+        "options": [
+            "No benefit",
+            "Easier to identify which assets belong to which game feature",
+            "Faster loading",
+            "Reduces memory"
+        ],
+        "correctAnswer": "Easier to identify which assets belong to which game feature",
+        "explanation": "Feature-based organization (Player folder, Enemy folder, UI folder) groups related assets together, making it easier to manage complete features."
+    },
+    {
+        "question": "What is an Asset Store package?",
+        "options": [
+            "A compressed game build",
+            "A .unitypackage file containing models, scripts, assets, and more for import into projects",
+            "A scene file",
+            "A backup of the project"
+        ],
+        "correctAnswer": "A .unitypackage file containing models, scripts, assets, and more for import into projects",
+        "explanation": "A .unitypackage is a compressed container similar to ZIP that holds project assets, scripts, and settings. It can be imported to extend a project."
+    },
+    {
+        "question": "How do you import a .unitypackage file into your project?",
+        "options": [
+            "By copying it to Assets folder",
+            "By going to Assets > Import Package > Custom Package and selecting the file",
+            "By double-clicking it",
+            "Packages cannot be imported"
+        ],
+        "correctAnswer": "By going to Assets > Import Package > Custom Package and selecting the file",
+        "explanation": "Use the Assets > Import Package menu to import .unitypackage files. This opens a dialog to select which contents to import."
+    },
+    {
+        "question": "What is the purpose of import settings for assets?",
+        "options": [
+            "To delete assets",
+            "To define how Unity processes and converts assets for the target platform",
+            "To encrypt assets",
+            "To backup assets"
+        ],
+        "correctAnswer": "To define how Unity processes and converts assets for the target platform",
+        "explanation": "Import settings control how assets are interpreted and processed by Unity - affecting quality, file size, platform-specific formats, and other parameters."
+    },
+    {
+        "question": "Can you have different import settings for different platforms?",
+        "options": [
+            "No, only one setting per asset",
+            "Yes, you can override import settings per platform",
+            "Only for textures",
+            "Only for audio"
+        ],
+        "correctAnswer": "Yes, you can override import settings per platform",
+        "explanation": "You can set default import settings and then override them per platform (Mobile, Desktop, Console) in the Import Settings panel."
+    }
+]

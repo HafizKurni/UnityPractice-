@@ -1,0 +1,497 @@
+[
+    {
+        "question": "What are the main types of lights in Unity?",
+        "options": [
+            "Only Directional lights",
+            "Directional, Point, Spot, and Area lights",
+            "Only Point lights",
+            "Only Spot lights"
+        ],
+        "correctAnswer": "Directional, Point, Spot, and Area lights",
+        "explanation": "Unity provides four main light types, each serving different purposes: Directional for sunlight, Point for omnidirectional sources, Spot for focused beams, and Area for large surfaces."
+    },
+    {
+        "question": "What is a Directional Light used for?",
+        "options": [
+            "Only outdoor lighting",
+            "Simulating distant light sources like the sun with parallel rays",
+            "Only for small areas",
+            "Interior lighting only"
+        ],
+        "correctAnswer": "Simulating distant light sources like the sun with parallel rays",
+        "explanation": "Directional lights emit parallel rays from an infinite distance, ideal for simulating sunlight or moonlight."
+    },
+    {
+        "question": "What is a Point Light used for?",
+        "options": [
+            "Only directional lighting",
+            "Emitting light in all directions equally from a point in space",
+            "Only outdoor lighting",
+            "Casting shadows only"
+        ],
+        "correctAnswer": "Emitting light in all directions equally from a point in space",
+        "explanation": "Point lights emit light uniformly in all directions, useful for light bulbs, torches, or explosions."
+    },
+    {
+        "question": "What is a Spot Light used for?",
+        "options": [
+            "Only ambient lighting",
+            "Creating a focused beam of light in a specific direction",
+            "Only for shadows",
+            "Entire scene lighting"
+        ],
+        "correctAnswer": "Creating a focused beam of light in a specific direction",
+        "explanation": "Spot lights create cone-shaped beams, ideal for flashlights, stage lights, or street lamps."
+    },
+    {
+        "question": "What is an Area Light used for?",
+        "options": [
+            "Only baked lighting",
+            "Simulating light from a rectangular surface",
+            "Only real-time lighting",
+            "Point lighting only"
+        ],
+        "correctAnswer": "Simulating light from a rectangular surface",
+        "explanation": "Area lights simulate light from a rectangular surface, only available for baked lighting and not real-time."
+    },
+    {
+        "question": "What are the three Light Modes in Unity?",
+        "options": [
+            "Fast, Medium, Slow",
+            "Realtime, Baked, and Mixed",
+            "Manual, Auto, Custom",
+            "Static, Dynamic, Hybrid"
+        ],
+        "correctAnswer": "Realtime, Baked, and Mixed",
+        "explanation": "Realtime lights update every frame, Baked lights are pre-calculated, and Mixed lights combine both approaches."
+    },
+    {
+        "question": "What is a Realtime Light?",
+        "options": [
+            "Pre-calculated light",
+            "A light that updates its illumination every frame at runtime",
+            "Only for static scenes",
+            "Baked into the scene"
+        ],
+        "correctAnswer": "A light that updates its illumination every frame at runtime",
+        "explanation": "Realtime lights calculate lighting dynamically, allowing light sources to move and change color."
+    },
+    {
+        "question": "What is a Baked Light?",
+        "options": [
+            "A light that updates in real-time",
+            "A light whose illumination is pre-calculated and stored in lightmaps",
+            "Only dynamic lights",
+            "Temporary lights"
+        ],
+        "correctAnswer": "A light whose illumination is pre-calculated and stored in lightmaps",
+        "explanation": "Baked lights have their illumination pre-calculated and stored in textures called lightmaps, reducing runtime overhead."
+    },
+    {
+        "question": "What is a Mixed Light?",
+        "options": [
+            "A light that doesn't work",
+            "A hybrid light mode combining baked indirect lighting with real-time direct lighting",
+            "Only for outdoor scenes",
+            "A combination of shadows only"
+        ],
+        "correctAnswer": "A hybrid light mode combining baked indirect lighting with real-time direct lighting",
+        "explanation": "Mixed lights provide a balance between real-time flexibility and baked performance by pre-calculating indirect lighting."
+    },
+    {
+        "question": "What is Global Illumination (GI)?",
+        "options": [
+            "Only direct lighting",
+            "The simulation of light bouncing between surfaces to create realistic indirect lighting",
+            "Only for outdoor scenes",
+            "Shadow mapping"
+        ],
+        "correctAnswer": "The simulation of light bouncing between surfaces to create realistic indirect lighting",
+        "explanation": "GI simulates how light bounces between surfaces, creating more realistic and natural-looking scenes."
+    },
+    {
+        "question": "What is baked Global Illumination?",
+        "options": [
+            "Real-time light bouncing",
+            "Pre-calculated light bouncing stored in lightmaps for static scenes",
+            "Only dynamic lighting",
+            "Shadow rendering"
+        ],
+        "correctAnswer": "Pre-calculated light bouncing stored in lightmaps for static scenes",
+        "explanation": "Baked GI pre-calculates how light bounces, storing results in lightmaps for fast runtime performance."
+    },
+    {
+        "question": "What is real-time Global Illumination?",
+        "options": [
+            "Pre-calculated lighting",
+            "Dynamic light bouncing calculated in real-time as lights change",
+            "Only static scenes",
+            "Lightmap-based"
+        ],
+        "correctAnswer": "Dynamic light bouncing calculated in real-time as lights change",
+        "explanation": "Real-time GI allows light bouncing to update dynamically as light sources move or change."
+    },
+    {
+        "question": "What is a Lightmap?",
+        "options": [
+            "A map in the game world",
+            "A texture storing pre-calculated lighting information for surfaces",
+            "A shadow map",
+            "A normal map"
+        ],
+        "correctAnswer": "A texture storing pre-calculated lighting information for surfaces",
+        "explanation": "Lightmaps are textures that store lighting information, allowing complex lighting to be rendered quickly."
+    },
+    {
+        "question": "What is a Light Probe?",
+        "options": [
+            "A device that measures light",
+            "A spatial sample point storing lighting information for dynamic objects",
+            "Only for baked lighting",
+            "A camera"
+        ],
+        "correctAnswer": "A spatial sample point storing lighting information for dynamic objects",
+        "explanation": "Light probes store lighting information at specific points in the scene, allowing dynamic objects to receive proper lighting."
+    },
+    {
+        "question": "What is a Reflection Probe?",
+        "options": [
+            "Only for reflective materials",
+            "A spatial point that captures cubemap reflections of the surrounding environment",
+            "A shadow casting device",
+            "Only for water"
+        ],
+        "correctAnswer": "A spatial point that captures cubemap reflections of the surrounding environment",
+        "explanation": "Reflection probes capture the scene's environment into cubemaps, allowing reflective surfaces to show accurate reflections."
+    },
+    {
+        "question": "What does the Intensity property of a light control?",
+        "options": [
+            "The color of light",
+            "The brightness or power of the light",
+            "The range of light",
+            "The shadow quality"
+        ],
+        "correctAnswer": "The brightness or power of the light",
+        "explanation": "Intensity controls how bright a light is; higher values make the light brighter."
+    },
+    {
+        "question": "What does the Range property of a light control?",
+        "options": [
+            "How bright the light is",
+            "The maximum distance the light can reach",
+            "The color of light",
+            "Shadow quality"
+        ],
+        "correctAnswer": "The maximum distance the light can reach",
+        "explanation": "Range determines how far a light's illumination extends from its position."
+    },
+    {
+        "question": "What does the Color property of a light control?",
+        "options": [
+            "Only brightness",
+            "The color/wavelength of the light being emitted",
+            "Shadow darkness",
+            "Reflection quality"
+        ],
+        "correctAnswer": "The color/wavelength of the light being emitted",
+        "explanation": "Color determines what color of light is emitted, affecting the overall mood and appearance."
+    },
+    {
+        "question": "What is a Spot Angle in a Spot Light?",
+        "options": [
+            "The light's direction",
+            "The cone angle within which light is emitted",
+            "The rotation speed",
+            "Shadow softness"
+        ],
+        "correctAnswer": "The cone angle within which light is emitted",
+        "explanation": "Spot Angle controls the width of the light cone; smaller values create tighter beams."
+    },
+    {
+        "question": "What is shadow mapping?",
+        "options": [
+            "Only for baked lighting",
+            "A technique storing depth information to determine which surfaces are in shadow",
+            "Only for real-time lights",
+            "Reflection mapping"
+        ],
+        "correctAnswer": "A technique storing depth information to determine which surfaces are in shadow",
+        "explanation": "Shadow mapping renders the scene from the light's perspective to determine shadow positions."
+    },
+    {
+        "question": "What does the Shadow Type property control on a light?",
+        "options": [
+            "Light intensity",
+            "Whether and how shadows are cast: No Shadows, Hard Shadows, or Soft Shadows",
+            "Light color",
+            "Light range"
+        ],
+        "correctAnswer": "Whether and how shadows are cast: No Shadows, Hard Shadows, or Soft Shadows",
+        "explanation": "Shadow Type determines if a light casts shadows and whether edges are hard or soft."
+    },
+    {
+        "question": "What are Ambient Lights?",
+        "options": [
+            "Only outdoor lighting",
+            "Uniform background lighting that illuminates all surfaces equally",
+            "Only real-time lights",
+            "Spot lights"
+        ],
+        "correctAnswer": "Uniform background lighting that illuminates all surfaces equally",
+        "explanation": "Ambient lighting provides general illumination from all directions without direction or shadows."
+    },
+    {
+        "question": "What is a Cookie in lighting?",
+        "options": [
+            "A food item",
+            "A texture that modulates light, creating patterns like window shadows",
+            "A baking option",
+            "A reflection map"
+        ],
+        "correctAnswer": "A texture that modulates light, creating patterns like window shadows",
+        "explanation": "Cookies are textures applied to lights to create effects like shadows cast through windows or screens."
+    },
+    {
+        "question": "What does Bounce Intensity control?",
+        "options": [
+            "Shadow intensity",
+            "The strength of indirect light bouncing in baked GI",
+            "Direct light strength",
+            "Reflection strength"
+        ],
+        "correctAnswer": "The strength of indirect light bouncing in baked GI",
+        "explanation": "Bounce Intensity determines how strong the indirect lighting contribution is in baked global illumination."
+    },
+    {
+        "question": "What is Emission in materials?",
+        "options": [
+            "A texture property",
+            "The ability for a surface to emit light itself",
+            "Only for lighting",
+            "A shader feature"
+        ],
+        "correctAnswer": "The ability for a surface to emit light itself",
+        "explanation": "Emission allows materials to emit light independently, useful for glowing surfaces or light sources."
+    },
+    {
+        "question": "What is a Normal Map used for?",
+        "options": [
+            "Only for lighting",
+            "Storing surface normal information to add surface detail to lighting calculations",
+            "Shadow mapping",
+            "Color information"
+        ],
+        "correctAnswer": "Storing surface normal information to add surface detail to lighting calculations",
+        "explanation": "Normal maps fake surface detail in lighting without adding geometry, creating depth through surface detail."
+    },
+    {
+        "question": "What is Parallax Occlusion Mapping (POM)?",
+        "options": [
+            "Shadow mapping technique",
+            "An advanced technique using heightmaps to create depth illusion in surfaces",
+            "Only for baked lighting",
+            "A reflection technique"
+        ],
+        "correctAnswer": "An advanced technique using heightmaps to create depth illusion in surfaces",
+        "explanation": "POM uses heightmaps to shift texture coordinates, creating a depth effect that responds to viewing angle."
+    },
+    {
+        "question": "What is metallic material property?",
+        "options": [
+            "Only a color",
+            "Controls how reflective/metallic a surface appears",
+            "Brightness setting",
+            "Surface color"
+        ],
+        "correctAnswer": "Controls how reflective/metallic a surface appears",
+        "explanation": "Metallic property makes surfaces reflective like metal; 0 = non-reflective, 1 = fully reflective."
+    },
+    {
+        "question": "What is Roughness material property?",
+        "options": [
+            "Surface texture",
+            "Controls surface smoothness and reflection clarity",
+            "Light intensity",
+            "Shadow strength"
+        ],
+        "correctAnswer": "Controls surface smoothness and reflection clarity",
+        "explanation": "Roughness determines surface smoothness; rough surfaces scatter light, smooth surfaces reflect clearly."
+    },
+    {
+        "question": "What is Specular highlighting?",
+        "options": [
+            "Only for baked lighting",
+            "Bright reflections on shiny surfaces from direct light sources",
+            "Ambient lighting",
+            "Shadow effect"
+        ],
+        "correctAnswer": "Bright reflections on shiny surfaces from direct light sources",
+        "explanation": "Specular highlights are the bright spots on shiny surfaces where light is directly reflected toward the camera."
+    },
+    {
+        "question": "What is Fresnel effect in lighting?",
+        "options": [
+            "Light bouncing",
+            "The phenomenon where surfaces become more reflective at grazing angles",
+            "Only for water",
+            "Shadow effect"
+        ],
+        "correctAnswer": "The phenomenon where surfaces become more reflective at grazing angles",
+        "explanation": "Fresnel effect makes surfaces more reflective when viewed at steep angles, common on water and glass."
+    },
+    {
+        "question": "What does Occlusion Culling do?",
+        "options": [
+            "Removes lights",
+            "Prevents rendering of objects hidden behind other geometry",
+            "Bakes lighting",
+            "Applies shadows"
+        ],
+        "correctAnswer": "Prevents rendering of objects hidden behind other geometry",
+        "explanation": "Occlusion culling improves performance by not rendering objects completely hidden from view."
+    },
+    {
+        "question": "What is an HDRI in lighting?",
+        "options": [
+            "A type of light",
+            "A High Dynamic Range Image providing realistic environment lighting",
+            "Only for baked lighting",
+            "A shadow technique"
+        ],
+        "correctAnswer": "A High Dynamic Range Image providing realistic environment lighting",
+        "explanation": "HDRIs are 360° images providing realistic lighting from the environment, often used for realistic reflections."
+    },
+    {
+        "question": "What is Skybox?",
+        "options": [
+            "Only clouds",
+            "A background texture mapping environment and providing ambient lighting",
+            "Only for outdoor scenes",
+            "A reflection technique"
+        ],
+        "correctAnswer": "A background texture mapping environment and providing ambient lighting",
+        "explanation": "Skybox is the background environment texture that also contributes to ambient lighting."
+    },
+    {
+        "question": "What does the Bounce Count property affect?",
+        "options": [
+            "Light intensity",
+            "How many times light bounces in baked GI calculations",
+            "Shadow quality",
+            "Reflection quality"
+        ],
+        "correctAnswer": "How many times light bounces in baked GI calculations",
+        "explanation": "Bounce Count determines realism; more bounces create more realistic indirect lighting but take longer to bake."
+    },
+    {
+        "question": "What is the Light Explorer window used for?",
+        "options": [
+            "Exploring game worlds",
+            "Managing and viewing all lights in the scene",
+            "Finding shadows",
+            "Editing materials"
+        ],
+        "correctAnswer": "Managing and viewing all lights in the scene",
+        "explanation": "Light Explorer displays all lights in the scene showing their properties, modes, and impact."
+    },
+    {
+        "question": "What is PCF (Percentage Closer Filtering)?",
+        "options": [
+            "A lighting mode",
+            "A technique for creating soft shadows by sampling multiple shadow map pixels",
+            "Only for baked lighting",
+            "Reflection filtering"
+        ],
+        "correctAnswer": "A technique for creating soft shadows by sampling multiple shadow map pixels",
+        "explanation": "PCF improves shadow quality by averaging multiple shadow map samples, creating softer edges."
+    },
+    {
+        "question": "What is Screen Space Ambient Occlusion (SSAO)?",
+        "options": [
+            "Only for baked lighting",
+            "A technique darkening crevices and corners based on screen-space depth",
+            "A reflection technique",
+            "Shadow mapping"
+        ],
+        "correctAnswer": "A technique darkening crevices and corners based on screen-space depth",
+        "explanation": "SSAO darkens areas where light would naturally be blocked, adding depth and realism without baking."
+    },
+    {
+        "question": "What is Dynamic Batching in relation to lighting?",
+        "options": [
+            "Baking lights",
+            "Combining static objects for performance; static objects with lit materials batch differently",
+            "Shadow quality",
+            "Reflection rendering"
+        ],
+        "correctAnswer": "Combining static objects for performance; static objects with lit materials batch differently",
+        "explanation": "Dynamic batching combines objects for performance, but static objects used for baked GI can't be batched."
+    },
+    {
+        "question": "What is Light Probes' main benefit?",
+        "options": [
+            "Only for baked lighting",
+            "Allowing dynamic objects to receive proper baked lighting from static probes",
+            "Removing shadows",
+            "Increasing frame rate"
+        ],
+        "correctAnswer": "Allowing dynamic objects to receive proper baked lighting from static probes",
+        "explanation": "Light probes sample baked lighting at specific positions so moving objects get appropriate lighting."
+    },
+    {
+        "question": "What should UV mapping on meshes support for baked lighting?",
+        "options": [
+            "Only UV1",
+            "UV2 (second UV channel) for non-overlapping lightmap coordinates",
+            "Only standard UVs",
+            "No special requirements"
+        ],
+        "correctAnswer": "UV2 (second UV channel) for non-overlapping lightmap coordinates",
+        "explanation": "Lightmaps require a second UV channel with non-overlapping coordinates for proper texture assignment."
+    },
+    {
+        "question": "What is Lightmap Padding?",
+        "options": [
+            "Only a visual option",
+            "Space between lightmap islands preventing texture bleeding",
+            "Light intensity",
+            "Shadow softness"
+        ],
+        "correctAnswer": "Space between lightmap islands preventing texture bleeding",
+        "explanation": "Padding ensures adjacent lightmap islands don't bleed into each other, maintaining quality."
+    },
+    {
+        "question": "What is the purpose of Light Mode settings in rendering?",
+        "options": [
+            "Only visual appearance",
+            "Controlling when and how lights contribute to rendering (real-time or baked)",
+            "Shadow quality",
+            "Reflection rendering"
+        ],
+        "correctAnswer": "Controlling when and how lights contribute to rendering (real-time or baked)",
+        "explanation": "Light modes determine whether lights are calculated at runtime or pre-baked for performance."
+    },
+    {
+        "question": "What is shadow acne?",
+        "options": [
+            "Visual defects from poor shadow filtering",
+            "A problem where surfaces incorrectly shadow themselves from precision errors",
+            "Only for soft shadows",
+            "Light bleeding"
+        ],
+        "correctAnswer": "A problem where surfaces incorrectly shadow themselves from precision errors",
+        "explanation": "Shadow acne appears as flickering shadows on surfaces due to depth precision errors, fixed with shadow bias."
+    },
+    {
+        "question": "What is Peter Panning in shadows?",
+        "options": [
+            "A shadow technique",
+            "Light bleeding where objects appear to float due to incorrect shadows",
+            "Only real-time shadows",
+            "Soft shadow effect"
+        ],
+        "correctAnswer": "Light bleeding where objects appear to float due to incorrect shadows",
+        "explanation": "Peter Panning occurs when shadow bias is too large, making objects appear to levitate."
+    }
+]

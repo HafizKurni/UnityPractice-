@@ -1,0 +1,508 @@
+[
+    {
+        "question": "What is the Canvas in Unity UI?",
+        "options": [
+            "Only for 2D games",
+            "The container where all UI elements are drawn and displayed",
+            "A rendering plane",
+            "An art tool"
+        ],
+        "correctAnswer": "The container where all UI elements are drawn and displayed",
+        "explanation": "Canvas is the root container for all UI elements; it determines how and where UI is rendered."
+    },
+    {
+        "question": "What are the three Canvas Render Modes?",
+        "options": [
+            "Only Screen Space",
+            "Screen Space Camera, Screen Space Overlay, and World Space",
+            "Only World Space",
+            "Overlay only"
+        ],
+        "correctAnswer": "Screen Space Camera, Screen Space Overlay, and World Space",
+        "explanation": "Different render modes determine how UI is positioned relative to camera and world."
+    },
+    {
+        "question": "What is Screen Space - Overlay render mode?",
+        "options": [
+            "Only for 3D",
+            "UI rendered on top of everything, independent of camera position",
+            "Only for menus",
+            "Behind world objects"
+        ],
+        "correctAnswer": "UI rendered on top of everything, independent of camera position",
+        "explanation": "Screen Space Overlay is perfect for HUDs, menus, and UI that should always appear on screen."
+    },
+    {
+        "question": "What is Screen Space - Camera render mode?",
+        "options": [
+            "Only for world UI",
+            "UI rendered on top of world, positioned relative to a camera",
+            "Only for fixed UI",
+            "World-anchored UI"
+        ],
+        "correctAnswer": "UI rendered on top of world, positioned relative to a camera",
+        "explanation": "Screen Space Camera allows camera effects like zoom to affect UI scale."
+    },
+    {
+        "question": "What is World Space render mode?",
+        "options": [
+            "Only for menus",
+            "UI rendered as if it were 3D geometry in the world space",
+            "Only for overlays",
+            "Camera-independent"
+        ],
+        "correctAnswer": "UI rendered as if it were 3D geometry in the world space",
+        "explanation": "World Space UI appears within the 3D world, useful for in-world panels and signs."
+    },
+    {
+        "question": "What is the Event System in UI?",
+        "options": [
+            "Only for physics",
+            "A system handling input and distributing UI events to interactive elements",
+            "Only for keyboard",
+            "A messaging system"
+        ],
+        "correctAnswer": "A system handling input and distributing UI events to interactive elements",
+        "explanation": "Event System processes input (mouse, touch, keyboard) and sends events to UI components."
+    },
+    {
+        "question": "What is RectTransform?",
+        "options": [
+            "Only 2D positioning",
+            "A transform component for UI elements defining position, size, and anchors",
+            "Only for rectangles",
+            "A layout tool"
+        ],
+        "correctAnswer": "A transform component for UI elements defining position, size, and anchors",
+        "explanation": "RectTransform replaces Transform for UI, providing rectangle-based positioning."
+    },
+    {
+        "question": "What are Anchors in UI?",
+        "options": [
+            "Only for positioning",
+            "Reference points on the parent that UI elements attach to for responsive design",
+            "Only for alignment",
+            "Link points"
+        ],
+        "correctAnswer": "Reference points on the parent that UI elements attach to for responsive design",
+        "explanation": "Anchors enable responsive UI by tying elements to parent edges or center."
+    },
+    {
+        "question": "What is Canvas Scaler?",
+        "options": [
+            "Only for resizing",
+            "A component scaling the entire UI based on screen size and resolution",
+            "Only for zoom",
+            "A layout component"
+        ],
+        "correctAnswer": "A component scaling the entire UI based on screen size and resolution",
+        "explanation": "Canvas Scaler ensures UI scales proportionally across different screen sizes."
+    },
+    {
+        "question": "What does 'Scale With Screen Size' do?",
+        "options": [
+            "Only stretches UI",
+            "Scales the entire canvas based on resolution relative to a reference resolution",
+            "Only for mobile",
+            "Maintains fixed size"
+        ],
+        "correctAnswer": "Scales the entire canvas based on resolution relative to a reference resolution",
+        "explanation": "This mode scales UI uniformly so it appears proportionally the same across devices."
+    },
+    {
+        "question": "What are Layout Groups?",
+        "options": [
+            "Only organization tools",
+            "Components automatically positioning and sizing child UI elements",
+            "Only for arrangement",
+            "Visual containers"
+        ],
+        "correctAnswer": "Components automatically positioning and sizing child UI elements",
+        "explanation": "Layout Groups (Horizontal, Vertical, Grid) automatically arrange children, saving manual work."
+    },
+    {
+        "question": "What is a Horizontal Layout Group?",
+        "options": [
+            "Only vertical arrangement",
+            "Automatically arranges child elements in a horizontal row",
+            "Only for single rows",
+            "Vertical stacking"
+        ],
+        "correctAnswer": "Automatically arranges child elements in a horizontal row",
+        "explanation": "Horizontal Layout Group arranges buttons/elements left-to-right automatically."
+    },
+    {
+        "question": "What is a Vertical Layout Group?",
+        "options": [
+            "Only horizontal arrangement",
+            "Automatically arranges child elements in a vertical column",
+            "Only for single columns",
+            "Horizontal stacking"
+        ],
+        "correctAnswer": "Automatically arranges child elements in a vertical column",
+        "explanation": "Vertical Layout Group arranges buttons/elements top-to-bottom automatically."
+    },
+    {
+        "question": "What is a Grid Layout Group?",
+        "options": [
+            "Only rows",
+            "Automatically arranges child elements in a grid pattern",
+            "Only columns",
+            "Only for tables"
+        ],
+        "correctAnswer": "Automatically arranges child elements in a grid pattern",
+        "explanation": "Grid Layout Group creates rows and columns of elements automatically."
+    },
+    {
+        "question": "What is Content Size Fitter?",
+        "options": [
+            "Only for containers",
+            "A component automatically sizing an element based on its content",
+            "Only for text",
+            "A layout helper"
+        ],
+        "correctAnswer": "A component automatically sizing an element based on its content",
+        "explanation": "Content Size Fitter makes UI elements grow/shrink based on content, useful for dynamic menus."
+    },
+    {
+        "question": "What is a Button component?",
+        "options": [
+            "Only visual",
+            "An interactive UI element that responds to clicks and pointer events",
+            "Only for actions",
+            "A visual element"
+        ],
+        "correctAnswer": "An interactive UI element that responds to clicks and pointer events",
+        "explanation": "Buttons are clickable UI elements that trigger callbacks on user interaction."
+    },
+    {
+        "question": "What are Button states?",
+        "options": [
+            "Only visual states",
+            "Normal, Highlighted, Pressed, and Disabled states with visual/audio feedback",
+            "Only two states",
+            "Just enabled/disabled"
+        ],
+        "correctAnswer": "Normal, Highlighted, Pressed, and Disabled states with visual/audio feedback",
+        "explanation": "Button states provide visual feedback for user interaction and availability."
+    },
+    {
+        "question": "What is a Toggle component?",
+        "options": [
+            "Only switches",
+            "A checkbox UI element for on/off selection with visual feedback",
+            "Only for boolean values",
+            "A button variant"
+        ],
+        "correctAnswer": "A checkbox UI element for on/off selection with visual feedback",
+        "explanation": "Toggles let users select or deselect options with visual indication of state."
+    },
+    {
+        "question": "What is a Slider component?",
+        "options": [
+            "Only for animation",
+            "An interactive element for selecting values within a range",
+            "Only for audio",
+            "A scrolling tool"
+        ],
+        "correctAnswer": "An interactive element for selecting values within a range",
+        "explanation": "Sliders allow players to adjust values like volume or sensitivity visually."
+    },
+    {
+        "question": "What is a Scrollbar component?",
+        "options": [
+            "Only for navigation",
+            "A UI element allowing users to scroll content that exceeds the visible area",
+            "Only for lists",
+            "A navigation tool"
+        ],
+        "correctAnswer": "A UI element allowing users to scroll content that exceeds the visible area",
+        "explanation": "Scrollbars let users navigate large content areas that don't fit on screen."
+    },
+    {
+        "question": "What is a Scroll Rect component?",
+        "options": [
+            "Only for individual scrollbars",
+            "A container enabling scrolling of child content that exceeds visible bounds",
+            "Only for lists",
+            "A viewport"
+        ],
+        "correctAnswer": "A container enabling scrolling of child content that exceeds visible bounds",
+        "explanation": "Scroll Rect creates scrollable areas for menus, inventories, and chat."
+    },
+    {
+        "question": "What is an Input Field component?",
+        "options": [
+            "Only for text display",
+            "An interactive element allowing players to type text input",
+            "Only for passwords",
+            "A text label"
+        ],
+        "correctAnswer": "An interactive element allowing players to type text input",
+        "explanation": "Input Fields enable player input for names, chat, or search functionality."
+    },
+    {
+        "question": "What is a Dropdown component?",
+        "options": [
+            "Only for lists",
+            "A UI element presenting multiple options that expand when clicked",
+            "Only for selection",
+            "A menu system"
+        ],
+        "correctAnswer": "A UI element presenting multiple options that expand when clicked",
+        "explanation": "Dropdowns save space by hiding options until clicked, then expanding to show choices."
+    },
+    {
+        "question": "What is a Text component?",
+        "options": [
+            "Only for display",
+            "A UI element displaying text with customizable font, size, and styling",
+            "Only for labels",
+            "A text input"
+        ],
+        "correctAnswer": "A UI element displaying text with customizable font, size, and styling",
+        "explanation": "Text components display information like scores, descriptions, and labels."
+    },
+    {
+        "question": "What is the TextMesh Pro component?",
+        "options": [
+            "Only for 3D text",
+            "An advanced text rendering system with superior visuals and performance",
+            "Only for decorative text",
+            "A font tool"
+        ],
+        "correctAnswer": "An advanced text rendering system with superior visuals and performance",
+        "explanation": "TextMesh Pro offers better text rendering quality, effects, and performance than Text."
+    },
+    {
+        "question": "What is an Image component?",
+        "options": [
+            "Only for pictures",
+            "A UI element displaying sprites or textures with customizable color and size",
+            "Only for backgrounds",
+            "A texture display"
+        ],
+        "correctAnswer": "A UI element displaying sprites or textures with customizable color and size",
+        "explanation": "Image components display sprites for icons, buttons, and decorative elements."
+    },
+    {
+        "question": "What is a RawImage component?",
+        "options": [
+            "Only for textures",
+            "A UI element displaying raw textures without sprite optimization",
+            "Only for unprocessed images",
+            "A display element"
+        ],
+        "correctAnswer": "A UI element displaying raw textures without sprite optimization",
+        "explanation": "RawImage is useful for dynamically generated or streaming content."
+    },
+    {
+        "question": "What is a Panel component?",
+        "options": [
+            "Only visual",
+            "A container UI element used to group and organize other UI elements",
+            "Only for backgrounds",
+            "An organizational tool"
+        ],
+        "correctAnswer": "A container UI element used to group and organize other UI elements",
+        "explanation": "Panels serve as containers, often with backgrounds to organize related UI elements."
+    },
+    {
+        "question": "What is a Canvas Group component?",
+        "options": [
+            "Only for grouping",
+            "A component controlling alpha, interactability, and blocking raycasts for child elements",
+            "Only for visibility",
+            "A layout organizer"
+        ],
+        "correctAnswer": "A component controlling alpha, interactability, and blocking raycasts for child elements",
+        "explanation": "Canvas Group enables fading entire UI groups and disabling interaction at once."
+    },
+    {
+        "question": "What does blocksRaycasts do?",
+        "options": [
+            "Only for physics",
+            "Controls whether a UI element blocks raycasts from hitting elements behind it",
+            "Only for input",
+            "A visibility setting"
+        ],
+        "correctAnswer": "Controls whether a UI element blocks raycasts from hitting elements behind it",
+        "explanation": "blocksRaycasts prevents clicking through UI panels to elements behind them."
+    },
+    {
+        "question": "What is raycast targeting?",
+        "options": [
+            "Only for graphics",
+            "The process of determining which UI element the cursor is over for interaction",
+            "Only for input",
+            "A rendering technique"
+        ],
+        "correctAnswer": "The process of determining which UI element the cursor is over for interaction",
+        "explanation": "Raycast targeting determines which UI element receives input based on pointer position."
+    },
+    {
+        "question": "What are UI Events?",
+        "options": [
+            "Only game events",
+            "Callbacks triggered by user interaction like clicks, submissions, and value changes",
+            "Only for buttons",
+            "Input events"
+        ],
+        "correctAnswer": "Callbacks triggered by user interaction like clicks, submissions, and value changes",
+        "explanation": "UI Events let you respond to player interactions through OnClick, OnValueChanged, etc."
+    },
+    {
+        "question": "What is the OnClick event?",
+        "options": [
+            "Only for buttons",
+            "An event triggered when a button or clickable UI element is clicked",
+            "Only for selection",
+            "A pointer event"
+        ],
+        "correctAnswer": "An event triggered when a button or clickable UI element is clicked",
+        "explanation": "OnClick executes code when players click UI elements like buttons."
+    },
+    {
+        "question": "What is OnValueChanged event?",
+        "options": [
+            "Only for specific components",
+            "An event triggered when a UI element's value changes (Toggle, Slider, Input)",
+            "Only for sliders",
+            "A state event"
+        ],
+        "correctAnswer": "An event triggered when a UI element's value changes (Toggle, Slider, Input)",
+        "explanation": "OnValueChanged lets you respond to player adjustments of sliders, toggles, and inputs."
+    },
+    {
+        "question": "What is OnSubmit event?",
+        "options": [
+            "Only for forms",
+            "An event triggered when a player submits input like pressing Enter in an Input Field",
+            "Only for buttons",
+            "A keyboard event"
+        ],
+        "correctAnswer": "An event triggered when a player submits input like pressing Enter in an Input Field",
+        "explanation": "OnSubmit executes code when players press Enter in input fields or activate fields."
+    },
+    {
+        "question": "What is UI animation?",
+        "options": [
+            "Only visual motion",
+            "Animating UI elements' position, scale, rotation, and opacity for visual polish",
+            "Only for effects",
+            "Sprite animation"
+        ],
+        "correctAnswer": "Animating UI elements' position, scale, rotation, and opacity for visual polish",
+        "explanation": "UI animation adds polish through transitions, fades, and movement."
+    },
+    {
+        "question": "What are preferred dimensions in UI layout?",
+        "options": [
+            "Only for sizing",
+            "The calculated size UI elements want to be based on content and layout settings",
+            "Only for containers",
+            "Display size"
+        ],
+        "correctAnswer": "The calculated size UI elements want to be based on content and layout settings",
+        "explanation": "Preferred dimensions ensure UI elements size themselves appropriately based on content."
+    },
+    {
+        "question": "What is UI docking?",
+        "options": [
+            "Only positioning",
+            "Using anchors to attach UI elements to canvas edges for responsive sizing",
+            "Only for alignment",
+            "A placement tool"
+        ],
+        "correctAnswer": "Using anchors to attach UI elements to canvas edges for responsive sizing",
+        "explanation": "Docking with anchors keeps UI elements relative to screen edges on different devices."
+    },
+    {
+        "question": "What is safe area in mobile UI?",
+        "options": [
+            "Only for safety",
+            "The screen area not covered by notches or rounded corners where UI should appear",
+            "Only for phones",
+            "A design guideline"
+        ],
+        "correctAnswer": "The screen area not covered by notches or rounded corners where UI should appear",
+        "explanation": "Safe Area ensures UI is visible on phones with notches by restricting the canvas area."
+    },
+    {
+        "question": "What is UI performance optimization?",
+        "options": [
+            "Only for large projects",
+            "Minimizing canvas rebuilds, draw calls, and reducing raycast overhead",
+            "Only graphics optimization",
+            "Loading optimization"
+        ],
+        "correctAnswer": "Minimizing canvas rebuilds, draw calls, and reducing raycast overhead",
+        "explanation": "UI optimization involves batching, separating static/dynamic canvases, and efficient layout."
+    },
+    {
+        "question": "What is canvas batching?",
+        "options": [
+            "Only organizing elements",
+            "Combining UI draws into single batches to reduce draw calls",
+            "Only for performance",
+            "A rendering technique"
+        ],
+        "correctAnswer": "Combining UI draws into single batches to reduce draw calls",
+        "explanation": "Batching reduces draw calls by rendering multiple UI elements in one operation."
+    },
+    {
+        "question": "What is UI responsive design?",
+        "options": [
+            "Only for web",
+            "Designing UI that automatically adjusts layout and size for different screen resolutions",
+            "Only for mobile",
+            "Adaptive UI"
+        ],
+        "correctAnswer": "Designing UI that automatically adjusts layout and size for different screen resolutions",
+        "explanation": "Responsive design uses anchors, layout groups, and scalers to work across devices."
+    },
+    {
+        "question": "What is a HUD (Heads-Up Display)?",
+        "options": [
+            "Only for 3D games",
+            "Overlay UI elements like health bars, score, and mini-map shown during gameplay",
+            "Only for first-person games",
+            "A display device"
+        ],
+        "correctAnswer": "Overlay UI elements like health bars, score, and mini-map shown during gameplay",
+        "explanation": "HUD elements provide information without pausing, using Screen Space Overlay typically."
+    },
+    {
+        "question": "What is UI state management?",
+        "options": [
+            "Only for buttons",
+            "Managing when UI elements are visible, enabled, or interactive based on game state",
+            "Only for menus",
+            "An organization system"
+        ],
+        "correctAnswer": "Managing when UI elements are visible, enabled, or interactive based on game state",
+        "explanation": "State management shows/hides UI appropriately (inventory in pause, HUD in gameplay)."
+    },
+    {
+        "question": "What is UI navigation?",
+        "options": [
+            "Only for menus",
+            "Allowing players to navigate between UI elements using keyboard/gamepad",
+            "Only for buttons",
+            "Moving through menus"
+        ],
+        "correctAnswer": "Allowing players to navigate between UI elements using keyboard/gamepad",
+        "explanation": "Navigation supports Tab, arrow keys, and gamepad for accessibility and console support."
+    },
+    {
+        "question": "What is UI feedback?",
+        "options": [
+            "Only visual",
+            "Audio and visual responses to player interaction (sounds, animations, color changes)",
+            "Only for buttons",
+            "User input"
+        ],
+        "correctAnswer": "Audio and visual responses to player interaction (sounds, animations, color changes)",
+        "explanation": "Feedback confirms actions through click sounds, button highlights, and animations."
+    }
+]

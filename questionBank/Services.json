@@ -1,0 +1,497 @@
+[
+    {
+        "question": "What are Unity Gaming Services (UGS)?",
+        "options": [
+            "Only for large games",
+            "A suite of cloud-based services for multiplayer, analytics, monetization, and player management",
+            "Only for mobile games",
+            "A payment system"
+        ],
+        "correctAnswer": "A suite of cloud-based services for multiplayer, analytics, monetization, and player management",
+        "explanation": "UGS provides backends services for multiplayer, authentication, cloud save, ads, and analytics without building servers."
+    },
+    {
+        "question": "What is Unity Authentication?",
+        "options": [
+            "Only for passwords",
+            "A service providing unique player identification and sign-in capabilities",
+            "Only for accounts",
+            "A security system"
+        ],
+        "correctAnswer": "A service providing unique player identification and sign-in capabilities",
+        "explanation": "Authentication creates unique player IDs for accessing other UGS services and tracking individual players."
+    },
+    {
+        "question": "What is anonymous authentication?",
+        "options": [
+            "No authentication",
+            "Creating a unique player ID automatically without requiring login",
+            "Only for testing",
+            "A temporary account"
+        ],
+        "correctAnswer": "Creating a unique player ID automatically without requiring login",
+        "explanation": "Anonymous auth provides immediate player IDs without friction, allowing instant game access."
+    },
+    {
+        "question": "What is Cloud Save?",
+        "options": [
+            "Only for backups",
+            "A service storing player data in the cloud with different access levels",
+            "Only for game saves",
+            "A local storage"
+        ],
+        "correctAnswer": "A service storing player data in the cloud with different access levels",
+        "explanation": "Cloud Save enables persistent player data storage with privacy controls and cross-device access."
+    },
+    {
+        "question": "What are Access Classes in Cloud Save?",
+        "options": [
+            "Only for players",
+            "Default, Public, and Protected; controlling who can read and write data",
+            "Only for servers",
+            "Security levels"
+        ],
+        "correctAnswer": "Default, Public, and Protected; controlling who can read and write data",
+        "explanation": "Access Classes manage data visibility and modification permissions for different use cases."
+    },
+    {
+        "question": "What is the Default Access Class?",
+        "options": [
+            "Public data",
+            "Data readable and writable only by the player who owns it",
+            "Only for profiles",
+            "Server-only data"
+        ],
+        "correctAnswer": "Data readable and writable only by the player who owns it",
+        "explanation": "Default access is private player data, typically personal progress and stats."
+    },
+    {
+        "question": "What is the Public Access Class?",
+        "options": [
+            "Private data",
+            "Data readable by all players but only writable by the owner",
+            "Only for servers",
+            "Anonymous data"
+        ],
+        "correctAnswer": "Data readable by all players but only writable by the owner",
+        "explanation": "Public data shows other players' profiles and leaderboard scores while preventing external writes."
+    },
+    {
+        "question": "What is the Protected Access Class?",
+        "options": [
+            "Player-writable data",
+            "Data only writable by servers or Cloud Code, readable only by the owner",
+            "Only for backups",
+            "Encrypted data"
+        ],
+        "correctAnswer": "Data only writable by servers or Cloud Code, readable only by the owner",
+        "explanation": "Protected data prevents client cheating by allowing only server-validated writes."
+    },
+    {
+        "question": "What is Unity Multiplayer Services?",
+        "options": [
+            "Only for team games",
+            "Services for connecting players and managing multiplayer sessions",
+            "Only for online games",
+            "A network protocol"
+        ],
+        "correctAnswer": "Services for connecting players and managing multiplayer sessions",
+        "explanation": "Multiplayer services handle lobbies, relay connections, and session management."
+    },
+    {
+        "question": "What is Lobby service?",
+        "options": [
+            "Only for matchmaking",
+            "A service for creating and joining game lobbies where players meet before playing",
+            "Only for large games",
+            "A social feature"
+        ],
+        "correctAnswer": "A service for creating and joining game lobbies where players meet before playing",
+        "explanation": "Lobbies are virtual rooms where players gather before starting networked gameplay."
+    },
+    {
+        "question": "What can players do in a lobby?",
+        "options": [
+            "Only chat",
+            "Join/create lobbies, see other players, set ready status, and share lobby data",
+            "Only game setup",
+            "Only wait"
+        ],
+        "correctAnswer": "Join/create lobbies, see other players, set ready status, and share lobby data",
+        "explanation": "Lobbies provide player discovery, data sharing, and readiness coordination before games start."
+    },
+    {
+        "question": "What is Relay service?",
+        "options": [
+            "Only for messages",
+            "A service providing P2P connection infrastructure for multiplayer games",
+            "Only for servers",
+            "A communication service"
+        ],
+        "correctAnswer": "A service providing P2P connection infrastructure for multiplayer games",
+        "explanation": "Relay securely connects players peer-to-peer, handling NAT traversal and connection management."
+    },
+    {
+        "question": "What is Netcode for GameObjects?",
+        "options": [
+            "Only a scripting tool",
+            "A networking library for synchronizing GameObjects across players",
+            "Only for animations",
+            "A physics system"
+        ],
+        "correctAnswer": "A networking library for synchronizing GameObjects across players",
+        "explanation": "Netcode handles server and player synchronization for real-time multiplayer games."
+    },
+    {
+        "question": "What is Cloud Code?",
+        "options": [
+            "Only for cloud storage",
+            "A service for running server-side logic executed securely in the cloud",
+            "Only for backups",
+            "A development tool"
+        ],
+        "correctAnswer": "A service for running server-side logic executed securely in the cloud",
+        "explanation": "Cloud Code enables server-authoritative logic for game balance, anti-cheat, and validated transactions."
+    },
+    {
+        "question": "What are the benefits of Cloud Code?",
+        "options": [
+            "Only security",
+            "Anti-cheat, server authority, balanced progression, and secure transactions",
+            "Only for large games",
+            "Faster gameplay"
+        ],
+        "correctAnswer": "Anti-cheat, server authority, balanced progression, and secure transactions",
+        "explanation": "Cloud Code enables trusted game logic execution preventing client-side tampering."
+    },
+    {
+        "question": "What is Unity Analytics?",
+        "options": [
+            "Only for metrics",
+            "A service tracking player behavior and game metrics for optimization",
+            "Only for marketing",
+            "A reporting tool"
+        ],
+        "correctAnswer": "A service tracking player behavior and game metrics for optimization",
+        "explanation": "Analytics provides insights into player engagement, retention, and monetization effectiveness."
+    },
+    {
+        "question": "What can Unity Analytics track?",
+        "options": [
+            "Only player count",
+            "Custom events, funnels, retention, crashes, and performance metrics",
+            "Only errors",
+            "Only scores"
+        ],
+        "correctAnswer": "Custom events, funnels, retention, crashes, and performance metrics",
+        "explanation": "Analytics tracks comprehensive gameplay data enabling data-driven optimization."
+    },
+    {
+        "question": "What is a custom event in Analytics?",
+        "options": [
+            "Only user actions",
+            "A tracked event defined by developers to understand specific player behaviors",
+            "Only system events",
+            "Only errors"
+        ],
+        "correctAnswer": "A tracked event defined by developers to understand specific player behaviors",
+        "explanation": "Custom events track meaningful gameplay moments like level completion or item purchases."
+    },
+    {
+        "question": "What is a funnel in Analytics?",
+        "options": [
+            "Only a visual",
+            "A series of events tracking how players progress through a flow",
+            "Only for sales",
+            "A reporting tool"
+        ],
+        "correctAnswer": "A series of events tracking how players progress through a flow",
+        "explanation": "Funnels show where players drop off, identifying friction points in gameplay or monetization."
+    },
+    {
+        "question": "What is Unity Ads?",
+        "options": [
+            "Only for marketing",
+            "An advertising platform for monetizing games through ad placements",
+            "Only for player acquisition",
+            "A social network"
+        ],
+        "correctAnswer": "An advertising platform for monetizing games through ad placements",
+        "explanation": "Unity Ads provides a network of ads developers can display to earn revenue."
+    },
+    {
+        "question": "What are common ad formats?",
+        "options": [
+            "Only banners",
+            "Banners, interstitials, rewarded videos, and native ads",
+            "Only videos",
+            "Only full-screen"
+        ],
+        "correctAnswer": "Banners, interstitials, rewarded videos, and native ads",
+        "explanation": "Different ad formats serve different purposes with varying engagement and revenue impact."
+    },
+    {
+        "question": "What are rewarded ads?",
+        "options": [
+            "Only full-screen",
+            "Ads players voluntarily watch to receive in-game rewards",
+            "Only video ads",
+            "Only interstitials"
+        ],
+        "correctAnswer": "Ads players voluntarily watch to receive in-game rewards",
+        "explanation": "Rewarded ads benefit players while generating revenue, improving player retention."
+    },
+    {
+        "question": "What are interstitial ads?",
+        "options": [
+            "Only banners",
+            "Full-screen ads displayed at natural breaks in gameplay",
+            "Only video ads",
+            "Optional ads"
+        ],
+        "correctAnswer": "Full-screen ads displayed at natural breaks in gameplay",
+        "explanation": "Interstitials show between gameplay sessions, maximizing engagement without disruption."
+    },
+    {
+        "question": "What is in-app purchase (IAP)?",
+        "options": [
+            "Only for games",
+            "A transaction enabling players to buy virtual items or currency within the game",
+            "Only for premium games",
+            "A payment method"
+        ],
+        "correctAnswer": "A transaction enabling players to buy virtual items or currency within the game",
+        "explanation": "IAP allows players to spend real money for convenience, cosmetics, or gameplay progression."
+    },
+    {
+        "question": "What is a monetization strategy?",
+        "options": [
+            "Only pricing",
+            "A plan for generating revenue through ads, IAP, subscriptions, or premium versions",
+            "Only for paid games",
+            "A business model"
+        ],
+        "correctAnswer": "A plan for generating revenue through ads, IAP, subscriptions, or premium versions",
+        "explanation": "Monetization strategies balance player experience with revenue generation."
+    },
+    {
+        "question": "What is Remote Config?",
+        "options": [
+            "Only settings",
+            "A service for remotely configuring game values without requiring updates",
+            "Only for balance",
+            "A server system"
+        ],
+        "correctAnswer": "A service for remotely configuring game values without requiring updates",
+        "explanation": "Remote Config enables A/B testing and live adjustments without app updates."
+    },
+    {
+        "question": "What is A/B testing?",
+        "options": [
+            "Only for marketing",
+            "Testing two variations to determine which performs better",
+            "Only for UI",
+            "Comparing games"
+        ],
+        "correctAnswer": "Testing two variations to determine which performs better",
+        "explanation": "A/B testing through Remote Config optimizes monetization and engagement without guessing."
+    },
+    {
+        "question": "What is player acquisition?",
+        "options": [
+            "Only attracting players",
+            "The process of attracting new players to install and play the game",
+            "Only marketing",
+            "User retention"
+        ],
+        "correctAnswer": "The process of attracting new players to install and play the game",
+        "explanation": "Player acquisition drives initial game downloads through ads and marketing."
+    },
+    {
+        "question": "What is player retention?",
+        "options": [
+            "Only keeping players",
+            "Keeping existing players engaged and returning to the game",
+            "Only daily logins",
+            "Only revenue"
+        ],
+        "correctAnswer": "Keeping existing players engaged and returning to the game",
+        "explanation": "Retention is critical for long-term success; Analytics tracks retention metrics."
+    },
+    {
+        "question": "What is daily active users (DAU)?",
+        "options": [
+            "Total players",
+            "The number of unique players who play the game on a specific day",
+            "Only monthly",
+            "Active subscriptions"
+        ],
+        "correctAnswer": "The number of unique players who play the game on a specific day",
+        "explanation": "DAU measures daily engagement; DAU/MAU ratio shows player stickiness."
+    },
+    {
+        "question": "What is monthly active users (MAU)?",
+        "options": [
+            "Daily players",
+            "The number of unique players who play the game during a month",
+            "Only yearly",
+            "Active accounts"
+        ],
+        "correctAnswer": "The number of unique players who play the game during a month",
+        "explanation": "MAU shows overall game popularity; comparing DAU to MAU indicates retention."
+    },
+    {
+        "question": "What is LTV (Lifetime Value)?",
+        "options": [
+            "Only revenue",
+            "The total money a player is expected to spend on the game",
+            "Only purchase price",
+            "Average spending"
+        ],
+        "correctAnswer": "The total money a player is expected to spend on the game",
+        "explanation": "LTV helps determine sustainable acquisition costs and monetization effectiveness."
+    },
+    {
+        "question": "What is ARPU (Average Revenue Per User)?",
+        "options": [
+            "Only sales",
+            "The average revenue generated per player",
+            "Only spending",
+            "Purchase frequency"
+        ],
+        "correctAnswer": "The average revenue generated per player",
+        "explanation": "ARPU (total revenue / player count) shows monetization effectiveness."
+    },
+    {
+        "question": "What is Vivox?",
+        "options": [
+            "Only a service",
+            "A voice chat service for multiplayer games",
+            "Only for communication",
+            "A messaging system"
+        ],
+        "correctAnswer": "A voice chat service for multiplayer games",
+        "explanation": "Vivox provides real-time voice communication for team coordination and social interaction."
+    },
+    {
+        "question": "What is Netcode for Transport?",
+        "options": [
+            "Only messages",
+            "A low-level networking layer handling packet transmission",
+            "Only for multiplayer",
+            "A protocol"
+        ],
+        "correctAnswer": "A low-level networking layer handling packet transmission",
+        "explanation": "Transport handles the physics of network communication underlying higher-level services."
+    },
+    {
+        "question": "What is matchmaking?",
+        "options": [
+            "Only for dating",
+            "Pairing players of similar skill or preferences for balanced competitive gameplay",
+            "Only for tournaments",
+            "Player discovery"
+        ],
+        "correctAnswer": "Pairing players of similar skill or preferences for balanced competitive gameplay",
+        "explanation": "Matchmaking ensures fair competition by balancing player ability levels."
+    },
+    {
+        "question": "What is anti-cheat?",
+        "options": [
+            "Only server validation",
+            "Systems preventing players from cheating or tampering with game data",
+            "Only for competitive games",
+            "A security feature"
+        ],
+        "correctAnswer": "Systems preventing players from cheating or tampering with game data",
+        "explanation": "Anti-cheat through Cloud Code and server authority maintains fair gameplay."
+    },
+    {
+        "question": "What is player progression?",
+        "options": [
+            "Only levels",
+            "The system of earning rewards, unlocking content, and advancing through the game",
+            "Only experience",
+            "Only achievements"
+        ],
+        "correctAnswer": "The system of earning rewards, unlocking content, and advancing through the game",
+        "explanation": "Progression systems keep players engaged through incremental advancement."
+    },
+    {
+        "question": "What is cosmetic monetization?",
+        "options": [
+            "Only skins",
+            "Selling visual items that don't affect gameplay, ensuring pay-to-look fairness",
+            "Only for appearances",
+            "Optional purchases"
+        ],
+        "correctAnswer": "Selling visual items that don't affect gameplay, ensuring pay-to-look fairness",
+        "explanation": "Cosmetics monetize without gameplay advantage, maintaining fairness."
+    },
+    {
+        "question": "What is battle pass?",
+        "options": [
+            "Only for battles",
+            "A seasonal progression system offering rewards for completing challenges",
+            "Only for combat games",
+            "A currency"
+        ],
+        "correctAnswer": "A seasonal progression system offering rewards for completing challenges",
+        "explanation": "Battle passes encourage seasonal engagement with regular challenges and rewards."
+    },
+    {
+        "question": "What is seasonal content?",
+        "options": [
+            "Only holidays",
+            "Limited-time themed content and events that repeat seasonally",
+            "Only events",
+            "Only updates"
+        ],
+        "correctAnswer": "Limited-time themed content and events that repeat seasonally",
+        "explanation": "Seasonal content creates urgency and repeat engagement throughout the year."
+    },
+    {
+        "question": "What is network latency?",
+        "options": [
+            "Only lag",
+            "The delay between sending data and receiving it",
+            "Only connection speed",
+            "Download speed"
+        ],
+        "correctAnswer": "The delay between sending data and receiving it",
+        "explanation": "Latency affects real-time multiplayer feel; lower latency is better."
+    },
+    {
+        "question": "What is server authority?",
+        "options": [
+            "Only protection",
+            "The server validating all game logic to prevent cheating",
+            "Only for databases",
+            "A security model"
+        ],
+        "correctAnswer": "The server validating all game logic to prevent cheating",
+        "explanation": "Server authority through Cloud Code ensures fair and balanced multiplayer."
+    },
+    {
+        "question": "What is the Netcode simulation?",
+        "options": [
+            "Only testing",
+            "Netcode's ability to predict and simulate network conditions for smooth gameplay",
+            "Only for predictions",
+            "A debugging tool"
+        ],
+        "correctAnswer": "Netcode's ability to predict and simulate network conditions for smooth gameplay",
+        "explanation": "Simulation smooths gameplay despite network latency through client prediction."
+    },
+    {
+        "question": "What are persistence services?",
+        "options": [
+            "Only databases",
+            "Services storing data that survives across game sessions and devices",
+            "Only for servers",
+            "A storage system"
+        ],
+        "correctAnswer": "Services storing data that survives across game sessions and devices",
+        "explanation": "Persistence enables cross-device play and progress continuity."
+    }
+]

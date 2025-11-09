@@ -1,0 +1,486 @@
+[
+    {
+        "question": "What is the Audio Source component used for in Unity?",
+        "options": [
+            "To render graphics",
+            "To play audio clips in a scene through the audio processing pipeline",
+            "To edit audio files",
+            "To store audio data"
+        ],
+        "correctAnswer": "To play audio clips in a scene through the audio processing pipeline",
+        "explanation": "The Audio Source component plays back Audio Clips in a scene, sending them either to an audio listener or through an audio mixer."
+    },
+    {
+        "question": "What is the Audio Listener component used for?",
+        "options": [
+            "To record audio",
+            "To act as a microphone-like device that receives audio from sources and outputs to speakers",
+            "To edit audio",
+            "To store audio settings"
+        ],
+        "correctAnswer": "To act as a microphone-like device that receives audio from sources and outputs to speakers",
+        "explanation": "The Audio Listener receives input from Audio Sources and plays sounds through the computer speakers. There should only be one per scene."
+    },
+    {
+        "question": "Where should the Audio Listener typically be placed?",
+        "options": [
+            "On any GameObject",
+            "On the Main Camera or on the GameObject representing the player",
+            "Only on the player GameObject",
+            "Only on the main camera"
+        ],
+        "correctAnswer": "On the Main Camera or on the GameObject representing the player",
+        "explanation": "The Audio Listener should be attached to either the Main Camera or the player character. Try both to find what suits your game best."
+    },
+    {
+        "question": "What does the Volume property of an Audio Source control?",
+        "options": [
+            "The speed of the audio",
+            "The loudness level of the audio playback",
+            "The frequency of the sound",
+            "The duration of the audio"
+        ],
+        "correctAnswer": "The loudness level of the audio playback",
+        "explanation": "The Volume property adjusts how loud the audio is played. It ranges from 0 (silent) to 1 (full volume)."
+    },
+    {
+        "question": "What is the Spatial Blend property in an Audio Source?",
+        "options": [
+            "The frequency mixing",
+            "A control that blends between 2D and 3D spatial audio positioning",
+            "The volume control",
+            "The playback speed"
+        ],
+        "correctAnswer": "A control that blends between 2D and 3D spatial audio positioning",
+        "explanation": "Spatial Blend determines whether audio is 2D (ignores position, plays the same on all speakers) or 3D (position-based) or a mixture of both."
+    },
+    {
+        "question": "What does setting Spatial Blend to 0 mean?",
+        "options": [
+            "The audio is fully 3D spatial",
+            "The audio is fully 2D (non-spatial, same on all speakers)",
+            "The audio is muted",
+            "The audio is paused"
+        ],
+        "correctAnswer": "The audio is fully 2D (non-spatial, same on all speakers)",
+        "explanation": "Spatial Blend of 0 means pure 2D audio that plays the same regardless of listener position. A value of 1 is fully 3D spatial audio."
+    },
+    {
+        "question": "What does the Doppler Effect do in audio?",
+        "options": [
+            "Changes the volume based on distance",
+            "Simulates pitch change as audio source moves toward or away from the listener",
+            "Reverberates the sound",
+            "Filters the audio"
+        ],
+        "correctAnswer": "Simulates pitch change as audio source moves toward or away from the listener",
+        "explanation": "The Doppler Level property in an Audio Source simulates the real-world Doppler effect where sound frequency changes as the source moves relative to the listener."
+    },
+    {
+        "question": "What does the Loop option on an Audio Source do?",
+        "options": [
+            "Makes the audio play forwards and backwards",
+            "Makes the audio repeat continuously from start to finish",
+            "Speeds up the audio",
+            "Reverses the audio"
+        ],
+        "correctAnswer": "Makes the audio repeat continuously from start to finish",
+        "explanation": "When Loop is enabled, the audio clip automatically restarts when it finishes, creating a continuous loop."
+    },
+    {
+        "question": "What is the Play() method used for in scripting?",
+        "options": [
+            "To pause audio",
+            "To start playing the assigned audio clip on the Audio Source",
+            "To stop audio",
+            "To loop audio"
+        ],
+        "correctAnswer": "To start playing the assigned audio clip on the Audio Source",
+        "explanation": "AudioSource.Play() starts playback of the audio clip assigned to the Audio Source component."
+    },
+    {
+        "question": "What is the PlayOneShot() method used for?",
+        "options": [
+            "To play audio once without interrupting current playback",
+            "To play audio continuously",
+            "To record audio",
+            "To edit audio"
+        ],
+        "correctAnswer": "To play audio once without interrupting current playback",
+        "explanation": "PlayOneShot() plays an audio clip immediately without stopping the currently playing clip, useful for sound effects over existing audio."
+    },
+    {
+        "question": "What is an Audio Mixer used for?",
+        "options": [
+            "To record audio",
+            "To organize, route, and process audio from multiple sources through groups and effects",
+            "To edit audio files",
+            "To compress audio"
+        ],
+        "correctAnswer": "To organize, route, and process audio from multiple sources through groups and effects",
+        "explanation": "An Audio Mixer allows you to route audio from multiple sources into groups, apply effects, and control overall audio processing in your game."
+    },
+    {
+        "question": "What is an Audio Mixer Group?",
+        "options": [
+            "A collection of audio files",
+            "A signal chain or bus where volume, pitch, and effects can be applied to routed audio",
+            "A type of audio clip",
+            "An audio playback device"
+        ],
+        "correctAnswer": "A signal chain or bus where volume, pitch, and effects can be applied to routed audio",
+        "explanation": "An Audio Mixer Group is a collection point where audio from multiple sources can be routed, allowing unified control and effect application."
+    },
+    {
+        "question": "What are Audio Effects used for?",
+        "options": [
+            "To store audio",
+            "To modify the output of Audio Mixer components by filtering frequencies or applying reverb",
+            "To play audio",
+            "To record audio"
+        ],
+        "correctAnswer": "To modify the output of Audio Mixer components by filtering frequencies or applying reverb",
+        "explanation": "Audio Effects are components added to Audio Mixer groups that process the audio signal, such as reverb, EQ, distortion, and filters."
+    },
+    {
+        "question": "What is an Audio Reverb Zone?",
+        "options": [
+            "A device for recording audio",
+            "A spatial area where audio properties change based on position, simulating environmental acoustics",
+            "A type of audio file",
+            "An effect in the mixer"
+        ],
+        "correctAnswer": "A spatial area where audio properties change based on position, simulating environmental acoustics",
+        "explanation": "Audio Reverb Zones add realism by simulating how sound behaves differently in various environments (caves, tunnels, halls, etc.)."
+    },
+    {
+        "question": "What does the Min Distance property in an Audio Reverb Zone control?",
+        "options": [
+            "The maximum range of the reverb",
+            "The inner radius within which the reverb effect reaches full strength",
+            "The volume of the reverb",
+            "The type of reverb"
+        ],
+        "correctAnswer": "The inner radius within which the reverb effect reaches full strength",
+        "explanation": "Min Distance defines the inner boundary of the reverb zone. When the listener is inside this distance, the reverb effect is at full strength."
+    },
+    {
+        "question": "What does the Max Distance property in an Audio Reverb Zone control?",
+        "options": [
+            "The minimum reverb effect",
+            "The outer radius beyond which the reverb effect has no effect",
+            "The audio volume",
+            "The effect strength"
+        ],
+        "correctAnswer": "The outer radius beyond which the reverb effect has no effect",
+        "explanation": "Max Distance defines the outer boundary of the reverb zone. When the listener is outside this distance, the reverb zone has no effect."
+    },
+    {
+        "question": "What are Reverb Presets used for in Audio Reverb Zones?",
+        "options": [
+            "To record audio",
+            "To quickly apply predefined reverb settings matching different acoustic environments",
+            "To filter audio",
+            "To speed up audio"
+        ],
+        "correctAnswer": "To quickly apply predefined reverb settings matching different acoustic environments",
+        "explanation": "Reverb Presets include options like 'Stone Corridor', 'Bathroom', 'Auditorium' that match the acoustic properties of different real-world spaces."
+    },
+    {
+        "question": "What is the Output property on an Audio Source?",
+        "options": [
+            "The file format of audio",
+            "Specifies where the audio signal is sent in the audio processing pipeline",
+            "The volume setting",
+            "The playback speed"
+        ],
+        "correctAnswer": "Specifies where the audio signal is sent in the audio processing pipeline",
+        "explanation": "The Output property determines whether the audio goes directly to the listeners or through an Audio Mixer group for processing."
+    },
+    {
+        "question": "What is the difference between 2D and 3D audio?",
+        "options": [
+            "2D is faster than 3D",
+            "2D ignores position and plays the same on all speakers; 3D audio is affected by position relative to the listener",
+            "3D is lower quality",
+            "There is no difference"
+        ],
+        "correctAnswer": "2D ignores position and plays the same on all speakers; 3D audio is affected by position relative to the listener",
+        "explanation": "2D audio plays uniformly regardless of the listener's position. 3D audio changes based on the relative position between the audio source and listener."
+    },
+    {
+        "question": "What is the Spread property in an Audio Source?",
+        "options": [
+            "How far audio travels",
+            "Controls how the audio is spread between speaker channels (stereo to 7.1)",
+            "The audio duration",
+            "The frequency range"
+        ],
+        "correctAnswer": "Controls how the audio is spread between speaker channels (stereo to 7.1)",
+        "explanation": "Spread determines how the audio is distributed across available speakers, from monaural to 7.1 surround configurations."
+    },
+    {
+        "question": "What does the Pitch property of an Audio Source control?",
+        "options": [
+            "The volume of the sound",
+            "The speed of playback and perceived frequency of the sound",
+            "The duration of the audio",
+            "The reverb amount"
+        ],
+        "correctAnswer": "The speed of playback and perceived frequency of the sound",
+        "explanation": "Pitch adjusts both the playback speed and the perceived frequency. A value of 1 is normal, less than 1 is slower/lower, greater than 1 is faster/higher."
+    },
+    {
+        "question": "What is the Priority property in an Audio Source?",
+        "options": [
+            "How loud the audio is",
+            "Determines which audio sources play when too many are active (lower priority sounds drop out first)",
+            "The playback speed",
+            "The audio format"
+        ],
+        "correctAnswer": "Determines which audio sources play when too many are active (lower priority sounds drop out first)",
+        "explanation": "Priority helps manage audio resources. When the audio channel limit is reached, lower priority sources are dropped first."
+    },
+    {
+        "question": "What is a Low-Pass Filter audio effect?",
+        "options": [
+            "Removes low frequencies",
+            "Attenuates high frequencies while allowing low frequencies to pass through",
+            "Increases volume",
+            "Adds reverb"
+        ],
+        "correctAnswer": "Attenuates high frequencies while allowing low frequencies to pass through",
+        "explanation": "A Low-Pass Filter reduces high frequency content, creating a muffled or distant effect, useful for simulating sound through walls or underwater."
+    },
+    {
+        "question": "What is a High-Pass Filter audio effect?",
+        "options": [
+            "Removes all frequencies",
+            "Attenuates low frequencies while allowing high frequencies to pass through",
+            "Increases volume",
+            "Adds delay"
+        ],
+        "correctAnswer": "Attenuates low frequencies while allowing high frequencies to pass through",
+        "explanation": "A High-Pass Filter reduces low frequency content, removing bass and creating a thin or squeaky effect."
+    },
+    {
+        "question": "What is an Echo audio effect?",
+        "options": [
+            "Adds volume",
+            "Creates delayed repetitions of the audio signal",
+            "Changes pitch",
+            "Removes frequencies"
+        ],
+        "correctAnswer": "Creates delayed repetitions of the audio signal",
+        "explanation": "An Echo effect repeats the audio signal at specific intervals, creating a distinct echo or delay effect."
+    },
+    {
+        "question": "What is a Distortion audio effect?",
+        "options": [
+            "Removes frequencies",
+            "Adds a gritty, harsh, or saturated quality to the sound",
+            "Increases volume",
+            "Creates silence"
+        ],
+        "correctAnswer": "Adds a gritty, harsh, or saturated quality to the sound",
+        "explanation": "Distortion overdrives the audio signal, creating a rough, heavy, or aggressive sound commonly used in music production."
+    },
+    {
+        "question": "What is a Compressor audio effect?",
+        "options": [
+            "Removes audio data",
+            "Reduces the dynamic range by making loud parts quieter and quiet parts louder",
+            "Adds echo",
+            "Changes the frequency"
+        ],
+        "correctAnswer": "Reduces the dynamic range by making loud parts quieter and quiet parts louder",
+        "explanation": "A Compressor limits the peaks of audio signals, creating a more consistent volume level and a more controlled sound."
+    },
+    {
+        "question": "What is an EQ (Equalizer) audio effect?",
+        "options": [
+            "Measures audio frequency",
+            "Adjusts the level of different frequency bands to shape the overall tonal character",
+            "Records audio",
+            "Plays audio"
+        ],
+        "correctAnswer": "Adjusts the level of different frequency bands to shape the overall tonal character",
+        "explanation": "An EQ allows you to boost or cut specific frequency ranges (bass, midrange, treble) to shape the sound character."
+    },
+    {
+        "question": "What is the purpose of sending audio to an auxiliary bus in a mixer?",
+        "options": [
+            "To delete the audio",
+            "To route multiple sources to a single point for unified effect processing",
+            "To stop playback",
+            "To record audio"
+        ],
+        "correctAnswer": "To route multiple sources to a single point for unified effect processing",
+        "explanation": "Auxiliary buses (sends/returns) allow multiple audio sources to share effects like reverb, without applying the same effect directly to each source."
+    },
+    {
+        "question": "What are the main audio compression formats in Unity?",
+        "options": [
+            "Only MP3",
+            "PCM (uncompressed), Vorbis, MP3, and ADPCM",
+            "Only WAV",
+            "Only FLAC"
+        ],
+        "correctAnswer": "PCM (uncompressed), Vorbis, MP3, and ADPCM",
+        "explanation": "Unity supports PCM (uncompressed), Vorbis (compressed), MP3 (compressed), and ADPCM (compressed) formats for different use cases."
+    },
+    {
+        "question": "When should PCM compression be used for audio?",
+        "options": [
+            "For all audio files",
+            "For short, frequently-used sounds where quick CPU handling is important",
+            "Only for long files",
+            "For streaming only"
+        ],
+        "correctAnswer": "For short, frequently-used sounds where quick CPU handling is important",
+        "explanation": "PCM is uncompressed, making it quick for the CPU to handle but larger in file size. Ideal for sound effects."
+    },
+    {
+        "question": "When should Vorbis or MP3 compression be used?",
+        "options": [
+            "For short sounds only",
+            "For long files like background music where file size matters",
+            "Never",
+            "Only for 3D audio"
+        ],
+        "correctAnswer": "For long files like background music where file size matters",
+        "explanation": "Compressed formats save space but require CPU decompression. They're ideal for long audio like background music and dialogue."
+    },
+    {
+        "question": "What is ADPCM compression used for?",
+        "options": [
+            "For high-quality music",
+            "A middle ground offering reduced file size compared to PCM with reasonable CPU cost",
+            "Only for 2D audio",
+            "For video only"
+        ],
+        "correctAnswer": "A middle ground offering reduced file size compared to PCM with reasonable CPU cost",
+        "explanation": "ADPCM compression reduces file size from PCM while maintaining reasonable CPU performance, suitable for sound effects."
+    },
+    {
+        "question": "What is the Load Type setting in audio import?",
+        "options": [
+            "The audio format",
+            "Determines when and how audio is loaded into memory",
+            "The playback speed",
+            "The number of channels"
+        ],
+        "correctAnswer": "Determines when and how audio is loaded into memory",
+        "explanation": "Load Type options include Decompress On Load (stores uncompressed in memory), Compressed In Memory (decompresses at runtime), and Streaming (from disk)."
+    },
+    {
+        "question": "What is the 'Decompress On Load' option for audio?",
+        "options": [
+            "Compresses audio during loading",
+            "Decompresses audio and stores it fully in memory before playback",
+            "Removes audio",
+            "Speeds up loading"
+        ],
+        "correctAnswer": "Decompresses audio and stores it fully in memory before playback",
+        "explanation": "Decompress On Load fully decompresses audio into memory at load time. Fast playback but uses more memory, ideal for short clips."
+    },
+    {
+        "question": "What is the 'Compressed In Memory' option for audio?",
+        "options": [
+            "Removes compression",
+            "Keeps audio compressed in memory and decompresses during playback",
+            "Stores audio uncompressed",
+            "Streams audio from disk"
+        ],
+        "correctAnswer": "Keeps audio compressed in memory and decompresses during playback",
+        "explanation": "Compressed In Memory saves memory space but requires CPU cycles for decompression during playback, suitable for medium-length audio."
+    },
+    {
+        "question": "What is the 'Streaming' option for audio loading?",
+        "options": [
+            "Loads all audio into memory",
+            "Reads audio from disk during playback without pre-loading",
+            "Compresses audio",
+            "Removes audio"
+        ],
+        "correctAnswer": "Reads audio from disk during playback without pre-loading",
+        "explanation": "Streaming minimizes memory usage by loading audio from disk on-demand during playback, ideal for long music or dialogue files."
+    },
+    {
+        "question": "What is the purpose of the Audio Source's 'Bypass Effects' property?",
+        "options": [
+            "To speed up audio",
+            "To skip audio mixer effects processing for this source",
+            "To pause audio",
+            "To mute audio"
+        ],
+        "correctAnswer": "To skip audio mixer effects processing for this source",
+        "explanation": "Enabling Bypass Effects makes the audio source skip all mixer effects, useful for debugging or for audio that shouldn't be processed."
+    },
+    {
+        "question": "What is the purpose of the Audio Source's 'Bypass Listener Effects' property?",
+        "options": [
+            "To pause audio",
+            "To skip filter effects attached to the Audio Listener",
+            "To remove the listener",
+            "To mute all audio"
+        ],
+        "correctAnswer": "To skip filter effects attached to the Audio Listener",
+        "explanation": "Enabling Bypass Listener Effects makes this audio source ignore any filter effects attached to the Audio Listener component."
+    },
+    {
+        "question": "What does the Stop() method do on an Audio Source?",
+        "options": [
+            "Pauses the audio",
+            "Stops playback and resets the playback position to the beginning",
+            "Mutes the audio",
+            "Deletes the audio"
+        ],
+        "correctAnswer": "Stops playback and resets the playback position to the beginning",
+        "explanation": "AudioSource.Stop() halts playback and resets the position to zero, unlike Pause() which maintains the position."
+    },
+    {
+        "question": "What does the Pause() method do on an Audio Source?",
+        "options": [
+            "Stops playback permanently",
+            "Pauses playback while maintaining the current position",
+            "Deletes the audio",
+            "Resets the audio"
+        ],
+        "correctAnswer": "Pauses playback while maintaining the current position",
+        "explanation": "AudioSource.Pause() pauses playback at the current position. Calling Play() resumes from where it paused."
+    },
+    {
+        "question": "What is the isPlaying property used for in scripting?",
+        "options": [
+            "To start audio",
+            "To check if an Audio Source is currently playing a clip",
+            "To stop audio",
+            "To set volume"
+        ],
+        "correctAnswer": "To check if an Audio Source is currently playing a clip",
+        "explanation": "The isPlaying property returns true if the Audio Source is currently playing audio, useful for conditional logic."
+    },
+    {
+        "question": "What is the time property of an Audio Source used for?",
+        "options": [
+            "To set the duration",
+            "To get or set the current playback position in seconds",
+            "To check playback speed",
+            "To control volume"
+        ],
+        "correctAnswer": "To get or set the current playback position in seconds",
+        "explanation": "The time property allows you to seek to a specific position in the audio clip for scrubbing or seeking."
+    },
+    {
+        "question": "What is AudioListener.pause used for?",
+        "options": [
+            "To pause a specific audio source",
+            "To pause all audio in the scene",
+            "To stop audio",
+            "To mute audio"
+        ],
+        "correctAnswer": "To pause all audio in the scene",
+        "explanation": "AudioListener.pause pauses all audio globally when set to true, resuming when set to false. Useful for game pause menus."
+    }
+]

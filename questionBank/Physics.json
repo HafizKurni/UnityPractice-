@@ -1,0 +1,508 @@
+[
+    {
+        "question": "What is a Rigidbody component in Unity?",
+        "options": [
+            "A visual component",
+            "A component that enables physics-based behavior like gravity, forces, and collision",
+            "Only for moving objects",
+            "A collider"
+        ],
+        "correctAnswer": "A component that enables physics-based behavior like gravity, forces, and collision",
+        "explanation": "Rigidbody components allow GameObjects to be affected by simulated physics including gravity, forces, and collisions."
+    },
+    {
+        "question": "What is a Collider in Unity physics?",
+        "options": [
+            "A visual mesh",
+            "An invisible shape used to detect collisions between objects",
+            "Only for visible objects",
+            "A physics calculator"
+        ],
+        "correctAnswer": "An invisible shape used to detect collisions between objects",
+        "explanation": "Colliders define the shape used for collision detection; they don't need to match the visual mesh exactly."
+    },
+    {
+        "question": "What are the main 3D collider types?",
+        "options": [
+            "Only Box colliders",
+            "Box, Sphere, Capsule, Mesh, and Terrain colliders",
+            "Only Sphere colliders",
+            "Only Mesh colliders"
+        ],
+        "correctAnswer": "Box, Sphere, Capsule, Mesh, and Terrain colliders",
+        "explanation": "Unity provides multiple 3D collider types for different shapes and performance needs."
+    },
+    {
+        "question": "What is a Box Collider used for?",
+        "options": [
+            "Only for boxes",
+            "Detecting collisions on rectangular/cubic shaped objects",
+            "Only for characters",
+            "Visual representation"
+        ],
+        "correctAnswer": "Detecting collisions on rectangular/cubic shaped objects",
+        "explanation": "Box colliders are efficient for cuboid shapes and are commonly used for simple collision detection."
+    },
+    {
+        "question": "What is a Sphere Collider used for?",
+        "options": [
+            "Only for visual spheres",
+            "Detecting collisions on spherical objects or for omnidirectional collision",
+            "Only for projectiles",
+            "Physics calculations"
+        ],
+        "correctAnswer": "Detecting collisions on spherical objects or for omnidirectional collision",
+        "explanation": "Sphere colliders detect collisions in all directions from a center point, ideal for balls and omnidirectional objects."
+    },
+    {
+        "question": "What is a Capsule Collider used for?",
+        "options": [
+            "Only for capsules",
+            "Detecting collisions on elongated objects like characters or cylinders",
+            "Only for animation",
+            "Visual effects"
+        ],
+        "correctAnswer": "Detecting collisions on elongated objects like characters or cylinders",
+        "explanation": "Capsule colliders combine cylinder and sphere shapes, ideal for character collision detection."
+    },
+    {
+        "question": "What is a Mesh Collider used for?",
+        "options": [
+            "Only for visual meshes",
+            "Precise collision detection based on the exact mesh geometry",
+            "Only for complex shapes",
+            "Physics optimization"
+        ],
+        "correctAnswer": "Precise collision detection based on the exact mesh geometry",
+        "explanation": "Mesh colliders provide precise collision detection but are more performance-intensive than primitive colliders."
+    },
+    {
+        "question": "What are 2D collider types?",
+        "options": [
+            "Only Box2D",
+            "Box, Circle, Polygon, Edge, and Capsule colliders",
+            "Only Circle colliders",
+            "Only Polygon colliders"
+        ],
+        "correctAnswer": "Box, Circle, Polygon, Edge, and Capsule colliders",
+        "explanation": "2D physics uses Box2D engine with its own set of collider types optimized for 2D games."
+    },
+    {
+        "question": "What is the difference between 2D and 3D physics in Unity?",
+        "options": [
+            "No difference",
+            "2D uses Box2D engine, 3D uses PhysX; they are completely separate systems",
+            "Only different for rendering",
+            "2D is simpler"
+        ],
+        "correctAnswer": "2D uses Box2D engine, 3D uses PhysX; they are completely separate systems",
+        "explanation": "Unity has two completely separate physics engines: PhysX for 3D and Box2D for 2D with different features."
+    },
+    {
+        "question": "What is gravity in physics simulation?",
+        "options": [
+            "Only visual effect",
+            "A constant force applied to all Rigidbodies pulling them downward",
+            "Only for certain objects",
+            "A material property"
+        ],
+        "correctAnswer": "A constant force applied to all Rigidbodies pulling them downward",
+        "explanation": "Gravity applies a constant downward force (default -9.81 m/s²) to all Rigidbodies with gravity enabled."
+    },
+    {
+        "question": "What does the Mass property of a Rigidbody control?",
+        "options": [
+            "Object size",
+            "How much the object resists acceleration and affects collision responses",
+            "Object weight",
+            "Physics speed"
+        ],
+        "correctAnswer": "How much the object resists acceleration and affects collision responses",
+        "explanation": "Mass determines inertia; heavier objects resist acceleration more and respond differently to collisions."
+    },
+    {
+        "question": "What is a Trigger collider?",
+        "options": [
+            "A collider that causes damage",
+            "A collider that detects overlaps but doesn't cause physical collision",
+            "Only for events",
+            "A visual indicator"
+        ],
+        "correctAnswer": "A collider that detects overlaps but doesn't cause physical collision",
+        "explanation": "Trigger colliders are 'Is Trigger' enabled colliders that call OnTriggerEnter/Exit/Stay but don't physically collide."
+    },
+    {
+        "question": "What is a Kinematic Rigidbody?",
+        "options": [
+            "Only for animation",
+            "A Rigidbody controlled by scripts instead of physics forces",
+            "Only for moving objects",
+            "A static object"
+        ],
+        "correctAnswer": "A Rigidbody controlled by scripts instead of physics forces",
+        "explanation": "Kinematic Rigidbodies are moved by script (via velocity/position) rather than physics forces, useful for controlled objects."
+    },
+    {
+        "question": "What is the difference between Static and Dynamic Rigidbodies?",
+        "options": [
+            "Only visual difference",
+            "Static doesn't move and doesn't use physics; Dynamic is affected by forces and gravity",
+            "Static is faster",
+            "No difference"
+        ],
+        "correctAnswer": "Static doesn't move and doesn't use physics; Dynamic is affected by forces and gravity",
+        "explanation": "Static Rigidbodies (Body Type: Static) don't move and are optimized for environmental objects. Dynamic bodies respond to forces."
+    },
+    {
+        "question": "What is the AddForce method used for?",
+        "options": [
+            "Creating forces visually",
+            "Applying a force to a Rigidbody causing acceleration",
+            "Only for constant forces",
+            "Physics settings"
+        ],
+        "correctAnswer": "Applying a force to a Rigidbody causing acceleration",
+        "explanation": "AddForce applies a force that causes acceleration based on the Rigidbody's mass (F=ma)."
+    },
+    {
+        "question": "What are ForceMode options in AddForce?",
+        "options": [
+            "Only Force",
+            "Force (physics force), Impulse (instant), Acceleration, and VelocityChange",
+            "Only Impulse",
+            "Only Acceleration"
+        ],
+        "correctAnswer": "Force (physics force), Impulse (instant), Acceleration, and VelocityChange",
+        "explanation": "Different ForceModes apply forces differently: Force/Acceleration consider mass, Impulse/VelocityChange are instant."
+    },
+    {
+        "question": "What is a Joint in physics?",
+        "options": [
+            "A connection point",
+            "A constraint connecting two Rigidbodies limiting their relative movement",
+            "Only for animation",
+            "A physics calculation"
+        ],
+        "correctAnswer": "A constraint connecting two Rigidbodies limiting their relative movement",
+        "explanation": "Joints constrain Rigidbodies together; types include Hinge, Fixed, and Spring joints."
+    },
+    {
+        "question": "What is a Raycast in physics?",
+        "options": [
+            "A visual ray",
+            "A physics query casting an invisible ray to detect colliders it hits",
+            "Only for graphics",
+            "A rendering technique"
+        ],
+        "correctAnswer": "A physics query casting an invisible ray to detect colliders it hits",
+        "explanation": "Raycasts detect what objects a ray intersects without physically colliding, useful for hit detection."
+    },
+    {
+        "question": "What is a LayerMask used for in physics?",
+        "options": [
+            "Only for visibility",
+            "Selectively filtering which layers colliders can interact with",
+            "Only for rendering",
+            "A visual filter"
+        ],
+        "correctAnswer": "Selectively filtering which layers colliders can interact with",
+        "explanation": "LayerMasks control collision interaction between different layers and filter physics queries like raycasts."
+    },
+    {
+        "question": "What does 'Use Gravity' property do on a Rigidbody?",
+        "options": [
+            "Only visual effect",
+            "Enables or disables gravity affecting the Rigidbody",
+            "Only for heavy objects",
+            "Physics calculation"
+        ],
+        "correctAnswer": "Enables or disables gravity affecting the Rigidbody",
+        "explanation": "Toggling Use Gravity controls whether the object is pulled down by gravity or rises/stays level."
+    },
+    {
+        "question": "What is Drag on a Rigidbody?",
+        "options": [
+            "Pulling an object",
+            "Resistance to linear movement through air/space",
+            "Only for water",
+            "A visual effect"
+        ],
+        "correctAnswer": "Resistance to linear movement through air/space",
+        "explanation": "Drag simulates air resistance, slowing objects down; higher drag = more resistance."
+    },
+    {
+        "question": "What is Angular Drag on a Rigidbody?",
+        "options": [
+            "Only for animation",
+            "Resistance to rotational movement",
+            "Only for spinning objects",
+            "Physics property"
+        ],
+        "correctAnswer": "Resistance to rotational movement",
+        "explanation": "Angular Drag resists rotation; higher values slow down spinning more."
+    },
+    {
+        "question": "What does Freeze Position do?",
+        "options": [
+            "Stops all movement",
+            "Locks an axis preventing movement in that direction",
+            "Only for temporary freeze",
+            "A visual lock"
+        ],
+        "correctAnswer": "Locks an axis preventing movement in that direction",
+        "explanation": "Freeze Position can lock X, Y, or Z axes independently, preventing movement in those directions."
+    },
+    {
+        "question": "What does Freeze Rotation do?",
+        "options": [
+            "Prevents all rotation",
+            "Locks an axis preventing rotation around that axis",
+            "Only for static objects",
+            "A visual property"
+        ],
+        "correctAnswer": "Locks an axis preventing rotation around that axis",
+        "explanation": "Freeze Rotation can lock X, Y, or Z rotation axes independently."
+    },
+    {
+        "question": "What is velocity in physics?",
+        "options": [
+            "A force",
+            "The rate and direction of movement of an object",
+            "Only for moving objects",
+            "An acceleration"
+        ],
+        "correctAnswer": "The rate and direction of movement of an object",
+        "explanation": "Velocity is a vector representing both speed and direction of movement."
+    },
+    {
+        "question": "What is angular velocity?",
+        "options": [
+            "Linear movement",
+            "The rate and axis of rotational movement",
+            "Only for spinning objects",
+            "A force"
+        ],
+        "correctAnswer": "The rate and axis of rotational movement",
+        "explanation": "Angular velocity describes how fast and in what direction an object is rotating."
+    },
+    {
+        "question": "What does Physics.FixedUpdate do?",
+        "options": [
+            "Fixes graphics",
+            "Called at fixed timesteps for physics calculations independent of frame rate",
+            "Only for animation",
+            "Fixes collisions"
+        ],
+        "correctAnswer": "Called at fixed timesteps for physics calculations independent of frame rate",
+        "explanation": "FixedUpdate runs at fixed timesteps (default 0.02s), ideal for physics calculations to ensure consistency."
+    },
+    {
+        "question": "What is collision detection?",
+        "options": [
+            "Only for particles",
+            "The process of identifying when two colliders overlap or touch",
+            "Only for graphics",
+            "A visual effect"
+        ],
+        "correctAnswer": "The process of identifying when two colliders overlap or touch",
+        "explanation": "Collision detection determines when physical objects interact, triggering OnCollisionEnter/Stay/Exit."
+    },
+    {
+        "question": "What is the OnCollisionEnter callback?",
+        "options": [
+            "Only for triggers",
+            "Called when a Rigidbody collides with another collider",
+            "Only for animations",
+            "A visual event"
+        ],
+        "correctAnswer": "Called when a Rigidbody collides with another collider",
+        "explanation": "OnCollisionEnter fires when two colliders first make contact with physics enabled."
+    },
+    {
+        "question": "What is the OnTriggerEnter callback?",
+        "options": [
+            "Only for collisions",
+            "Called when a collider enters a trigger volume",
+            "Only for animations",
+            "A visual event"
+        ],
+        "correctAnswer": "Called when a collider enters a trigger volume",
+        "explanation": "OnTriggerEnter fires when something enters a trigger collider (Is Trigger enabled)."
+    },
+    {
+        "question": "What is interpolation in physics?",
+        "options": [
+            "Only for animation",
+            "Smoothing movement based on previous frames to prevent jittering",
+            "Only for graphics",
+            "A physics setting"
+        ],
+        "correctAnswer": "Smoothing movement based on previous frames to prevent jittering",
+        "explanation": "Interpolation smooths physics-based movement by averaging between current and previous frame positions."
+    },
+    {
+        "question": "What is a Constraint in physics?",
+        "options": [
+            "A visual limit",
+            "A restriction on how objects can move or interact physically",
+            "Only for animation",
+            "A physics force"
+        ],
+        "correctAnswer": "A restriction on how objects can move or interact physically",
+        "explanation": "Constraints like joints or freeze axes restrict object movement in specific ways."
+    },
+    {
+        "question": "What does the Continuous Collision Detection setting do?",
+        "options": [
+            "Only for graphics",
+            "Prevents fast-moving objects from passing through colliders",
+            "Only for slow objects",
+            "A visual effect"
+        ],
+        "correctAnswer": "Prevents fast-moving objects from passing through colliders",
+        "explanation": "Continuous collision detection ensures fast objects don't tunnel through collision geometry."
+    },
+    {
+        "question": "What are Physics layers?",
+        "options": [
+            "Only for organization",
+            "Groupings of GameObjects used to control collision interactions via LayerMask",
+            "Only for visibility",
+            "A rendering feature"
+        ],
+        "correctAnswer": "Groupings of GameObjects used to control collision interactions via LayerMask",
+        "explanation": "Layers organize GameObjects and control which objects can collide with each other."
+    },
+    {
+        "question": "What is a Physics Material?",
+        "options": [
+            "Only a visual material",
+            "Defines physical properties like friction and bounce for colliders",
+            "Only for graphics",
+            "A shader"
+        ],
+        "correctAnswer": "Defines physical properties like friction and bounce for colliders",
+        "explanation": "Physics Materials control how objects behave physically: friction, restitution (bounciness), etc."
+    },
+    {
+        "question": "What is friction in physics materials?",
+        "options": [
+            "Only visual resistance",
+            "Resistance to sliding between surfaces",
+            "Only for heavy objects",
+            "A collision property"
+        ],
+        "correctAnswer": "Resistance to sliding between surfaces",
+        "explanation": "Friction reduces sliding; high friction creates grippy surfaces, low friction creates slippery ones."
+    },
+    {
+        "question": "What is restitution (bounce) in physics materials?",
+        "options": [
+            "Only for springs",
+            "How much energy an object retains after collision (bounciness)",
+            "Only for balls",
+            "A collision force"
+        ],
+        "correctAnswer": "How much energy an object retains after collision (bounciness)",
+        "explanation": "Restitution controls bounciness; 0 = no bounce, 1 = full bounce."
+    },
+    {
+        "question": "What is the difference between Discrete and Continuous collision detection?",
+        "options": [
+            "Only visual difference",
+            "Discrete checks per frame, Continuous checks throughout motion preventing tunneling",
+            "Discrete is faster",
+            "No practical difference"
+        ],
+        "correctAnswer": "Discrete checks per frame, Continuous checks throughout motion preventing tunneling",
+        "explanation": "Continuous collision detection prevents fast objects from passing through geometry."
+    },
+    {
+        "question": "What is Center of Mass in a Rigidbody?",
+        "options": [
+            "A visual point",
+            "The point where gravity acts and rotation occurs",
+            "Only for heavy objects",
+            "A physics calculation"
+        ],
+        "correctAnswer": "The point where gravity acts and rotation occurs",
+        "explanation": "Center of mass is crucial for realistic physics; it can be offset from the visual center."
+    },
+    {
+        "question": "What is AddTorque used for?",
+        "options": [
+            "Creating visual rotation",
+            "Applying rotational force to a Rigidbody causing angular acceleration",
+            "Only for animation",
+            "Physics settings"
+        ],
+        "correctAnswer": "Applying rotational force to a Rigidbody causing angular acceleration",
+        "explanation": "AddTorque applies rotation similar to how AddForce applies linear movement."
+    },
+    {
+        "question": "What is Sleep in physics?",
+        "options": [
+            "Only a visual state",
+            "When a physics object stops moving and is excluded from calculations for performance",
+            "Only for static objects",
+            "A physics property"
+        ],
+        "correctAnswer": "When a physics object stops moving and is excluded from calculations for performance",
+        "explanation": "Sleeping objects don't consume physics processing until disturbed again, improving performance."
+    },
+    {
+        "question": "What is a Hinge Joint?",
+        "options": [
+            "Only for visual hinges",
+            "A joint connecting two Rigidbodies allowing rotation around one axis",
+            "Only for animation",
+            "A physics calculator"
+        ],
+        "correctAnswer": "A joint connecting two Rigidbodies allowing rotation around one axis",
+        "explanation": "Hinge joints simulate door hinges, allowing rotation around one axis while restricting others."
+    },
+    {
+        "question": "What is a Fixed Joint?",
+        "options": [
+            "Only for static objects",
+            "A joint rigidly connecting two Rigidbodies together",
+            "Only for animation",
+            "A visual connector"
+        ],
+        "correctAnswer": "A joint rigidly connecting two Rigidbodies together",
+        "explanation": "Fixed joints lock two objects together as if they were welded."
+    },
+    {
+        "question": "What is Rigidbody interpolation?",
+        "options": [
+            "Only for animation",
+            "Using previous frame data to smooth movement and reduce jittering",
+            "Only for graphics",
+            "A physics feature"
+        ],
+        "correctAnswer": "Using previous frame data to smooth movement and reduce jittering",
+        "explanation": "Interpolation smooths physics-based movement by interpolating between frames."
+    },
+    {
+        "question": "What does Body Type 'Static' mean?",
+        "options": [
+            "Only visual",
+            "Object doesn't move and doesn't use physics calculations",
+            "Only for animations",
+            "A physics mode"
+        ],
+        "correctAnswer": "Object doesn't move and doesn't use physics calculations",
+        "explanation": "Static bodies are optimized for environmental objects like walls and ground that don't move."
+    },
+    {
+        "question": "What does Body Type 'Dynamic' mean?",
+        "options": [
+            "Only visual",
+            "Object is affected by forces, gravity, and collisions",
+            "Only for moving objects",
+            "A physics mode"
+        ],
+        "correctAnswer": "Object is affected by forces, gravity, and collisions",
+        "explanation": "Dynamic bodies are fully physics-enabled, responding to forces and gravity."
+    }
+]

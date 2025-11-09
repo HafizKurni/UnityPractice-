@@ -1,0 +1,365 @@
+[
+    {
+        "question": "What is the purpose of the TryGetComponent() method for component retrieval?",
+        "options": [
+            "It always adds a new component if one doesn’t exist.",
+            "It attempts to get the component of the specified type, if it exists, without throwing an error if it doesn’t.",
+            "It only works for built-in Unity components.",
+            "It returns a boolean indicating if the component is active."
+        ],
+        "correctAnswer": "It attempts to get the component of the specified type, if it exists, without throwing an error if it doesn’t.",
+        "explanation": "The purpose of TryGetComponent() is to safely attempt to get a component of the specified type, returning false if it's not present, without throwing an error."
+    },
+    {
+        "question": "In Unity’s Build Settings, what does the “Scenes in Build” pane primarily control?",
+        "options": [
+            "The visual quality of scenes.",
+            "The scenes included in the final application and their loading order.",
+            "The number of GameObjects in each scene.",
+            "The lighting settings for all scenes."
+        ],
+        "correctAnswer": "The scenes included in the final application and their loading order.",
+        "explanation": "The 'Scenes in Build' pane lets you select which scenes are packaged into your final build, and in which order they will load."
+    },
+    {
+        "question": "What is the Transform at the top of a hierarchy of Transforms?",
+        "options": [
+            "Root node",
+            "Parent",
+            "Root Transform",
+            "Transform Component"
+        ],
+        "correctAnswer": "Root Transform",
+        "explanation": "The root transform is the top-most transform in a hierarchy, representing the base object from which all children are derived."
+    },
+    {
+        "question": "What is the abbreviation for In App Purchase?",
+        "options": [
+            "IAP",
+            "LTV",
+            "MAU",
+            "ARPPU"
+        ],
+        "correctAnswer": "IAP",
+        "explanation": "IAP stands for 'In App Purchase', referring to features or items purchased within an app."
+    },
+    {
+        "question": "What is the value of an animatable property, set at a specific point in time?",
+        "options": [
+            "Animation Event",
+            "Animation Key",
+            "Keyframe",
+            "Animation Parameter"
+        ],
+        "correctAnswer": "Animation Key",
+        "explanation": "An animation key refers to the specific value of a property at a particular moment, which defines a point on an animation curve."
+    },
+    {
+        "question": "What is a foundational practice for tracking changes, collaborating with teams, and maintaining project integrity in Unity development?",
+        "options": [
+            "Using only default settings",
+            "Setting up version control systems",
+            "Avoiding external tools",
+            "Disabling all project settings"
+        ],
+        "correctAnswer": "Setting up version control systems",
+        "explanation": "Setting up version control systems is essential for tracking changes, team collaboration, and maintaining project integrity in Unity development."
+    },
+    {
+        "question": "What is an Audio Mixer Group within the Audio Mixer?",
+        "options": [
+            "A single audio clip.",
+            "A signal chain or bus where volume, pitch, and effects can be applied.",
+            "A snapshot of audio settings.",
+            "A component for playing 3D spatial audio."
+        ],
+        "correctAnswer": "A signal chain or bus where volume, pitch, and effects can be applied.",
+        "explanation": "An Audio Mixer Group is a signal chain or bus where you can control volume, pitch, and apply effects to audio."
+    },
+    {
+        "question": "The Shape section of a particle system defines the geometry of the:",
+        "options": [
+            "Particles themselves",
+            "Collision bounds",
+            "Emitter",
+            "Force field"
+        ],
+        "correctAnswer": "Emitter",
+        "explanation": "The Shape section defines the geometry of the emitter in a particle system."
+    },
+    {
+        "question": "What is a collection of files and data from Unity projects, or elements of projects, compressed and stored in one file with the .unitypackage extension?",
+        "options": [
+            "UPM package",
+            "Asset package",
+            "Bundled package",
+            "Asset Store package"
+        ],
+        "correctAnswer": "Asset package",
+        "explanation": "An Asset package collects and compresses Unity project data into a single .unitypackage file."
+    },
+    {
+        "question": "The process of creating a Nav Mesh from the level geometry marked as Navigation Static is called:",
+        "options": [
+            "Generating",
+            "Compiling",
+            "Baking",
+            "Rendering"
+        ],
+        "correctAnswer": "Baking",
+        "explanation": "Baking is the process of creating a Nav Mesh from level geometry marked as Navigation Static."
+    },
+    {
+        "question": "What is a group of players with at least one similar characteristic?",
+        "options": [
+            "Segment",
+            "Cohort",
+            "All Spenders",
+            "New Users"
+        ],
+        "correctAnswer": "Cohort",
+        "explanation": "A group of players with at least one similar characteristic."
+    },
+    {
+        "question": "What does MAU** stand for?**",
+        "options": [
+            "Monthly Active Users",
+            "Monetization Average User",
+            "Mobile App Usage",
+            "Market Analysis Unit"
+        ],
+        "correctAnswer": "Monthly Active Users",
+        "explanation": "(Monthly Active Users) The number of players who started a session within the last 30 days."
+    },
+    {
+        "question": "What is an interface for retargeting animation from one rig to another?",
+        "options": [
+            "Avatar Mask",
+            "Human template",
+            "Avatar",
+            "Rigging"
+        ],
+        "correctAnswer": "Avatar",
+        "explanation": "An interface for retargeting animation from one rig to another."
+    },
+    {
+        "question": "What stores information about how light passes through space in your scene, and can improve lighting on moving objects and static LOD scenery?",
+        "options": [
+            "Lightmap",
+            "Reflection Probe",
+            "Light Probe",
+            "GI Cache"
+        ],
+        "correctAnswer": "Light Probe",
+        "explanation": "Light probes store information about how light passes through space in your scene. A collection of light probes arranged within a given space can improve lighting on moving objects and static LOD scenery within that space."
+    },
+    {
+        "question": "What is the set of states in an Animator Controller that a character or animated GameObject can be in, along with a set of transitions between those states and a variable to remember the current state?",
+        "options": [
+            "Animation Layer",
+            "Animation State Machine",
+            "State Machine",
+            "Animator Controller"
+        ],
+        "correctAnswer": "State Machine",
+        "explanation": "The set of states in an Animator Controller that a character or animated GameObject can be in, along with a set of transitions between those states and a variable to remember the current state."
+    },
+    {
+        "question": "What is the benefit of using Scripts Only Build during development?",
+        "options": [
+            "It rebuilds the entire project faster.",
+            "It significantly improves iteration times by only rebuilding changed code.",
+            "It optimizes the game for release.",
+            "It disables all non-script components."
+        ],
+        "correctAnswer": "It significantly improves iteration times by only rebuilding changed code.",
+        "explanation": "The benefit of using Scripts Only Build during development is that it significantly improves iteration times by only rebuilding changed code."
+    },
+    {
+        "question": "What is the average number of sessions per person playing on a given day, also known as Average Number of Sessions per DAU?",
+        "options": [
+            "Sessions per User",
+            "Total Sessions Today",
+            "Total Daily Playing Time",
+            "Sticky Factor"
+        ],
+        "correctAnswer": "Sessions per User",
+        "explanation": "The average number of sessions per person playing on a given day. Also known as Average Number of Sessions per DAU."
+    },
+    {
+        "question": "What is an audio filter that passes high frequencies of an AudioSource and cuts off signals with frequencies lower than the Cutoff Frequency?",
+        "options": [
+            "Audio Low Pass Filter",
+            "Audio High Pass Filter",
+            "Audio Distortion Filter",
+            "Audio Effect"
+        ],
+        "correctAnswer": "Audio High Pass Filter",
+        "explanation": "An audio filter that passes high frequencies of an AudioSource and cuts off signals with frequencies lower than the Cutoff Frequency."
+    },
+    {
+        "question": "Which US law applies to apps that collect personal information and are targeted to children under the age of 13?",
+        "options": [
+            "GDPR",
+            "COPPA",
+            "HIPAA",
+            "CCPA"
+        ],
+        "correctAnswer": "COPPA",
+        "explanation": "(Children’s Online Privacy Protection Act) COPPA is a US law that applies to apps that collect personal information and are targeted to children under the age of 13."
+    },
+    {
+        "question": "What are events dispatched to the Analytics Service by instances of your applications to provide insights into player behavior?",
+        "options": [
+            "Custom Events",
+            "Core Events",
+            "Analytics Events",
+            "Standard Event"
+        ],
+        "correctAnswer": "Analytics Events",
+        "explanation": "Events dispatched to the Analytics Service by instances of your applications to provide insights into player behavior."
+    },
+    {
+        "question": "What is the abbreviation for Unity In App Purchase?",
+        "options": [
+            "Unity Analytics",
+            "Unity IAP",
+            "Unity Ads",
+            "Unity Cloud"
+        ],
+        "correctAnswer": "Unity IAP",
+        "explanation": "Abbreviation of Unity In App Purchase."
+    },
+    {
+        "question": "This light type emits in a cone, with the light spreading out as it gets farther from the source:",
+        "options": [
+            "Point",
+            "Spot",
+            "Area",
+            "Directional"
+        ],
+        "correctAnswer": "Spot",
+        "explanation": "The Spot light type emits in a cone, with the light spreading out as it gets farther from the source."
+    },
+    {
+        "question": "Which audio compression format is recommended for short, frequently used sounds like footsteps, offering a balance between file size and quick decoding?",
+        "options": [
+            "MP3",
+            "ADPCM",
+            "Vorbis",
+            "WAV"
+        ],
+        "correctAnswer": "ADPCM",
+        "explanation": "ADPCM is the recommended audio compression format for short, frequently used sounds like footsteps, offering a balance between file size and quick decoding."
+    },
+    {
+        "question": "What is the percentage of players who returned to your game one day after playing the first time?",
+        "options": [
+            "Day 7 Retention",
+            "Day 30 Retention",
+            "Day 1 Retention",
+            "Conversion Rate"
+        ],
+        "correctAnswer": "Day 1 Retention",
+        "explanation": "The percentage of players who returned to your game one day after playing the first time."
+    },
+    {
+        "question": "What is a graph within an Animator Controller that controls the interaction of Animation States?",
+        "options": [
+            "Animator Controller",
+            "Animation Layer",
+            "Animation State Machine",
+            "Animation Transition"
+        ],
+        "correctAnswer": "Animation State Machine",
+        "explanation": "A graph within an Animator Controller that controls the interaction of Animation States."
+    },
+    {
+        "question": "What is the name of Unity’s sophisticated animation system, recommended for most situations due to its performance with complex character animations?",
+        "options": [
+            "Legacy Animation System",
+            "Mecanim Animation System",
+            "Keyframe Animation System",
+            "Sprite Animation System"
+        ],
+        "correctAnswer": "Mecanim Animation System",
+        "explanation": "Unity’s sophisticated animation system, recommended for most situations due to its performance with complex character animations, is the Mecanim Animation System."
+    },
+    {
+        "question": "What does FPS** refer to?**",
+        "options": [
+            "First Person Shooter",
+            "Frames Per Second",
+            "Both A and B",
+            "Field Production System"
+        ],
+        "correctAnswer": "Both A and B",
+        "explanation": "See first person shooter, frames per second."
+    },
+    {
+        "question": "What is a node in a Blend Tree graph that blends animation clip nodes?",
+        "options": [
+            "Animation Clip Node",
+            "Direct Blend Tree",
+            "Blend Node",
+            "Animation Blend Tree"
+        ],
+        "correctAnswer": "Blend Node",
+        "explanation": "A node in a Blend Tree graph that blends animation clip nodes."
+    },
+    {
+        "question": "What is the frequency at which consecutive frames are displayed in a running game?",
+        "options": [
+            "VSync",
+            "VBlank",
+            "Frames per second",
+            "Refresh Rate"
+        ],
+        "correctAnswer": "Frames per second",
+        "explanation": "The frequency at which consecutive frames are displayed in a running game."
+    },
+    {
+        "question": "What is Global Illumination (GI) in Unity?",
+        "options": [
+            "A technique for applying direct light from light sources.",
+            "A set of techniques that model both direct and indirect lighting for realistic results.",
+            "A post-processing effect for screen-space reflections.",
+            "A method for baking textures."
+        ],
+        "correctAnswer": "A set of techniques that model both direct and indirect lighting for realistic results.",
+        "explanation": "Global Illumination (GI) in Unity is a set of techniques that model both direct and indirect lighting for realistic results."
+    },
+    {
+        "question": "What type of build includes debug symbols and enables the Profiler?",
+        "options": [
+            "Release Build",
+            "Development Build",
+            "Production Build",
+            "Staging Build"
+        ],
+        "correctAnswer": "Development Build",
+        "explanation": "A development build includes debug symbols and enables the Profiler."
+    },
+    {
+        "question": "Which of the following is a common C# control flow statement used for conditional logic?",
+        "options": [
+            "for loop",
+            "if/else statement",
+            "while loop",
+            "Debug.Log()"
+        ],
+        "correctAnswer": "if/else statement",
+        "explanation": "The if/else statement is a common C# control flow statement used for conditional logic."
+    },
+    {
+        "question": "Light Probes are used to:",
+        "options": [
+            "Generate dynamic shadows",
+            "Sample baked lighting at specific points in a scene",
+            "Illuminate individual objects in real-time",
+            "Detect player proximity"
+        ],
+        "correctAnswer": "Sample baked lighting at specific points in a scene",
+        "explanation": "Light Probes are used to sample baked lighting at specific points in a scene."
+    }
+]

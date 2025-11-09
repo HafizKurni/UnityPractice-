@@ -1,0 +1,552 @@
+[
+    {
+        "question": "What is an Animator Controller used for in Unity?",
+        "options": [
+            "To control the playback of animation clips on a GameObject",
+            "To create 3D models",
+            "To manage audio sources",
+            "To bake lighting data"
+        ],
+        "correctAnswer": "To control the playback of animation clips on a GameObject",
+        "explanation": "An Animator Controller manages animation states and their transitions, controlling how animations blend and play on GameObjects."
+    },
+    {
+        "question": "What types of parameters can you define in an Animator Controller?",
+        "options": [
+            "Boolean, Integer, Float, Trigger",
+            "String, Audio Clip, Vector3",
+            "Texture, Material, Shader",
+            "Layer, Mask, Rig"
+        ],
+        "correctAnswer": "Boolean, Integer, Float, Trigger",
+        "explanation": "Animator Controllers use Boolean, Integer, Float, and Trigger parameters to control the flow between animation states."
+    },
+    {
+        "question": "What does a transition between animation states usually depend on?",
+        "options": [
+            "Time of day",
+            "Parameter conditions in the Animator Controller",
+            "Color of the GameObject",
+            "Number of lights in the scene"
+        ],
+        "correctAnswer": "Parameter conditions in the Animator Controller",
+        "explanation": "Transitions between states in an Animator Controller are governed by conditions based on parameter values."
+    },
+    {
+        "question": "What is the purpose of the 'Any State' node in an Animator Controller?",
+        "options": [
+            "To start animation from any other state without conditions",
+            "To provide a global transition to another state from any current state",
+            "To stop all animations",
+            "To store default animation clips"
+        ],
+        "correctAnswer": "To provide a global transition to another state from any current state",
+        "explanation": "'Any State' allows transitions to specified states regardless of the current state, based on conditions, avoiding the need to create transitions from every state."
+    },
+    {
+        "question": "What is an Animation Clip?",
+        "options": [
+            "A sequence of movements defined over time used to animate a GameObject",
+            "A static image",
+            "A sound effect",
+            "A material property"
+        ],
+        "correctAnswer": "A sequence of movements defined over time used to animate a GameObject",
+        "explanation": "Animation Clips contain data for animating properties of GameObjects over time, including position, rotation, and other values."
+    },
+    {
+        "question": "How can you create a new animation state in an Animator Controller?",
+        "options": [
+            "By importing an animation clip and adding it to the Animator Controller",
+            "By creating a new GameObject",
+            "By modifying the Physics settings",
+            "By baking lighting"
+        ],
+        "correctAnswer": "By importing an animation clip and adding it to the Animator Controller",
+        "explanation": "Animation states are created by adding animation clips to the Animator Controller, either by dragging them in or right-clicking to create states."
+    },
+    {
+        "question": "What is the function of Animator Layers?",
+        "options": [
+            "To allow multiple animations to be blended and played on different parts of a GameObject",
+            "To organize scripts in the project",
+            "To bake shadows",
+            "To control UI elements"
+        ],
+        "correctAnswer": "To allow multiple animations to be blended and played on different parts of a GameObject",
+        "explanation": "Animator Layers enable complex animation blending and layering, allowing different animations to control different body parts simultaneously."
+    },
+    {
+        "question": "What is a Trigger parameter used for in animation transitions?",
+        "options": [
+            "To trigger a one-time transition when activated",
+            "To hold integer values",
+            "To blend between animations continuously",
+            "To define motion paths"
+        ],
+        "correctAnswer": "To trigger a one-time transition when activated",
+        "explanation": "Triggers cause transitions to happen once when set, then automatically reset, making them ideal for one-time events like attacks or jumps."
+    },
+    {
+        "question": "What is the Animator Window used for?",
+        "options": [
+            "To visualize and edit the Animator Controller's states and transitions",
+            "To edit materials",
+            "To write scripts",
+            "To import assets"
+        ],
+        "correctAnswer": "To visualize and edit the Animator Controller's states and transitions",
+        "explanation": "The Animator Window provides a visual graph interface for designing and managing animation states and their transitions."
+    },
+    {
+        "question": "What is animation blending?",
+        "options": [
+            "Playing multiple animations simultaneously with weights controlling their effect",
+            "Deleting unwanted animations",
+            "Converting 2D to 3D animations",
+            "Compressing animation files"
+        ],
+        "correctAnswer": "Playing multiple animations simultaneously with weights controlling their effect",
+        "explanation": "Animation blending occurs when multiple animations are played at the same time, with weights determining how much each animation affects the final result."
+    },
+    {
+        "question": "What is a Blend Tree used for?",
+        "options": [
+            "To smoothly blend multiple animations based on parameter values",
+            "To store audio files",
+            "To organize project folders",
+            "To create particle effects"
+        ],
+        "correctAnswer": "To smoothly blend multiple animations based on parameter values",
+        "explanation": "Blend Trees allow smooth blending between multiple animations using parameters like speed or direction, ideal for locomotion systems."
+    },
+    {
+        "question": "What does the 'Has Exit Time' property control in a transition?",
+        "options": [
+            "Whether the transition waits for the current animation to finish or reach a certain point before transitioning",
+            "The speed of the animation",
+            "The color of the transition line",
+            "Whether the animation loops"
+        ],
+        "correctAnswer": "Whether the transition waits for the current animation to finish or reach a certain point before transitioning",
+        "explanation": "When 'Has Exit Time' is checked, the transition waits for the animation to complete or reach a specified time before transitioning. Unchecking allows immediate transitions based on conditions."
+    },
+    {
+        "question": "What is animation retargeting in Unity?",
+        "options": [
+            "The ability to apply the same animations to different humanoid character models",
+            "Changing animation speed",
+            "Reversing animation playback",
+            "Converting animations to video files"
+        ],
+        "correctAnswer": "The ability to apply the same animations to different humanoid character models",
+        "explanation": "Retargeting allows animations created for one humanoid character to be reused on different humanoid models with different proportions, using the Avatar system."
+    },
+    {
+        "question": "What is required for animation retargeting to work in Unity?",
+        "options": [
+            "A configured Avatar for humanoid models",
+            "Only generic rig types",
+            "Special animation file formats",
+            "Third-party plugins"
+        ],
+        "correctAnswer": "A configured Avatar for humanoid models",
+        "explanation": "Retargeting requires a properly configured Avatar that maps the bone structure of the humanoid model to Unity's standard humanoid skeleton."
+    },
+    {
+        "question": "What is the Animation Window used for?",
+        "options": [
+            "To create and edit animation clips directly in Unity",
+            "To compile scripts",
+            "To manage network connections",
+            "To configure build settings"
+        ],
+        "correctAnswer": "To create and edit animation clips directly in Unity",
+        "explanation": "The Animation Window allows you to create, view, and edit animation clips, add keyframes, and adjust animation curves."
+    },
+    {
+        "question": "What is a keyframe in animation?",
+        "options": [
+            "A frame that marks a specific value of an animated property at a point in time",
+            "A security key for Unity projects",
+            "A type of GameObject",
+            "A lighting setting"
+        ],
+        "correctAnswer": "A frame that marks a specific value of an animated property at a point in time",
+        "explanation": "Keyframes define the value of animated properties at specific times. Unity interpolates between keyframes to create smooth animation."
+    },
+    {
+        "question": "What are the two modes available in the Animation Window timeline view?",
+        "options": [
+            "Dopesheet and Curves",
+            "2D and 3D",
+            "Edit and Play",
+            "Manual and Automatic"
+        ],
+        "correctAnswer": "Dopesheet and Curves",
+        "explanation": "Dopesheet mode shows keyframes as a timeline, while Curves mode displays how values change over time as graphs for precise editing."
+    },
+    {
+        "question": "What is an Animation Event?",
+        "options": [
+            "A function call triggered at a specific point during animation playback",
+            "A type of animation clip",
+            "A transition between states",
+            "A parameter type"
+        ],
+        "correctAnswer": "A function call triggered at a specific point during animation playback",
+        "explanation": "Animation Events allow you to call script functions at specific frames during animation playback, useful for triggering sounds, effects, or gameplay logic."
+    },
+    {
+        "question": "What types of parameters can Animation Events pass to functions?",
+        "options": [
+            "Float, Int, String, or Object reference",
+            "Only strings",
+            "Only integers",
+            "No parameters allowed"
+        ],
+        "correctAnswer": "Float, Int, String, or Object reference",
+        "explanation": "Animation Events support functions with zero or one parameter, which can be a float, int, string, object reference, or AnimationEvent object."
+    },
+    {
+        "question": "What is Root Motion in Unity?",
+        "options": [
+            "Animation-driven character movement where the animation itself moves the character",
+            "A type of physics simulation",
+            "A rendering technique",
+            "A scripting method"
+        ],
+        "correctAnswer": "Animation-driven character movement where the animation itself moves the character",
+        "explanation": "Root Motion allows animations to control character movement, making the motion match the animation precisely rather than using script-driven movement."
+    },
+    {
+        "question": "How do you enable Root Motion for a character?",
+        "options": [
+            "Check 'Apply Root Motion' on the Animator component",
+            "Add a Rigidbody component",
+            "Change the animation type to Generic",
+            "Enable physics simulation"
+        ],
+        "correctAnswer": "Check 'Apply Root Motion' on the Animator component",
+        "explanation": "Root Motion is enabled by checking the 'Apply Root Motion' checkbox on the Animator component, and requires humanoid animation type."
+    },
+    {
+        "question": "What is an Avatar Mask used for?",
+        "options": [
+            "To specify which body parts an animation layer should affect",
+            "To hide characters from the camera",
+            "To create transparency effects",
+            "To optimize mesh rendering"
+        ],
+        "correctAnswer": "To specify which body parts an animation layer should affect",
+        "explanation": "Avatar Masks allow you to control which parts of a character are affected by animations in a layer, enabling layered animation like upper body actions during locomotion."
+    },
+    {
+        "question": "What are the two blending modes for Animation Layers?",
+        "options": [
+            "Override and Additive",
+            "Replace and Combine",
+            "Multiply and Add",
+            "Blend and Mix"
+        ],
+        "correctAnswer": "Override and Additive",
+        "explanation": "Override mode replaces the animation from previous layers, while Additive mode adds the layer's animation on top of previous layers."
+    },
+    {
+        "question": "What is Inverse Kinematics (IK) in Unity?",
+        "options": [
+            "A technique where the position of an end point (like a hand) determines the rotation of joints leading to it",
+            "A type of animation clip",
+            "A rendering method",
+            "A physics calculation"
+        ],
+        "correctAnswer": "A technique where the position of an end point (like a hand) determines the rotation of joints leading to it",
+        "explanation": "IK works backwards from the desired end position (like placing a hand on an object) to calculate the required joint rotations, opposite of forward kinematics."
+    },
+    {
+        "question": "What must be enabled in an Animator Layer to use IK through scripting?",
+        "options": [
+            "IK Pass checkbox",
+            "Root Motion",
+            "Animation Events",
+            "Blend Tree option"
+        ],
+        "correctAnswer": "IK Pass checkbox",
+        "explanation": "Enabling IK Pass on a layer sends the OnAnimatorIK callback to scripts, allowing you to implement inverse kinematics through code."
+    },
+    {
+        "question": "Which Animator function is used to set IK position for limbs?",
+        "options": [
+            "SetIKPosition()",
+            "MoveIK()",
+            "PlaceLimb()",
+            "SetBonePosition()"
+        ],
+        "correctAnswer": "SetIKPosition()",
+        "explanation": "SetIKPosition() is used along with SetIKPositionWeight() to set the target position and influence of IK for limbs like hands and feet."
+    },
+    {
+        "question": "What is the purpose of the Animation Rigging package?",
+        "options": [
+            "To add procedural animation and runtime constraints to animated characters",
+            "To create 3D models",
+            "To compress animation files",
+            "To generate audio"
+        ],
+        "correctAnswer": "To add procedural animation and runtime constraints to animated characters",
+        "explanation": "The Animation Rigging package provides tools and constraints for creating procedural animations that respond to runtime conditions, complementing keyframed animations."
+    },
+    {
+        "question": "What is a constraint in the Animation Rigging system?",
+        "options": [
+            "A rule that controls how bones can be moved and rotated",
+            "A type of animation clip",
+            "A GameObject component for physics",
+            "A rendering setting"
+        ],
+        "correctAnswer": "A rule that controls how bones can be moved and rotated",
+        "explanation": "Constraints define rules for bone behavior, such as making a bone look at a target or follow another object's position."
+    },
+    {
+        "question": "What is the default state in an Animator Controller?",
+        "options": [
+            "The state the animator starts in when first activated, displayed in orange/brown",
+            "The last state created",
+            "The longest animation",
+            "The state with the most transitions"
+        ],
+        "correctAnswer": "The state the animator starts in when first activated, displayed in orange/brown",
+        "explanation": "The default state is where the state machine begins. It's visually distinguished by its orange/brown color and can be changed by right-clicking another state."
+    },
+    {
+        "question": "What does the Transition Duration property control?",
+        "options": [
+            "How long the blend between two animations takes",
+            "The speed of the animation",
+            "The size of the state node",
+            "The color of the transition"
+        ],
+        "correctAnswer": "How long the blend between two animations takes",
+        "explanation": "Transition Duration sets the time (in seconds or normalized time) over which two animations blend together during a transition."
+    },
+    {
+        "question": "What is the Transition Offset property used for?",
+        "options": [
+            "To specify what point in the destination animation to start from during transition",
+            "To delay the entire animation",
+            "To change animation speed",
+            "To adjust the camera position"
+        ],
+        "correctAnswer": "To specify what point in the destination animation to start from during transition",
+        "explanation": "Transition Offset determines where in the target animation the transition begins, allowing better synchronization between animations."
+    },
+    {
+        "question": "What is the difference between Generic and Humanoid animation types?",
+        "options": [
+            "Humanoid uses the Avatar system for retargeting; Generic is for non-humanoid or custom rigs",
+            "Generic is faster than Humanoid",
+            "Humanoid only works with 2D",
+            "There is no difference"
+        ],
+        "correctAnswer": "Humanoid uses the Avatar system for retargeting; Generic is for non-humanoid or custom rigs",
+        "explanation": "Humanoid animation type enables the Avatar system for retargeting and IK on bipedal characters. Generic is for everything else and doesn't support retargeting."
+    },
+    {
+        "question": "What does normalizing animation weights mean?",
+        "options": [
+            "Making the sum of all blend weights equal to one",
+            "Setting all weights to zero",
+            "Removing all animations",
+            "Converting weights to integers"
+        ],
+        "correctAnswer": "Making the sum of all blend weights equal to one",
+        "explanation": "Normalized weights ensure that the combined effect of all blended animations equals 100%, maintaining consistent motion intensity."
+    },
+    {
+        "question": "How do you add a keyframe in the Animation Window?",
+        "options": [
+            "By double-clicking on the curve or timeline, or clicking the keyframe button",
+            "By pressing Spacebar",
+            "By right-clicking the GameObject",
+            "Keyframes are added automatically"
+        ],
+        "correctAnswer": "By double-clicking on the curve or timeline, or clicking the keyframe button",
+        "explanation": "Keyframes can be added by double-clicking the curve, right-clicking to use the context menu, or clicking the keyframe button while previewing."
+    },
+    {
+        "question": "What are tangents in animation curves?",
+        "options": [
+            "Controls that determine the slope and shape of the curve between keyframes",
+            "The endpoints of animations",
+            "Types of animation clips",
+            "Camera angles"
+        ],
+        "correctAnswer": "Controls that determine the slope and shape of the curve between keyframes",
+        "explanation": "Each keyframe has tangents (incoming and outgoing) that control how the curve interpolates between keyframes, affecting animation smoothness."
+    },
+    {
+        "question": "What tangent mode automatically prevents curves from overshooting target values?",
+        "options": [
+            "Clamped Auto",
+            "Free Smooth",
+            "Linear",
+            "Constant"
+        ],
+        "correctAnswer": "Clamped Auto",
+        "explanation": "Clamped Auto is the default tangent mode that automatically adjusts to create smooth curves while preventing overshooting beyond keyframe values."
+    },
+    {
+        "question": "What is Sub-State Machine in an Animator Controller?",
+        "options": [
+            "A group of states organized together that can be treated as a single state",
+            "A type of animation clip",
+            "A physics system",
+            "A rendering feature"
+        ],
+        "correctAnswer": "A group of states organized together that can be treated as a single state",
+        "explanation": "Sub-State Machines help organize complex state machines by grouping related states together, making the controller easier to manage."
+    },
+    {
+        "question": "What does the OnAnimatorMove callback allow you to do?",
+        "options": [
+            "Override and customize how Root Motion is applied to a character",
+            "Delete animations",
+            "Create new states",
+            "Modify textures"
+        ],
+        "correctAnswer": "Override and customize how Root Motion is applied to a character",
+        "explanation": "OnAnimatorMove is called on every frame when Root Motion is enabled, allowing custom processing of the animation's position and rotation changes."
+    },
+    {
+        "question": "What is animation preview mode in the Animation Window?",
+        "options": [
+            "A mode that allows you to see animations play in the Scene view without entering Play mode",
+            "A rendering quality setting",
+            "A type of camera view",
+            "A debugging tool"
+        ],
+        "correctAnswer": "A mode that allows you to see animations play in the Scene view without entering Play mode",
+        "explanation": "Preview mode lets you scrub through and view animations in the editor without running the game, useful for editing and reviewing animations."
+    },
+    {
+        "question": "What are Solo and Mute checkboxes on transitions used for?",
+        "options": [
+            "To control which transitions are active during animation preview",
+            "To delete transitions",
+            "To rename states",
+            "To adjust animation speed"
+        ],
+        "correctAnswer": "To control which transitions are active during animation preview",
+        "explanation": "Solo makes only that transition active for preview, while Mute disables the transition during preview, helping test specific transition paths."
+    },
+    {
+        "question": "What is a 1D Blend Tree?",
+        "options": [
+            "A Blend Tree that blends animations based on a single parameter",
+            "A Blend Tree for 2D games only",
+            "A type of state machine",
+            "A rendering technique"
+        ],
+        "correctAnswer": "A Blend Tree that blends animations based on a single parameter",
+        "explanation": "1D Blend Trees blend multiple animations along a single axis (like speed), ideal for simple blending scenarios like walk-to-run transitions."
+    },
+    {
+        "question": "What is a 2D Blend Tree used for?",
+        "options": [
+            "Blending animations based on two parameters, like horizontal and vertical movement",
+            "Creating 2D sprites",
+            "Managing UI animations",
+            "Controlling particle effects"
+        ],
+        "correctAnswer": "Blending animations based on two parameters, like horizontal and vertical movement",
+        "explanation": "2D Blend Trees blend animations using two parameters simultaneously, perfect for directional movement combining forward/back and left/right."
+    },
+    {
+        "question": "What is the purpose of animation compression?",
+        "options": [
+            "To reduce the file size and memory usage of animation clips",
+            "To speed up animations",
+            "To make animations look better",
+            "To add more keyframes"
+        ],
+        "correctAnswer": "To reduce the file size and memory usage of animation clips",
+        "explanation": "Animation compression reduces memory footprint and file size by removing redundant data, with adjustable quality settings to balance size and accuracy."
+    },
+    {
+        "question": "What does the Animator.SetFloat() method do?",
+        "options": [
+            "Sets the value of a Float parameter in the Animator Controller",
+            "Changes animation speed",
+            "Moves the GameObject",
+            "Adjusts camera zoom"
+        ],
+        "correctAnswer": "Sets the value of a Float parameter in the Animator Controller",
+        "explanation": "SetFloat() updates Float parameter values from scripts, which can then drive transitions or blend tree values in the Animator Controller."
+    },
+    {
+        "question": "What is animation sampling?",
+        "options": [
+            "Evaluating an animation at a specific time to get the values of animated properties",
+            "Recording new animations",
+            "Deleting animation frames",
+            "Converting animation formats"
+        ],
+        "correctAnswer": "Evaluating an animation at a specific time to get the values of animated properties",
+        "explanation": "Sampling retrieves the interpolated values of animated properties at any point in time, used for preview, playback, and custom animation systems."
+    },
+    {
+        "question": "What is the Animation.Play() method used for?",
+        "options": [
+            "To play a specific animation on the legacy Animation component",
+            "To create new animations",
+            "To delete animations",
+            "To modify animation speed"
+        ],
+        "correctAnswer": "To play a specific animation on the legacy Animation component",
+        "explanation": "Animation.Play() is used with the legacy Animation component (not Animator) to play animation clips by name."
+    },
+    {
+        "question": "What is the benefit of using animation layers for character animation?",
+        "options": [
+            "Allows separate control of different body parts simultaneously, like upper and lower body",
+            "Makes animations load faster",
+            "Reduces GameObject count",
+            "Improves graphics quality"
+        ],
+        "correctAnswer": "Allows separate control of different body parts simultaneously, like upper and lower body",
+        "explanation": "Layers enable independent animation of different body parts, such as running with the legs while shooting with the arms using avatar masks."
+    },
+    {
+        "question": "What does animation looping do?",
+        "options": [
+            "Makes the animation repeat continuously from start to finish",
+            "Stops the animation",
+            "Reverses the animation",
+            "Deletes the animation"
+        ],
+        "correctAnswer": "Makes the animation repeat continuously from start to finish",
+        "explanation": "Loop settings in animation import options or clip properties determine whether an animation plays once or repeats endlessly."
+    },
+    {
+        "question": "What is the purpose of the Animator.GetCurrentAnimatorStateInfo() method?",
+        "options": [
+            "To retrieve information about the current animation state being played",
+            "To create new states",
+            "To delete the animator",
+            "To pause all animations"
+        ],
+        "correctAnswer": "To retrieve information about the current animation state being played",
+        "explanation": "GetCurrentAnimatorStateInfo() returns details about the active state including its name hash, normalized time, length, and other properties useful for scripting."
+    },
+    {
+        "question": "What is mecanim in Unity?",
+        "options": [
+            "Unity's animation system supporting retargeting, blend trees, and IK for humanoid characters",
+            "A 3D modeling tool",
+            "A physics engine",
+            "A rendering pipeline"
+        ],
+        "correctAnswer": "Unity's animation system supporting retargeting, blend trees, and IK for humanoid characters",
+        "explanation": "Mecanim is Unity's sophisticated animation system introduced for humanoid characters, providing advanced features like retargeting and the Animator Controller."
+    }
+]

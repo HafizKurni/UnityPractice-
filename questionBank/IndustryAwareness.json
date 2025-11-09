@@ -1,0 +1,497 @@
+[
+    {
+        "question": "What is the gaming industry?",
+        "options": [
+            "Only console manufacturers",
+            "A multi-billion dollar sector encompassing game development, publishing, platforms, and players",
+            "Only mobile gaming",
+            "Video game collections"
+        ],
+        "correctAnswer": "A multi-billion dollar sector encompassing game development, publishing, platforms, and players",
+        "explanation": "The gaming industry includes developers, publishers, platform holders, hardware manufacturers, and service providers."
+    },
+    {
+        "question": "What is the approximate global gaming market size in 2024-2025?",
+        "options": [
+            "Less than $50 billion",
+            "Around $187-200 billion",
+            "Only $10 billion",
+            "$500+ billion"
+        ],
+        "correctAnswer": "Around $187-200 billion",
+        "explanation": "The global games industry reached approximately $187.8 billion in 2024 with continued growth projected for 2025."
+    },
+    {
+        "question": "What are the major gaming platforms?",
+        "options": [
+            "Only consoles",
+            "PC, Console, Mobile, and Cloud",
+            "Only mobile",
+            "Virtual reality only"
+        ],
+        "correctAnswer": "PC, Console, Mobile, and Cloud",
+        "explanation": "The gaming ecosystem includes traditional consoles (PlayStation, Xbox), PC gaming, mobile gaming, and emerging cloud gaming services."
+    },
+    {
+        "question": "What is mobile gaming's market share compared to console and PC?",
+        "options": [
+            "Very small",
+            "Nearly as large as console and PC combined",
+            "Significantly smaller",
+            "Doesn't exist"
+        ],
+        "correctAnswer": "Nearly as large as console and PC combined",
+        "explanation": "Mobile gaming represents a massive market segment, driving industry growth and attracting major publisher investment."
+    },
+    {
+        "question": "What is Steam?",
+        "options": [
+            "A heating system",
+            "A social media platform",
+            "The largest PC digital game distribution platform",
+            "A console manufacturer"
+        ],
+        "correctAnswer": "The largest PC digital game distribution platform",
+        "explanation": "Steam, owned by Valve, dominates PC game distribution with millions of titles and a massive user base."
+    },
+    {
+        "question": "What revenue split does Steam typically offer publishers?",
+        "options": [
+            "50/50",
+            "90/10",
+            "70/30 (Valve takes 30%)",
+            "60/40"
+        ],
+        "correctAnswer": "70/30 (Valve takes 30%)",
+        "explanation": "Steam takes 30% of game sales revenue, with developers keeping 70%, though tiered options exist for very successful games."
+    },
+    {
+        "question": "What is the Epic Games Store?",
+        "options": [
+            "A game development company",
+            "A competitor to Steam offering PC game distribution",
+            "Only for Unreal Engine games",
+            "A hardware manufacturer"
+        ],
+        "correctAnswer": "A competitor to Steam offering PC game distribution",
+        "explanation": "The Epic Games Store is a newer PC distribution platform competing with Steam, offering developers a more favorable revenue split."
+    },
+    {
+        "question": "What revenue split does Epic Games Store offer?",
+        "options": [
+            "70/30",
+            "88/12 (developers keep 88%)",
+            "50/50",
+            "60/40"
+        ],
+        "correctAnswer": "88/12 (developers keep 88%)",
+        "explanation": "Epic Games Store offers developers 88% of revenue while taking 12%, more favorable than Steam's standard 30% cut."
+    },
+    {
+        "question": "What is itch.io?",
+        "options": [
+            "A disease",
+            "An indie game distribution platform with low barriers to entry",
+            "A console brand",
+            "A game engine"
+        ],
+        "correctAnswer": "An indie game distribution platform with low barriers to entry",
+        "explanation": "Itch.io is a community-driven platform for indie developers to publish games with minimal restrictions and full revenue retention options."
+    },
+    {
+        "question": "What are major console platforms?",
+        "options": [
+            "Only PC",
+            "PlayStation, Xbox, and Nintendo Switch",
+            "Only mobile",
+            "Only PC and Mac"
+        ],
+        "correctAnswer": "PlayStation, Xbox, and Nintendo Switch",
+        "explanation": "The major console manufacturers are Sony (PlayStation), Microsoft (Xbox), and Nintendo (Switch), each with their own digital stores."
+    },
+    {
+        "question": "What is a publisher in the game industry?",
+        "options": [
+            "A printing company",
+            "A company that funds, markets, and distributes games developed by others or in-house",
+            "Only large AAA companies",
+            "A game review site"
+        ],
+        "correctAnswer": "A company that funds, markets, and distributes games developed by others or in-house",
+        "explanation": "Publishers handle financing, marketing, distribution, and post-launch support for games."
+    },
+    {
+        "question": "What is an indie game?",
+        "options": [
+            "Only for PC",
+            "A game developed independently, often by small teams without major publisher backing",
+            "Only for mobile",
+            "A game with no budget"
+        ],
+        "correctAnswer": "A game developed independently, often by small teams without major publisher backing",
+        "explanation": "Indie games are created by independent developers or small studios, often with innovative gameplay or artistic vision."
+    },
+    {
+        "question": "What is cloud gaming?",
+        "options": [
+            "Games only in the cloud",
+            "A service where games run on servers and are streamed to player devices",
+            "Only on streaming platforms",
+            "A future technology"
+        ],
+        "correctAnswer": "A service where games run on servers and are streamed to player devices",
+        "explanation": "Cloud gaming services like Xbox Cloud Gaming, PlayStation Cloud, and NVIDIA GeForce Now allow playing without expensive hardware."
+    },
+    {
+        "question": "What major cloud gaming services exist?",
+        "options": [
+            "Only Xbox Cloud",
+            "Xbox Cloud Gaming, PlayStation Cloud, NVIDIA GeForce Now, Amazon Luna",
+            "Only for PC",
+            "None"
+        ],
+        "correctAnswer": "Xbox Cloud Gaming, PlayStation Cloud, NVIDIA GeForce Now, Amazon Luna",
+        "explanation": "Multiple companies offer cloud gaming services expanding game accessibility across devices."
+    },
+    {
+        "question": "What is Game Pass?",
+        "options": [
+            "A physical card",
+            "Microsoft's subscription service providing access to a large library of games",
+            "Only for console",
+            "A payment method"
+        ],
+        "correctAnswer": "Microsoft's subscription service providing access to a large library of games",
+        "explanation": "Xbox Game Pass offers subscription access to hundreds of games across console, PC, and cloud platforms."
+    },
+    {
+        "question": "What is PlayStation Plus?",
+        "options": [
+            "Only for PS4",
+            "Sony's subscription service providing online play, cloud saves, and game access",
+            "A payment system",
+            "A hardware upgrade"
+        ],
+        "correctAnswer": "Sony's subscription service providing online play, cloud saves, and game access",
+        "explanation": "PlayStation Plus offers online multiplayer, cloud storage, and access to a rotating game library."
+    },
+    {
+        "question": "What is the role of AAA games in the industry?",
+        "options": [
+            "Not important",
+            "High-budget, high-profile releases driving significant revenue and industry trends",
+            "Only for marketing",
+            "Exclusive to consoles"
+        ],
+        "correctAnswer": "High-budget, high-profile releases driving significant revenue and industry trends",
+        "explanation": "AAA games are major releases with large budgets, significant marketing, and often set industry trends."
+    },
+    {
+        "question": "What is cross-platform play?",
+        "options": [
+            "Only on PC",
+            "The ability for players on different platforms to play together",
+            "Only for console",
+            "A future feature"
+        ],
+        "correctAnswer": "The ability for players on different platforms to play together",
+        "explanation": "Cross-platform play allows players on PC, console, and mobile to interact in the same game."
+    },
+    {
+        "question": "What is digital distribution?",
+        "options": [
+            "Physical game sales only",
+            "Delivering games directly to consumers through online platforms",
+            "Only for mobile",
+            "A printing method"
+        ],
+        "correctAnswer": "Delivering games directly to consumers through online platforms",
+        "explanation": "Digital distribution has become the dominant model for game sales, reducing physical production costs."
+    },
+    {
+        "question": "What is monetization in games?",
+        "options": [
+            "Only paid games",
+            "The strategy for generating revenue from games including sales, subscriptions, and in-game purchases",
+            "Only advertisements",
+            "Player rewards"
+        ],
+        "correctAnswer": "The strategy for generating revenue from games including sales, subscriptions, and in-game purchases",
+        "explanation": "Monetization includes various models: one-time purchase, free-to-play with in-game purchases, subscription, and advertising."
+    },
+    {
+        "question": "What is a live service game?",
+        "options": [
+            "Only online games",
+            "A game with ongoing content updates and engagement features after launch",
+            "Only for multiplayer",
+            "A short game"
+        ],
+        "correctAnswer": "A game with ongoing content updates and engagement features after launch",
+        "explanation": "Live service games receive continuous updates, events, and new content to maintain player engagement."
+    },
+    {
+        "question": "What is esports in gaming?",
+        "options": [
+            "Only casual gaming",
+            "Competitive gaming with professional players, tournaments, and spectators",
+            "Only for shooting games",
+            "A single game type"
+        ],
+        "correctAnswer": "Competitive gaming with professional players, tournaments, and spectators",
+        "explanation": "Esports represents competitive gaming at a professional level with organized tournaments, sponsorships, and viewership."
+    },
+    {
+        "question": "What major game engines are used in the industry?",
+        "options": [
+            "Only Unity",
+            "Unity and Unreal Engine dominate, with Godot and others emerging",
+            "Only Unreal",
+            "Custom engines only"
+        ],
+        "correctAnswer": "Unity and Unreal Engine dominate, with Godot and others emerging",
+        "explanation": "Unity and Unreal Engine are the two major commercial engines, with Godot gaining traction as an open-source alternative."
+    },
+    {
+        "question": "What is the role of artificial intelligence in modern game development?",
+        "options": [
+            "Not used",
+            "Used for NPC behavior, procedural generation, player analytics, and development tools",
+            "Only for marketing",
+            "Replacing developers"
+        ],
+        "correctAnswer": "Used for NPC behavior, procedural generation, player analytics, and development tools",
+        "explanation": "AI is increasingly used for game design, development efficiency, and creating engaging player experiences."
+    },
+    {
+        "question": "What is Web3 gaming?",
+        "options": [
+            "Only online games",
+            "Games incorporating blockchain, NFTs, and player-owned economies",
+            "Only for crypto",
+            "A future concept"
+        ],
+        "correctAnswer": "Games incorporating blockchain, NFTs, and player-owned economies",
+        "explanation": "Web3 gaming explores blockchain integration for player ownership of assets and decentralized gaming economies."
+    },
+    {
+        "question": "What are the top game genres by popularity?",
+        "options": [
+            "Only action games",
+            "Action, Shooters, RPG, Strategy, Sports, and Puzzle games",
+            "Only RPGs",
+            "Only puzzle games"
+        ],
+        "correctAnswer": "Action, Shooters, RPG, Strategy, Sports, and Puzzle games",
+        "explanation": "Genre popularity varies by platform, but action, shooters, and RPGs consistently lead in player engagement."
+    },
+    {
+        "question": "What is the role of user-generated content in gaming?",
+        "options": [
+            "Not important",
+            "Players create content extending game lifespan and community engagement",
+            "Only for marketing",
+            "Harmful to games"
+        ],
+        "correctAnswer": "Players create content extending game lifespan and community engagement",
+        "explanation": "User-generated content like mods, skins, and maps significantly extends game value and community involvement."
+    },
+    {
+        "question": "What is localization in game development?",
+        "options": [
+            "Only translating text",
+            "Adapting games for different markets including language, culture, and regional preferences",
+            "Only for distribution",
+            "A marketing strategy"
+        ],
+        "correctAnswer": "Adapting games for different markets including language, culture, and regional preferences",
+        "explanation": "Localization goes beyond translation to include cultural adaptation, regional content, and local preferences."
+    },
+    {
+        "question": "What is the importance of player reviews and ratings?",
+        "options": [
+            "Not important",
+            "Crucial for discoverability and influencing purchase decisions",
+            "Only for marketing",
+            "Irrelevant"
+        ],
+        "correctAnswer": "Crucial for discoverability and influencing purchase decisions",
+        "explanation": "Reviews and ratings significantly impact game visibility on platforms and player purchasing decisions."
+    },
+    {
+        "question": "What is community management in games?",
+        "options": [
+            "Managing game files",
+            "Building and maintaining positive relationships between players and developers",
+            "Only customer support",
+            "Marketing only"
+        ],
+        "correctAnswer": "Building and maintaining positive relationships between players and developers",
+        "explanation": "Community management includes support, engagement, moderation, and feedback collection from the player base."
+    },
+    {
+        "question": "What is the role of streamers and content creators in gaming?",
+        "options": [
+            "Not important",
+            "Major marketing force influencing game popularity and player acquisition",
+            "Only entertainment",
+            "Compete with studios"
+        ],
+        "correctAnswer": "Major marketing force influencing game popularity and player acquisition",
+        "explanation": "Gaming streamers and YouTubers significantly drive game awareness and player acquisition through content creation."
+    },
+    {
+        "question": "What is a game trailer and its purpose?",
+        "options": [
+            "A short clip of gameplay",
+            "A promotional video showcasing key features and appeal to attract players",
+            "Only for marketing",
+            "An advertisement"
+        ],
+        "correctAnswer": "A promotional video showcasing key features and appeal to attract players",
+        "explanation": "Game trailers are critical marketing tools demonstrating gameplay, story, and visual appeal to prospective players."
+    },
+    {
+        "question": "What is the importance of game ratings and age restrictions?",
+        "options": [
+            "Not important",
+            "Ensures appropriate content for different age groups and maintains industry standards",
+            "Only for marketing",
+            "Limiting sales"
+        ],
+        "correctAnswer": "Ensures appropriate content for different age groups and maintains industry standards",
+        "explanation": "Rating systems (ESRB, PEGI, CERO) provide guidance on age-appropriateness and maintain industry standards."
+    },
+    {
+        "question": "What is a game convention or expo?",
+        "options": [
+            "Only for marketing",
+            "Industry events where developers showcase games and connect with players and media",
+            "Only for sales",
+            "Annual gathering"
+        ],
+        "correctAnswer": "Industry events where developers showcase games and connect with players and media",
+        "explanation": "Events like E3, Gamescom, and Tokyo Game Show are crucial for industry announcements and player engagement."
+    },
+    {
+        "question": "What is the role of game journalism?",
+        "options": [
+            "Not important",
+            "Providing reviews, news, and critical analysis influencing player perception",
+            "Only marketing",
+            "Entertainment only"
+        ],
+        "correctAnswer": "Providing reviews, news, and critical analysis influencing player perception",
+        "explanation": "Game journalists and media outlets provide reviews and coverage significantly impacting game reception."
+    },
+    {
+        "question": "What are microtransactions?",
+        "options": [
+            "Small game purchases",
+            "In-game purchases of cosmetics, content, or advantages",
+            "Only in free-to-play games",
+            "Not controversial"
+        ],
+        "correctAnswer": "In-game purchases of cosmetics, content, or advantages",
+        "explanation": "Microtransactions are small purchases within games for cosmetics, content, or gameplay advantages."
+    },
+    {
+        "question": "What is loot box controversy?",
+        "options": [
+            "Physical game boxes",
+            "Randomized reward systems raising concerns about gambling mechanics",
+            "Only in sports games",
+            "Not an issue"
+        ],
+        "correctAnswer": "Randomized reward systems raising concerns about gambling mechanics",
+        "explanation": "Loot boxes with randomized rewards have drawn regulatory scrutiny and criticism regarding gambling-like mechanics."
+    },
+    {
+        "question": "What is the importance of game optimization?",
+        "options": [
+            "Not necessary",
+            "Critical for performance across platforms ensuring smooth gameplay",
+            "Only for graphics",
+            "Only for console games"
+        ],
+        "correctAnswer": "Critical for performance across platforms ensuring smooth gameplay",
+        "explanation": "Optimization ensures games run smoothly on target hardware, affecting player experience and retention."
+    },
+    {
+        "question": "What are platform exclusives?",
+        "options": [
+            "Games available everywhere",
+            "Games released exclusively on one platform for a period",
+            "Only for console",
+            "Not common"
+        ],
+        "correctAnswer": "Games released exclusively on one platform for a period",
+        "explanation": "Platform exclusives are games published for one platform exclusively, often driving console sales."
+    },
+    {
+        "question": "What is the role of marketing and PR in game success?",
+        "options": [
+            "Minimal",
+            "Critical for awareness, player acquisition, and game positioning in a competitive market",
+            "Only for AAA games",
+            "Only advertising"
+        ],
+        "correctAnswer": "Critical for awareness, player acquisition, and game positioning in a competitive market",
+        "explanation": "Marketing and PR are essential for game visibility and success in an increasingly crowded marketplace."
+    },
+    {
+        "question": "What are the major tech companies investing in gaming?",
+        "options": [
+            "Only traditional game companies",
+            "Microsoft, Sony, Apple, Google, Amazon, and Meta are major players",
+            "Only hardware makers",
+            "Only software companies"
+        ],
+        "correctAnswer": "Microsoft, Sony, Apple, Google, Amazon, and Meta are major players",
+        "explanation": "Major tech corporations are investing heavily in gaming through platforms, services, and hardware."
+    },
+    {
+        "question": "What is the impact of game piracy?",
+        "options": [
+            "Not significant",
+            "Significant financial impact on developers and publishers",
+            "Only for indie games",
+            "Beneficial"
+        ],
+        "correctAnswer": "Significant financial impact on developers and publishers",
+        "explanation": "Game piracy represents substantial revenue loss and is actively combated through DRM and legal action."
+    },
+    {
+        "question": "What is cross-save functionality?",
+        "options": [
+            "Saving on physical media",
+            "Ability to continue playing on different devices with saved progress",
+            "Only for cloud games",
+            "Not available"
+        ],
+        "correctAnswer": "Ability to continue playing on different devices with saved progress",
+        "explanation": "Cross-save allows players to seamlessly switch between devices while maintaining progress."
+    },
+    {
+        "question": "What is the role of investor backing and funding in game development?",
+        "options": [
+            "Not important",
+            "Critical for development costs, marketing, and company growth",
+            "Only for AAA studios",
+            "Harmful"
+        ],
+        "correctAnswer": "Critical for development costs, marketing, and company growth",
+        "explanation": "Investment and funding enable studios to develop high-quality games and sustain operations."
+    },
+    {
+        "question": "What industry consolidation means?",
+        "options": [
+            "Games getting smaller",
+            "Larger companies acquiring smaller studios to expand portfolios and capabilities",
+            "Only for publishers",
+            "Making industry smaller"
+        ],
+        "correctAnswer": "Larger companies acquiring smaller studios to expand portfolios and capabilities",
+        "explanation": "Industry consolidation through acquisitions is reshaping the gaming landscape with major companies expanding holdings."
+    }
+]

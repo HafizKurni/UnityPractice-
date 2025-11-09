@@ -1,0 +1,519 @@
+[
+    {
+        "question": "What is MonoBehaviour in Unity?",
+        "options": [
+            "A type of GameObject",
+            "A base class for scripts attached to GameObjects providing lifecycle methods",
+            "A physics component",
+            "An asset type"
+        ],
+        "correctAnswer": "A base class for scripts attached to GameObjects providing lifecycle methods",
+        "explanation": "MonoBehaviour is the base class for all scripts in Unity, providing lifecycle methods like Start(), Update(), and FixedUpdate()."
+    },
+    {
+        "question": "What is the Start() method used for?",
+        "options": [
+            "Called every frame",
+            "Called once before the first frame when the script is enabled",
+            "Called when the scene loads",
+            "Called when the game starts"
+        ],
+        "correctAnswer": "Called once before the first frame when the script is enabled",
+        "explanation": "Start() is called once when the script is first enabled, ideal for initialization that depends on other objects."
+    },
+    {
+        "question": "What is the Update() method used for?",
+        "options": [
+            "Only called once",
+            "Called once per frame for input and game logic",
+            "Only for physics",
+            "Only for animations"
+        ],
+        "correctAnswer": "Called once per frame for input and game logic",
+        "explanation": "Update() is called every frame, making it ideal for input handling and frame-dependent game logic."
+    },
+    {
+        "question": "What is the FixedUpdate() method used for?",
+        "options": [
+            "The same as Update",
+            "Called at fixed timesteps for physics calculations",
+            "Only for animations",
+            "Only for network code"
+        ],
+        "correctAnswer": "Called at fixed timesteps for physics calculations",
+        "explanation": "FixedUpdate() is called at fixed physics timesteps, ideal for physics-related code independent of frame rate."
+    },
+    {
+        "question": "What is a namespace in C#?",
+        "options": [
+            "A type of variable",
+            "An organizational container for code preventing name conflicts",
+            "A function type",
+            "A data structure"
+        ],
+        "correctAnswer": "An organizational container for code preventing name conflicts",
+        "explanation": "Namespaces organize code hierarchically, preventing naming conflicts and improving code organization."
+    },
+    {
+        "question": "What does 'using' statement do?",
+        "options": [
+            "Declares variables",
+            "Imports a namespace to access its classes without fully qualifying them",
+            "Defines functions",
+            "Creates loops"
+        ],
+        "correctAnswer": "Imports a namespace to access its classes without fully qualifying them",
+        "explanation": "Using statements import namespaces, allowing you to reference classes directly instead of using full paths."
+    },
+    {
+        "question": "What is inheritance in C#?",
+        "options": [
+            "Copying code",
+            "A class inheriting properties and methods from a parent class",
+            "Only for objects",
+            "A design pattern"
+        ],
+        "correctAnswer": "A class inheriting properties and methods from a parent class",
+        "explanation": "Inheritance allows classes to derive from parent classes, inheriting their functionality and extending it."
+    },
+    {
+        "question": "What is polymorphism?",
+        "options": [
+            "Multiple objects",
+            "The ability of objects to be treated as their parent class type and override parent methods",
+            "Only for inheritance",
+            "A coding technique"
+        ],
+        "correctAnswer": "The ability of objects to be treated as their parent class type and override parent methods",
+        "explanation": "Polymorphism allows derived classes to override parent methods, enabling flexible method implementations."
+    },
+    {
+        "question": "What does the 'virtual' keyword do?",
+        "options": [
+            "Prevents inheritance",
+            "Marks a method that can be overridden in derived classes",
+            "Only for properties",
+            "Marks temporary variables"
+        ],
+        "correctAnswer": "Marks a method that can be overridden in derived classes",
+        "explanation": "Virtual methods can be overridden in derived classes, enabling polymorphic behavior."
+    },
+    {
+        "question": "What does the 'override' keyword do?",
+        "options": [
+            "Replaces a method entirely",
+            "Replaces a virtual method from the parent class",
+            "Prevents method overriding",
+            "Only for private methods"
+        ],
+        "correctAnswer": "Replaces a virtual method from the parent class",
+        "explanation": "Override implements a parent's virtual method with a new implementation in the derived class."
+    },
+    {
+        "question": "What is an abstract class?",
+        "options": [
+            "A class that can be instantiated",
+            "A class that cannot be instantiated and may contain abstract methods that must be overridden",
+            "Only for interfaces",
+            "A type of inheritance"
+        ],
+        "correctAnswer": "A class that cannot be instantiated and may contain abstract methods that must be overridden",
+        "explanation": "Abstract classes cannot be instantiated directly; they serve as templates for derived classes to implement."
+    },
+    {
+        "question": "What is an interface in C#?",
+        "options": [
+            "A class type",
+            "A contract defining methods and properties that implementing classes must have",
+            "Only for inheritance",
+            "A GUI element"
+        ],
+        "correctAnswer": "A contract defining methods and properties that implementing classes must have",
+        "explanation": "Interfaces define contracts; classes implementing an interface must provide the specified methods and properties."
+    },
+    {
+        "question": "What are access modifiers in C#?",
+        "options": [
+            "Only for organization",
+            "Keywords controlling visibility and access to classes, methods, and properties",
+            "Only for functions",
+            "Variable types"
+        ],
+        "correctAnswer": "Keywords controlling visibility and access to classes, methods, and properties",
+        "explanation": "Access modifiers (public, private, protected) control where code can access members."
+    },
+    {
+        "question": "What is a 'public' access modifier?",
+        "options": [
+            "Only visible in the same class",
+            "Accessible from anywhere",
+            "Only visible in the same namespace",
+            "Only visible to derived classes"
+        ],
+        "correctAnswer": "Accessible from anywhere",
+        "explanation": "Public members can be accessed from any class or script."
+    },
+    {
+        "question": "What is a 'private' access modifier?",
+        "options": [
+            "Only in the same namespace",
+            "Accessible only within the same class",
+            "Only in the same file",
+            "Only to derived classes"
+        ],
+        "correctAnswer": "Accessible only within the same class",
+        "explanation": "Private members cannot be accessed outside the class in which they are declared."
+    },
+    {
+        "question": "What is a 'protected' access modifier?",
+        "options": [
+            "Only in the same class",
+            "Accessible within the class and derived classes",
+            "Accessible from anywhere",
+            "Only in the same namespace"
+        ],
+        "correctAnswer": "Accessible within the class and derived classes",
+        "explanation": "Protected members can be accessed by the class and its derived classes but not from outside."
+    },
+    {
+        "question": "What is a coroutine in Unity?",
+        "options": [
+            "A function that runs once",
+            "A method that can pause and resume execution across multiple frames",
+            "Only for animations",
+            "A background thread"
+        ],
+        "correctAnswer": "A method that can pause and resume execution across multiple frames",
+        "explanation": "Coroutines spread actions across multiple frames using yield statements to pause and resume."
+    },
+    {
+        "question": "What does 'yield return' do in a coroutine?",
+        "options": [
+            "Stops the coroutine",
+            "Pauses the coroutine and resumes on the next condition (frame, time, etc.)",
+            "Ends the function",
+            "Creates a loop"
+        ],
+        "correctAnswer": "Pauses the coroutine and resumes on the next condition (frame, time, etc.)",
+        "explanation": "Yield return pauses a coroutine and resumes it based on the yielded condition."
+    },
+    {
+        "question": "What is WaitForSeconds in coroutines?",
+        "options": [
+            "A timing function",
+            "A yield condition that pauses a coroutine for a specified duration",
+            "Only for real-time",
+            "A timer"
+        ],
+        "correctAnswer": "A yield condition that pauses a coroutine for a specified duration",
+        "explanation": "WaitForSeconds pauses a coroutine for a specified number of seconds."
+    },
+    {
+        "question": "What is StartCoroutine used for?",
+        "options": [
+            "Creating functions",
+            "Starting a coroutine that can pause and resume across frames",
+            "Only for loops",
+            "Creating delays"
+        ],
+        "correctAnswer": "Starting a coroutine that can pause and resume across frames",
+        "explanation": "StartCoroutine starts a coroutine, allowing it to execute across multiple frames."
+    },
+    {
+        "question": "What is an event in C#?",
+        "options": [
+            "A game event",
+            "A way for objects to communicate and notify other objects of state changes",
+            "Only for input",
+            "A physics collision"
+        ],
+        "correctAnswer": "A way for objects to communicate and notify other objects of state changes",
+        "explanation": "Events enable loose coupling between classes; subscribers listen for events and respond when they're triggered."
+    },
+    {
+        "question": "What is delegation in C#?",
+        "options": [
+            "Assigning tasks",
+            "A type-safe reference to a method with a specific signature",
+            "Only for inheritance",
+            "A design pattern"
+        ],
+        "correctAnswer": "A type-safe reference to a method with a specific signature",
+        "explanation": "Delegates are type-safe method references, allowing methods to be passed as parameters."
+    },
+    {
+        "question": "What is the Profiler in Unity?",
+        "options": [
+            "Only for debugging",
+            "A tool for analyzing game performance identifying CPU, GPU, and memory usage",
+            "Only for graphics",
+            "A visual editor"
+        ],
+        "correctAnswer": "A tool for analyzing game performance identifying CPU, GPU, and memory usage",
+        "explanation": "The Profiler helps identify performance bottlenecks by showing resource usage in real-time."
+    },
+    {
+        "question": "What does Deep Profiling do?",
+        "options": [
+            "Only visual profiling",
+            "Provides detailed profiling information for every function call",
+            "Only for GPU",
+            "Reduces performance"
+        ],
+        "correctAnswer": "Provides detailed profiling information for every function call",
+        "explanation": "Deep Profiling hooks into every method call, providing detailed performance data at a performance cost."
+    },
+    {
+        "question": "What is the Memory Profiler used for?",
+        "options": [
+            "Only graphics memory",
+            "Analyzing memory usage and identifying memory leaks and inefficiencies",
+            "Only for CPU",
+            "Optimizing physics"
+        ],
+        "correctAnswer": "Analyzing memory usage and identifying memory leaks and inefficiencies",
+        "explanation": "Memory Profiler shows memory allocation and helps identify memory-related issues."
+    },
+    {
+        "question": "What does FindObjectOfType do?",
+        "options": [
+            "Only for GameObjects",
+            "Finds and returns the first active instance of a specific component type",
+            "Only in Start()",
+            "Finds by name"
+        ],
+        "correctAnswer": "Finds and returns the first active instance of a specific component type",
+        "explanation": "FindObjectOfType searches the scene for a component of a specific type and returns it."
+    },
+    {
+        "question": "What does GetComponent do?",
+        "options": [
+            "Gets GameObject properties",
+            "Returns a component of a specific type attached to the GameObject",
+            "Only for colliders",
+            "Gets child objects"
+        ],
+        "correctAnswer": "Returns a component of a specific type attached to the GameObject",
+        "explanation": "GetComponent retrieves a specific component (like Rigidbody or Collider) from a GameObject."
+    },
+    {
+        "question": "What does AddComponent do?",
+        "options": [
+            "Only at design time",
+            "Dynamically adds a component to a GameObject at runtime",
+            "Only for built-in components",
+            "Removes components"
+        ],
+        "correctAnswer": "Dynamically adds a component to a GameObject at runtime",
+        "explanation": "AddComponent attaches a new component to a GameObject during gameplay."
+    },
+    {
+        "question": "What is Instantiate used for?",
+        "options": [
+            "Creating GameObjects immediately",
+            "Creating a copy of a GameObject or prefab at runtime",
+            "Only for design time",
+            "Deleting objects"
+        ],
+        "correctAnswer": "Creating a copy of a GameObject or prefab at runtime",
+        "explanation": "Instantiate creates a clone of a GameObject or prefab, useful for spawning enemies, bullets, etc."
+    },
+    {
+        "question": "What is Destroy used for?",
+        "options": [
+            "Immediately removing GameObjects",
+            "Removing GameObjects or components at runtime",
+            "Only for assets",
+            "Unloading scenes"
+        ],
+        "correctAnswer": "Removing GameObjects or components at runtime",
+        "explanation": "Destroy removes GameObjects or components from the scene, with optional delay."
+    },
+    {
+        "question": "What is a static member in C#?",
+        "options": [
+            "Only for variables",
+            "A member that belongs to the class itself, not individual instances",
+            "Only for methods",
+            "A constant value"
+        ],
+        "correctAnswer": "A member that belongs to the class itself, not individual instances",
+        "explanation": "Static members are shared across all instances of a class; accessing them doesn't require an object instance."
+    },
+    {
+        "question": "What is a property in C#?",
+        "options": [
+            "Only public variables",
+            "A member providing controlled access to an underlying field via get/set accessors",
+            "Only for classes",
+            "A local variable"
+        ],
+        "correctAnswer": "A member providing controlled access to an underlying field via get/set accessors",
+        "explanation": "Properties provide get/set methods that control access to data, enabling validation and encapsulation."
+    },
+    {
+        "question": "What does [SerializeField] do?",
+        "options": [
+            "Makes a public field",
+            "Makes a private field visible in the Inspector for editing",
+            "Only for public members",
+            "Exports data"
+        ],
+        "correctAnswer": "Makes a private field visible in the Inspector for editing",
+        "explanation": "[SerializeField] allows private fields to be visible and editable in the Unity Inspector."
+    },
+    {
+        "question": "What is LINQ in C#?",
+        "options": [
+            "A type of loop",
+            "Language-Integrated Query for querying collections of data",
+            "Only for databases",
+            "A function"
+        ],
+        "correctAnswer": "Language-Integrated Query for querying collections of data",
+        "explanation": "LINQ provides a declarative syntax for querying collections, like databases or lists."
+    },
+    {
+        "question": "What is a lambda expression in C#?",
+        "options": [
+            "A mathematical function",
+            "An anonymous function that can be used as an argument or stored in a variable",
+            "Only for callbacks",
+            "A type of delegate"
+        ],
+        "correctAnswer": "An anonymous function that can be used as an argument or stored in a variable",
+        "explanation": "Lambda expressions are concise anonymous functions useful for event handlers and LINQ queries."
+    },
+    {
+        "question": "What is try-catch in C#?",
+        "options": [
+            "Control flow statements",
+            "Exception handling mechanism to catch and handle errors",
+            "Only for testing",
+            "Debugging tools"
+        ],
+        "correctAnswer": "Exception handling mechanism to catch and handle errors",
+        "explanation": "Try-catch blocks catch exceptions, allowing graceful error handling instead of crashes."
+    },
+    {
+        "question": "What is Debug.Log used for?",
+        "options": [
+            "Recording game events",
+            "Printing debug messages to the console",
+            "Only for errors",
+            "Saving data"
+        ],
+        "correctAnswer": "Printing debug messages to the console",
+        "explanation": "Debug.Log outputs messages to the Console window for debugging purposes."
+    },
+    {
+        "question": "What is SetActive used for?",
+        "options": [
+            "Activating scripts",
+            "Enabling or disabling a GameObject and its components",
+            "Only for animations",
+            "Starting coroutines"
+        ],
+        "correctAnswer": "Enabling or disabling a GameObject and its components",
+        "explanation": "SetActive(false) disables a GameObject; SetActive(true) enables it."
+    },
+    {
+        "question": "What does CompareTag do?",
+        "options": [
+            "Finds objects",
+            "Safely compares a GameObject's tag without null checks",
+            "Only for layers",
+            "Searches scenes"
+        ],
+        "correctAnswer": "Safely compares a GameObject's tag without null checks",
+        "explanation": "CompareTag efficiently checks if a GameObject has a specific tag."
+    },
+    {
+        "question": "What is SendMessage used for?",
+        "options": [
+            "Network communication",
+            "Calling a named method on a GameObject's components",
+            "Only for scripts",
+            "Console messages"
+        ],
+        "correctAnswer": "Calling a named method on a GameObject's components",
+        "explanation": "SendMessage invokes a named method on all components of a GameObject, enabling dynamic method calls."
+    },
+    {
+        "question": "What is a List in C#?",
+        "options": [
+            "Only arrays",
+            "A dynamic collection that can grow or shrink as needed",
+            "Only for strings",
+            "A fixed array"
+        ],
+        "correctAnswer": "A dynamic collection that can grow or shrink as needed",
+        "explanation": "Lists are resizable collections, more flexible than arrays for data that changes size."
+    },
+    {
+        "question": "What is a Dictionary in C#?",
+        "options": [
+            "A collection of ordered items",
+            "A key-value collection for fast lookups using keys",
+            "Only for strings",
+            "Similar to a list"
+        ],
+        "correctAnswer": "A key-value collection for fast lookups using keys",
+        "explanation": "Dictionaries store key-value pairs, enabling fast lookup by key instead of index."
+    },
+    {
+        "question": "What is array indexing in C#?",
+        "options": [
+            "Naming elements",
+            "Accessing elements by their zero-based position",
+            "Only for lists",
+            "Sorting arrays"
+        ],
+        "correctAnswer": "Accessing elements by their zero-based position",
+        "explanation": "Arrays use zero-based indexing; array[0] accesses the first element."
+    },
+    {
+        "question": "What is null in C#?",
+        "options": [
+            "An empty string",
+            "The absence of a reference; a variable pointing to no object",
+            "Zero value",
+            "False value"
+        ],
+        "correctAnswer": "The absence of a reference; a variable pointing to no object",
+        "explanation": "Null indicates no object reference; checking for null prevents NullReferenceExceptions."
+    },
+    {
+        "question": "What is the difference between 'ref' and 'out' parameters?",
+        "options": [
+            "Same thing",
+            "'ref' requires initialization before passing; 'out' requires initialization inside the method",
+            "Only for functions",
+            "'ref' is faster"
+        ],
+        "correctAnswer": "'ref' requires initialization before passing; 'out' requires initialization inside the method",
+        "explanation": "Both pass by reference, but 'ref' must be initialized before calling, while 'out' must be initialized inside the method."
+    },
+    {
+        "question": "What is a foreach loop used for?",
+        "options": [
+            "Only numeric loops",
+            "Iterating through all elements in a collection",
+            "Only arrays",
+            "Counting"
+        ],
+        "correctAnswer": "Iterating through all elements in a collection",
+        "explanation": "Foreach loops automatically iterate through collection elements without manual index management."
+    },
+    {
+        "question": "What is code optimization?",
+        "options": [
+            "Making code prettier",
+            "Improving code performance by reducing memory usage and CPU time",
+            "Only for slow games",
+            "Using fancy features"
+        ],
+        "correctAnswer": "Improving code performance by reducing memory usage and CPU time",
+        "explanation": "Optimization involves techniques like object pooling, caching, and efficient algorithms to improve performance."
+    }
+]

@@ -1,0 +1,497 @@
+[
+    {
+        "question": "What is a Shader in Unity?",
+        "options": [
+            "A script for gameplay logic",
+            "A program that calculates how surfaces appear under lighting conditions",
+            "A texture file",
+            "An animation system"
+        ],
+        "correctAnswer": "A program that calculates how surfaces appear under lighting conditions",
+        "explanation": "Shaders are specialized programs that determine how materials render, controlling color, texture, and lighting interactions."
+    },
+    {
+        "question": "What is a Material in Unity?",
+        "options": [
+            "Only a texture",
+            "An instance of a Shader with specific properties and textures assigned",
+            "A 3D model",
+            "A particle effect"
+        ],
+        "correctAnswer": "An instance of a Shader with specific properties and textures assigned",
+        "explanation": "Materials combine a Shader with specific texture and property settings to define how objects appear."
+    },
+    {
+        "question": "What is Physically Based Rendering (PBR)?",
+        "options": [
+            "Only for realistic games",
+            "A rendering approach using physically accurate material properties and lighting calculations",
+            "Only for outdoor scenes",
+            "A texture format"
+        ],
+        "correctAnswer": "A rendering approach using physically accurate material properties and lighting calculations",
+        "explanation": "PBR simulates real-world light interaction with materials for more realistic and consistent visuals."
+    },
+    {
+        "question": "What are the key properties in PBR materials?",
+        "options": [
+            "Only color and brightness",
+            "Albedo, Metallic, Roughness, and Normal maps",
+            "Only texture coordinates",
+            "Only UV mapping"
+        ],
+        "correctAnswer": "Albedo, Metallic, Roughness, and Normal maps",
+        "explanation": "PBR uses these core properties: Albedo (color), Metallic (reflectiveness), Roughness (surface smoothness), and Normal (surface detail)."
+    },
+    {
+        "question": "What is Albedo in PBR?",
+        "options": [
+            "A shader",
+            "The base color of a material without lighting information",
+            "A lighting effect",
+            "A particle system"
+        ],
+        "correctAnswer": "The base color of a material without lighting information",
+        "explanation": "Albedo is the pure color of a surface independent of lighting, providing the base for material appearance."
+    },
+    {
+        "question": "What is the Metallic property in PBR?",
+        "options": [
+            "Only for metal objects",
+            "Controls how reflective a surface is (0 = non-metal, 1 = fully metal)",
+            "Controls surface color",
+            "Controls animation"
+        ],
+        "correctAnswer": "Controls how reflective a surface is (0 = non-metal, 1 = fully metal)",
+        "explanation": "Metallic determines reflectivity; metals have high values while organic materials have low values."
+    },
+    {
+        "question": "What is the Roughness property in PBR?",
+        "options": [
+            "Only for textures",
+            "Controls surface smoothness and reflection clarity (0 = smooth, 1 = rough)",
+            "Controls brightness",
+            "Controls color saturation"
+        ],
+        "correctAnswer": "Controls surface smoothness and reflection clarity (0 = smooth, 1 = rough)",
+        "explanation": "Roughness determines how light reflects; smooth surfaces create clear reflections while rough surfaces scatter light."
+    },
+    {
+        "question": "What is Shader Graph?",
+        "options": [
+            "A graph rendering tool",
+            "A visual node-based system for creating shaders without code",
+            "Only for 2D games",
+            "A particle editor"
+        ],
+        "correctAnswer": "A visual node-based system for creating shaders without code",
+        "explanation": "Shader Graph enables visual shader creation by connecting nodes, making shader development more accessible."
+    },
+    {
+        "question": "What are the main nodes in Shader Graph?",
+        "options": [
+            "Only texture nodes",
+            "Master Stack, Properties, Operators, Samplers, and Utility nodes",
+            "Only math nodes",
+            "Only input nodes"
+        ],
+        "correctAnswer": "Master Stack, Properties, Operators, Samplers, and Utility nodes",
+        "explanation": "Shader Graph provides various node types for texture sampling, math operations, and property management."
+    },
+    {
+        "question": "What is Surface Type in Shader Graph?",
+        "options": [
+            "A texture property",
+            "A setting controlling whether the material is Opaque or Transparent",
+            "A rendering mode",
+            "A material property"
+        ],
+        "correctAnswer": "A setting controlling whether the material is Opaque or Transparent",
+        "explanation": "Surface Type determines the rendering path; Opaque renders in the opaque pass, Transparent renders with depth sorting."
+    },
+    {
+        "question": "What is transparency in materials?",
+        "options": [
+            "Only for water",
+            "The ability to see through a material with blending of colors",
+            "Only a visual effect",
+            "A shader feature"
+        ],
+        "correctAnswer": "The ability to see through a material with blending of colors",
+        "explanation": "Transparency allows blending a material's color with background objects through alpha values."
+    },
+    {
+        "question": "What is alpha blending?",
+        "options": [
+            "Mixing two colors",
+            "Blending a transparent object with the background based on alpha values",
+            "Texture blending",
+            "Layer blending"
+        ],
+        "correctAnswer": "Blending a transparent object with the background based on alpha values",
+        "explanation": "Alpha blending combines foreground and background colors based on the alpha (transparency) value."
+    },
+    {
+        "question": "What is alpha clipping?",
+        "options": [
+            "Only for transparency",
+            "Discarding pixels below an alpha threshold for sharp-edged transparency",
+            "Clipping geometry",
+            "A rendering mode"
+        ],
+        "correctAnswer": "Discarding pixels below an alpha threshold for sharp-edged transparency",
+        "explanation": "Alpha clipping creates sharp transparency edges by discarding pixels with alpha below a threshold."
+    },
+    {
+        "question": "What are blend modes in materials?",
+        "options": [
+            "Only for colors",
+            "Methods for blending material color with the background (Opaque, Alpha, Additive, etc.)",
+            "Only for transparency",
+            "Shader options"
+        ],
+        "correctAnswer": "Methods for blending material color with the background (Opaque, Alpha, Additive, etc.)",
+        "explanation": "Blend modes control how material color combines with background colors: Opaque (no blending), Alpha (transparency), Additive (brightens)."
+    },
+    {
+        "question": "What is a Particle System?",
+        "options": [
+            "A physics system",
+            "A system generating and animating many small 2D/3D objects for effects",
+            "Only for visual effects",
+            "An animation tool"
+        ],
+        "correctAnswer": "A system generating and animating many small 2D/3D objects for effects",
+        "explanation": "Particle systems efficiently create effects like fire, smoke, explosions, and magic by managing many small elements."
+    },
+    {
+        "question": "What is an Emitter in particle systems?",
+        "options": [
+            "A material property",
+            "The component that spawns and emits particles at runtime",
+            "Only for visual effects",
+            "A shader setting"
+        ],
+        "correctAnswer": "The component that spawns and emits particles at runtime",
+        "explanation": "Emitters define where and how particles are spawned, including emission shape, rate, and initial velocity."
+    },
+    {
+        "question": "What is emission rate in particle systems?",
+        "options": [
+            "The particle speed",
+            "How many particles are spawned per unit of time or distance",
+            "Only for effects",
+            "A material setting"
+        ],
+        "correctAnswer": "How many particles are spawned per unit of time or distance",
+        "explanation": "Emission rate controls particle density; higher rates create denser effects."
+    },
+    {
+        "question": "What is lifetime in particle systems?",
+        "options": [
+            "How long the emitter lasts",
+            "How long individual particles exist before disappearing",
+            "The duration of the effect",
+            "A shader property"
+        ],
+        "correctAnswer": "How long individual particles exist before disappearing",
+        "explanation": "Lifetime determines how long each particle persists; when it expires, the particle is removed."
+    },
+    {
+        "question": "What is a burst in particle systems?",
+        "options": [
+            "Rapid emission",
+            "An event that instantly emits multiple particles at a specific time",
+            "Only for effects",
+            "A particle speed"
+        ],
+        "correctAnswer": "An event that instantly emits multiple particles at a specific time",
+        "explanation": "Bursts create sudden emission events, useful for explosions or impact effects."
+    },
+    {
+        "question": "What are emission shapes in particle systems?",
+        "options": [
+            "Only spheres",
+            "Shapes defining the spawn region (Sphere, Cone, Box, Mesh, etc.)",
+            "Only cubes",
+            "Only circles"
+        ],
+        "correctAnswer": "Shapes defining the spawn region (Sphere, Cone, Box, Mesh, etc.)",
+        "explanation": "Different emission shapes direct particles differently; spheres emit outward, cones emit in a stream, etc."
+    },
+    {
+        "question": "What are particle modules?",
+        "options": [
+            "Only for animation",
+            "Settings controlling particle behavior like size, color, velocity, and collisions",
+            "Only for effects",
+            "Shader features"
+        ],
+        "correctAnswer": "Settings controlling particle behavior like size, color, velocity, and collisions",
+        "explanation": "Modules let you customize particles: size over lifetime, color over lifetime, velocity curves, etc."
+    },
+    {
+        "question": "What is the Visual Effects Graph (VFX Graph)?",
+        "options": [
+            "Only for performance",
+            "An advanced GPU-based visual effects editor for complex particle and effect systems",
+            "Only for simple effects",
+            "A shader tool"
+        ],
+        "correctAnswer": "An advanced GPU-based visual effects editor for complex particle and effect systems",
+        "explanation": "VFX Graph provides a node-based interface for creating complex GPU-driven effects with high performance."
+    },
+    {
+        "question": "What is the advantage of VFX Graph over particle systems?",
+        "options": [
+            "Simpler to use",
+            "GPU-accelerated for better performance with complex effects",
+            "Only for 2D effects",
+            "No advantages"
+        ],
+        "correctAnswer": "GPU-accelerated for better performance with complex effects",
+        "explanation": "VFX Graph uses GPU computation for handling thousands of particles efficiently."
+    },
+    {
+        "question": "What is an output in VFX Graph?",
+        "options": [
+            "Only a display",
+            "A rendered representation of particles (mesh, sprite, ribbon, etc.)",
+            "Only for effects",
+            "A material"
+        ],
+        "correctAnswer": "A rendered representation of particles (mesh, sprite, ribbon, etc.)",
+        "explanation": "Outputs determine how particles are rendered as meshes, sprites, or ribbons."
+    },
+    {
+        "question": "What is additive blending?",
+        "options": [
+            "Only for transparency",
+            "A blend mode that brightens by adding color values, useful for light effects",
+            "Only for particles",
+            "A shader feature"
+        ],
+        "correctAnswer": "A blend mode that brightens by adding color values, useful for light effects",
+        "explanation": "Additive blending adds material color to background, creating brightening effects perfect for glows and magic."
+    },
+    {
+        "question": "What is a Normal Map?",
+        "options": [
+            "A color texture",
+            "A texture encoding surface detail for realistic lighting without additional geometry",
+            "Only for 2D games",
+            "A material property"
+        ],
+        "correctAnswer": "A texture encoding surface detail for realistic lighting without additional geometry",
+        "explanation": "Normal maps fake surface detail in lighting calculations, creating depth and detail without increasing polygon count."
+    },
+    {
+        "question": "What is a Height Map?",
+        "options": [
+            "Only for terrain",
+            "A texture encoding surface heights for displacement or parallax mapping effects",
+            "Only for 3D models",
+            "A normal map"
+        ],
+        "correctAnswer": "A texture encoding surface heights for displacement or parallax mapping effects",
+        "explanation": "Height maps store vertical surface information, used for displacement or parallax occlusion mapping."
+    },
+    {
+        "question": "What is Ambient Occlusion (AO)?",
+        "options": [
+            "Only for outdoor scenes",
+            "A texture darkening crevices and contact areas for realistic shadowing",
+            "A lighting effect",
+            "Only for baked lighting"
+        ],
+        "correctAnswer": "A texture darkening crevices and contact areas for realistic shadowing",
+        "explanation": "AO maps add shadows to crevices and contact areas, enhancing visual depth and realism."
+    },
+    {
+        "question": "What is emission in materials?",
+        "options": [
+            "Only for lights",
+            "A material property allowing surfaces to emit light themselves",
+            "Only for visual effects",
+            "A shader feature"
+        ],
+        "correctAnswer": "A material property allowing surfaces to emit light themselves",
+        "explanation": "Emission allows surfaces to glow independently of light sources, useful for neon signs or glowing surfaces."
+    },
+    {
+        "question": "What is a Decal material?",
+        "options": [
+            "Only for textures",
+            "A material that projects onto other surfaces for details like bullet holes",
+            "Only for 2D games",
+            "An animation"
+        ],
+        "correctAnswer": "A material that projects onto other surfaces for details like bullet holes",
+        "explanation": "Decal materials project textures onto other surfaces, allowing dynamic surface details."
+    },
+    {
+        "question": "What is Subsurface Scattering (SSS)?",
+        "options": [
+            "Only for water",
+            "An effect simulating light penetrating and scattering through translucent materials",
+            "Only for visual effects",
+            "A texture type"
+        ],
+        "correctAnswer": "An effect simulating light penetrating and scattering through translucent materials",
+        "explanation": "SSS simulates light passing through materials like skin or leaves, creating realistic translucency."
+    },
+    {
+        "question": "What is a Standard Shader?",
+        "options": [
+            "Only for basic materials",
+            "Unity's built-in PBR shader supporting metallic and specular workflows",
+            "Only for advanced materials",
+            "A particle shader"
+        ],
+        "correctAnswer": "Unity's built-in PBR shader supporting metallic and specular workflows",
+        "explanation": "Standard Shader is Unity's universal PBR shader supporting both metallic and specular rendering workflows."
+    },
+    {
+        "question": "What is Specularity in materials?",
+        "options": [
+            "Only for metal",
+            "The brightness of reflections on surfaces from direct light",
+            "Only for glossy materials",
+            "A texture"
+        ],
+        "correctAnswer": "The brightness of reflections on surfaces from direct light",
+        "explanation": "Specularity controls the intensity of direct light reflections, affecting material sheen and shine."
+    },
+    {
+        "question": "What is a Particle Force Field?",
+        "options": [
+            "Only for physics",
+            "A region affecting particle velocity and behavior",
+            "Only for 3D particles",
+            "A shader"
+        ],
+        "correctAnswer": "A region affecting particle velocity and behavior",
+        "explanation": "Force fields influence particles within a region, creating effects like wind or gravity."
+    },
+    {
+        "question": "What is a Collision Module in particle systems?",
+        "options": [
+            "Only for physics",
+            "A module allowing particles to collide with geometry",
+            "Only for 2D effects",
+            "A shader feature"
+        ],
+        "correctAnswer": "A module allowing particles to collide with geometry",
+        "explanation": "Collision modules enable particles to bounce off or stick to collision surfaces."
+    },
+    {
+        "question": "What are sub-emitters in particle systems?",
+        "options": [
+            "Only for simple effects",
+            "Particle systems spawned by parent particles creating complex effects",
+            "Only for nested effects",
+            "A shader setting"
+        ],
+        "correctAnswer": "Particle systems spawned by parent particles creating complex effects",
+        "explanation": "Sub-emitters spawn new effects when parent particles die or collide, useful for complex effects like fireworks."
+    },
+    {
+        "question": "What is a Renderer in particle systems?",
+        "options": [
+            "Only for display",
+            "A component rendering particles with materials and visual settings",
+            "Only for effects",
+            "A shader"
+        ],
+        "correctAnswer": "A component rendering particles with materials and visual settings",
+        "explanation": "Particle renderer controls how particles appear visually with material and rendering options."
+    },
+    {
+        "question": "What is Draw Call optimization for materials?",
+        "options": [
+            "Only for graphics",
+            "Reducing draw calls by batching materials for performance improvement",
+            "Only for large projects",
+            "A shader feature"
+        ],
+        "correctAnswer": "Reducing draw calls by batching materials for performance improvement",
+        "explanation": "Batching materials with similar settings reduces draw calls, significantly improving performance."
+    },
+    {
+        "question": "What is Z-depth in transparency sorting?",
+        "options": [
+            "Only for shaders",
+            "Distance from camera used to sort transparent objects for correct rendering order",
+            "Only for particles",
+            "A material property"
+        ],
+        "correctAnswer": "Distance from camera used to sort transparent objects for correct rendering order",
+        "explanation": "Z-depth sorting ensures transparent objects render front-to-back to prevent rendering artifacts."
+    },
+    {
+        "question": "What is a Material Instance?",
+        "options": [
+            "Only for shaders",
+            "A unique copy of a material with different property values",
+            "Only for effects",
+            "A texture"
+        ],
+        "correctAnswer": "A unique copy of a material with different property values",
+        "explanation": "Material instances allow different objects to use the same shader with different properties efficiently."
+    },
+    {
+        "question": "What are built-in material properties?",
+        "options": [
+            "Only for custom shaders",
+            "Common properties like MainTex, Color, Metallic, Smoothness supported by standard shaders",
+            "Only for visual effects",
+            "Shader features"
+        ],
+        "correctAnswer": "Common properties like MainTex, Color, Metallic, Smoothness supported by standard shaders",
+        "explanation": "Built-in properties provide consistent material customization across standard shaders."
+    },
+    {
+        "question": "What is a Custom Shader?",
+        "options": [
+            "Only for advanced users",
+            "A shader written from scratch to achieve specific visual effects",
+            "Only for performance",
+            "A material"
+        ],
+        "correctAnswer": "A shader written from scratch to achieve specific visual effects",
+        "explanation": "Custom shaders enable unique visual effects beyond standard shader capabilities."
+    },
+    {
+        "question": "What is Refraction in materials?",
+        "options": [
+            "Only for water",
+            "The bending of light through transparent materials",
+            "Only a visual effect",
+            "A shader feature"
+        ],
+        "correctAnswer": "The bending of light through transparent materials",
+        "explanation": "Refraction simulates light bending through transparent surfaces like glass or water."
+    },
+    {
+        "question": "What is Parallax Mapping in shaders?",
+        "options": [
+            "Only for terrain",
+            "Creating depth illusion using height information to shift texture coordinates",
+            "Only for normal maps",
+            "A material property"
+        ],
+        "correctAnswer": "Creating depth illusion using height information to shift texture coordinates",
+        "explanation": "Parallax mapping enhances depth perception without changing geometry by shifting texture coordinates based on height."
+    },
+    {
+        "question": "What is a Gradient in particle effects?",
+        "options": [
+            "Only for colors",
+            "A property that transitions values over particle lifetime or position",
+            "Only for visual effects",
+            "A material"
+        ],
+        "correctAnswer": "A property that transitions values over particle lifetime or position",
+        "explanation": "Gradients smoothly transition particle properties like color or size over the particle's lifetime."
+    }
+]

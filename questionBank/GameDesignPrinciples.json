@@ -1,0 +1,475 @@
+[
+    {
+        "question": "What is a core gameplay loop?",
+        "options": [
+            "A series of animations",
+            "A repeating sequence of player actions and feedback that forms the fundamental experience",
+            "Only for combat games",
+            "A level design concept"
+        ],
+        "correctAnswer": "A repeating sequence of player actions and feedback that forms the fundamental experience",
+        "explanation": "The core gameplay loop is the central cycle of actions and consequences that players repeat, forming the heart of the game experience."
+    },
+    {
+        "question": "What are the three main components of the MDA framework?",
+        "options": [
+            "Art, Design, Audio",
+            "Mechanics, Dynamics, Aesthetics",
+            "Money, Data, Assets",
+            "Main, Detail, Accessories"
+        ],
+        "correctAnswer": "Mechanics, Dynamics, Aesthetics",
+        "explanation": "MDA stands for Mechanics (rules), Dynamics (runtime behavior), and Aesthetics (player experience), a framework for analyzing and designing games."
+    },
+    {
+        "question": "What are Mechanics in the MDA framework?",
+        "options": [
+            "Only physics systems",
+            "The specific components at the data level including rules and algorithms",
+            "Player actions only",
+            "Visual elements"
+        ],
+        "correctAnswer": "The specific components at the data level including rules and algorithms",
+        "explanation": "Mechanics are the fundamental building blocks—the rules, systems, and algorithms that define how the game operates."
+    },
+    {
+        "question": "What are Dynamics in the MDA framework?",
+        "options": [
+            "Only movement systems",
+            "The runtime behavior of mechanics responding to player input and interactions",
+            "Visual effects",
+            "Audio processing"
+        ],
+        "correctAnswer": "The runtime behavior of mechanics responding to player input and interactions",
+        "explanation": "Dynamics describe how mechanics behave during gameplay as players interact with the game systems."
+    },
+    {
+        "question": "What are Aesthetics in the MDA framework?",
+        "options": [
+            "Only visual appearance",
+            "The emotional responses and experiences players feel when interacting with the game",
+            "Only art style",
+            "Sound design"
+        ],
+        "correctAnswer": "The emotional responses and experiences players feel when interacting with the game",
+        "explanation": "Aesthetics in MDA refer to the emotional and psychological impact on the player, not just visual appearance."
+    },
+    {
+        "question": "What is game balance?",
+        "options": [
+            "Having symmetrical levels",
+            "Ensuring all game elements are viable and create fair, engaging challenges for all players",
+            "Making all options equal",
+            "Removing choices"
+        ],
+        "correctAnswer": "Ensuring all game elements are viable and create fair, engaging challenges for all players",
+        "explanation": "Balance means that different strategies, characters, or approaches are all viable and none is overwhelmingly superior to others."
+    },
+    {
+        "question": "Why is difficulty progression important?",
+        "options": [
+            "To make games harder",
+            "To gradually introduce mechanics and challenges keeping players engaged without overwhelming them",
+            "To test player skill",
+            "Only for competitive games"
+        ],
+        "correctAnswer": "To gradually introduce mechanics and challenges keeping players engaged without overwhelming them",
+        "explanation": "Proper difficulty progression teaches mechanics gradually, maintains engagement through challenge, and prevents frustration."
+    },
+    {
+        "question": "What is the 'flow' state in game design?",
+        "options": [
+            "Character movement",
+            "A psychological state where challenge and skill are balanced, creating immersion and enjoyment",
+            "Liquid mechanics",
+            "Animation smoothness"
+        ],
+        "correctAnswer": "A psychological state where challenge and skill are balanced, creating immersion and enjoyment",
+        "explanation": "Flow occurs when challenge matches player skill—difficult enough to engage but achievable with focus."
+    },
+    {
+        "question": "What does clear goals accomplish in game design?",
+        "options": [
+            "Makes games shorter",
+            "Helps players understand objectives and reduces confusion and frustration",
+            "Removes exploration",
+            "Only for tutorials"
+        ],
+        "correctAnswer": "Helps players understand objectives and reduces confusion and frustration",
+        "explanation": "Clear goals give players direction and purpose, making the game more understandable and enjoyable."
+    },
+    {
+        "question": "What is a feedback loop in game design?",
+        "options": [
+            "Only audio",
+            "A cycle where player actions produce results that inform or influence future actions",
+            "Only visual",
+            "Server communication"
+        ],
+        "correctAnswer": "A cycle where player actions produce results that inform or influence future actions",
+        "explanation": "Feedback loops connect actions to consequences, giving players information to learn and improve."
+    },
+    {
+        "question": "What is dynamic difficulty adjustment?",
+        "options": [
+            "Changing difficulty manually",
+            "The game automatically adjusts challenge based on player performance to maintain engagement",
+            "Only for boss fights",
+            "Random difficulty"
+        ],
+        "correctAnswer": "The game automatically adjusts challenge based on player performance to maintain engagement",
+        "explanation": "DDA systems modify difficulty behind the scenes to prevent frustration while maintaining engagement."
+    },
+    {
+        "question": "What is progression in game design?",
+        "options": [
+            "Only level advancement",
+            "The system through which players gain new abilities, items, and challenges over time",
+            "Only in RPGs",
+            "Saving game data"
+        ],
+        "correctAnswer": "The system through which players gain new abilities, items, and challenges over time",
+        "explanation": "Progression keeps games fresh by continuously introducing new mechanics, challenges, and rewards."
+    },
+    {
+        "question": "What is player agency?",
+        "options": [
+            "Only for multiplayer",
+            "The degree to which players feel they have meaningful choices and control over outcomes",
+            "Computer control",
+            "Game settings"
+        ],
+        "correctAnswer": "The degree to which players feel they have meaningful choices and control over outcomes",
+        "explanation": "Agency is crucial for player satisfaction—players want to feel their decisions matter and affect the game."
+    },
+    {
+        "question": "What is a reward system in games?",
+        "options": [
+            "Only money",
+            "A system providing incentives for player actions to reinforce desired behaviors",
+            "Only achievements",
+            "Points only"
+        ],
+        "correctAnswer": "A system providing incentives for player actions to reinforce desired behaviors",
+        "explanation": "Well-designed rewards motivate players to engage with content and progress through challenges."
+    },
+    {
+        "question": "What is pacing in game design?",
+        "options": [
+            "Only speed",
+            "The rhythm of intensity changes, quiet moments, and excitement to maintain engagement",
+            "Only combat",
+            "Loading times"
+        ],
+        "correctAnswer": "The rhythm of intensity changes, quiet moments, and excitement to maintain engagement",
+        "explanation": "Good pacing creates a rollercoaster of tension and release, preventing both monotony and exhaustion."
+    },
+    {
+        "question": "What is emergence in game design?",
+        "options": [
+            "Only in horror games",
+            "Complex behaviors arising from simple rules allowing creative player expression",
+            "Only in strategy games",
+            "Loading mechanics"
+        ],
+        "correctAnswer": "Complex behaviors arising from simple rules allowing creative player expression",
+        "explanation": "Emergence occurs when simple systems combine to create complex, unpredictable gameplay scenarios."
+    },
+    {
+        "question": "What is a game design document?",
+        "options": [
+            "A story script",
+            "A comprehensive document outlining game mechanics, systems, narrative, and design decisions",
+            "Only for large studios",
+            "Code documentation"
+        ],
+        "correctAnswer": "A comprehensive document outlining game mechanics, systems, narrative, and design decisions",
+        "explanation": "A GDD serves as a blueprint for the entire game, ensuring all team members understand the vision."
+    },
+    {
+        "question": "What is iterative design?",
+        "options": [
+            "Copying other games",
+            "Continuously testing, gathering feedback, and refining design based on results",
+            "Only in pre-production",
+            "Reverse engineering"
+        ],
+        "correctAnswer": "Continuously testing, gathering feedback, and refining design based on results",
+        "explanation": "Iterative design improves games through cycles of creation, testing, and refinement."
+    },
+    {
+        "question": "What is playtesting?",
+        "options": [
+            "Only for quality assurance",
+            "Having players test the game to identify issues and provide feedback on experience",
+            "Only in late development",
+            "Marketing research"
+        ],
+        "correctAnswer": "Having players test the game to identify issues and provide feedback on experience",
+        "explanation": "Playtesting reveals how actual players experience the game, providing invaluable feedback for improvement."
+    },
+    {
+        "question": "What is scope in game design?",
+        "options": [
+            "A game object",
+            "The defined boundaries of features, content, and systems to be created",
+            "Only about graphics",
+            "A camera view"
+        ],
+        "correctAnswer": "The defined boundaries of features, content, and systems to be created",
+        "explanation": "Managing scope prevents projects from becoming too large and unmanageable."
+    },
+    {
+        "question": "What is fairness in game design?",
+        "options": [
+            "Only about equal teams",
+            "Ensuring challenges are winnable and failures feel like learning opportunities not arbitrary punishments",
+            "Only in sports games",
+            "Equal difficulty for all"
+        ],
+        "correctAnswer": "Ensuring challenges are winnable and failures feel like learning opportunities not arbitrary punishments",
+        "explanation": "Fair design means players have the tools to succeed and can learn from failures."
+    },
+    {
+        "question": "What is narrative design?",
+        "options": [
+            "Only writing dialogue",
+            "The creation of story elements and their integration with gameplay mechanics",
+            "Only for story-driven games",
+            "Screenplay writing"
+        ],
+        "correctAnswer": "The creation of story elements and their integration with gameplay mechanics",
+        "explanation": "Narrative design weaves story into gameplay rather than separating them."
+    },
+    {
+        "question": "What is level design?",
+        "options": [
+            "Only for 2D games",
+            "Creating and arranging game spaces to guide players and create engaging challenges",
+            "Only art direction",
+            "Terrain generation"
+        ],
+        "correctAnswer": "Creating and arranging game spaces to guide players and create engaging challenges",
+        "explanation": "Level design guides players through spaces, teaches mechanics, and creates engaging experiences."
+    },
+    {
+        "question": "What is player retention?",
+        "options": [
+            "Only about statistics",
+            "The ability of a game to keep players engaged and returning over time",
+            "Only for multiplayer",
+            "Server storage"
+        ],
+        "correctAnswer": "The ability of a game to keep players engaged and returning over time",
+        "explanation": "Retention measures how well a game maintains player interest and keeps them coming back."
+    },
+    {
+        "question": "What is a tutorial in game design?",
+        "options": [
+            "Only at the beginning",
+            "A structured introduction teaching players mechanics and controls through guided gameplay",
+            "Only in complex games",
+            "A video guide"
+        ],
+        "correctAnswer": "A structured introduction teaching players mechanics and controls through guided gameplay",
+        "explanation": "Good tutorials teach through play, not just text or cutscenes."
+    },
+    {
+        "question": "What is accessibility in game design?",
+        "options": [
+            "Only for disabled players",
+            "Designing games so they're playable by the widest range of players including those with disabilities",
+            "Only about graphics settings",
+            "Free-to-play only"
+        ],
+        "correctAnswer": "Designing games so they're playable by the widest range of players including those with disabilities",
+        "explanation": "Accessibility includes features like colorblind modes, adjustable difficulty, and control remapping."
+    },
+    {
+        "question": "What is onboarding in games?",
+        "options": [
+            "Only tutorials",
+            "The complete process of introducing new players to the game's controls, systems, and objectives",
+            "Only for multiplayer",
+            "Character creation"
+        ],
+        "correctAnswer": "The complete process of introducing new players to the game's controls, systems, and objectives",
+        "explanation": "Good onboarding includes tutorials, UI guidance, and gradual introduction of complexity."
+    },
+    {
+        "question": "What is a skill ceiling?",
+        "options": [
+            "Maximum player level",
+            "The maximum level of mastery possible in a game's mechanics",
+            "Only for competitive games",
+            "Performance limit"
+        ],
+        "correctAnswer": "The maximum level of mastery possible in a game's mechanics",
+        "explanation": "A high skill ceiling keeps expert players engaged by offering room for continuous improvement."
+    },
+    {
+        "question": "What is a skill floor?",
+        "options": [
+            "Minimum level requirement",
+            "The minimum competency needed to enjoy the game and experience success",
+            "Only for difficult games",
+            "Tutorial completion"
+        ],
+        "correctAnswer": "The minimum competency needed to enjoy the game and experience success",
+        "explanation": "A low skill floor makes games accessible to newcomers and casual players."
+    },
+    {
+        "question": "What is game feel?",
+        "options": [
+            "Only story emotion",
+            "The immediate feedback and responsiveness from player actions creating satisfaction",
+            "Only visual feedback",
+            "Sound design only"
+        ],
+        "correctAnswer": "The immediate feedback and responsiveness from player actions creating satisfaction",
+        "explanation": "Game feel is about how satisfying and responsive the game feels to player input."
+    },
+    {
+        "question": "What is a power fantasy in games?",
+        "options": [
+            "Only for action games",
+            "Making players feel powerful, capable, and competent through game design",
+            "Only imagination",
+            "Graphics only"
+        ],
+        "correctAnswer": "Making players feel powerful, capable, and competent through game design",
+        "explanation": "Power fantasy can come from various sources—strong attacks, multiple options, or impressive effects."
+    },
+    {
+        "question": "What is randomness in game design?",
+        "options": [
+            "Only procedural generation",
+            "Controlled unpredictability that creates variety while maintaining fairness",
+            "Complete chaos",
+            "Random bugs"
+        ],
+        "correctAnswer": "Controlled unpredictability that creates variety while maintaining fairness",
+        "explanation": "Randomness creates variety and replayability but must be balanced to ensure fairness."
+    },
+    {
+        "question": "What is immersion in games?",
+        "options": [
+            "Only water effects",
+            "A state of being deeply engaged and absorbed in the game world",
+            "Only story",
+            "Graphics quality"
+        ],
+        "correctAnswer": "A state of being deeply engaged and absorbed in the game world",
+        "explanation": "Immersion comes from consistent art, sound, story, and mechanics that work together."
+    },
+    {
+        "question": "What is an essence statement in game design?",
+        "options": [
+            "A full design document",
+            "A concise description of the game's core experience in one or two sentences",
+            "Only for big studios",
+            "A marketing tagline"
+        ],
+        "correctAnswer": "A concise description of the game's core experience in one or two sentences",
+        "explanation": "An essence statement guides all design decisions by defining what the game is fundamentally about."
+    },
+    {
+        "question": "What is competitive balance?",
+        "options": [
+            "Only for esports",
+            "Ensuring all characters, units, or strategies are viable in competitive play",
+            "Equal power for all",
+            "Symmetric game states"
+        ],
+        "correctAnswer": "Ensuring all characters, units, or strategies are viable in competitive play",
+        "explanation": "In competitive games, balance ensures variety and prevents single dominant strategies."
+    },
+    {
+        "question": "What is pacing of content?",
+        "options": [
+            "Only mission order",
+            "The rate at which new features, enemies, and mechanics are introduced",
+            "Only in campaigns",
+            "Game speed"
+        ],
+        "correctAnswer": "The rate at which new features, enemies, and mechanics are introduced",
+        "explanation": "Good content pacing introduces new elements regularly to maintain variety and engagement."
+    },
+    {
+        "question": "What is a milestone in game design?",
+        "options": [
+            "Only character achievements",
+            "A significant point in development with specific deliverables and goals",
+            "Only in AAA games",
+            "A location"
+        ],
+        "correctAnswer": "A significant point in development with specific deliverables and goals",
+        "explanation": "Milestones help track development progress and ensure the project stays on schedule."
+    },
+    {
+        "question": "What is stakeholder feedback?",
+        "options": [
+            "Only player reviews",
+            "Input from team members, publishers, and others invested in the game's success",
+            "Only from management",
+            "Social media comments"
+        ],
+        "correctAnswer": "Input from team members, publishers, and others invested in the game's success",
+        "explanation": "Stakeholder feedback provides diverse perspectives to improve the game."
+    },
+    {
+        "question": "What is player motivation?",
+        "options": [
+            "Only winning",
+            "The reasons players engage with a game including achievement, exploration, and social connection",
+            "Only fun",
+            "Performance metrics"
+        ],
+        "correctAnswer": "The reasons players engage with a game including achievement, exploration, and social connection",
+        "explanation": "Understanding player motivation helps design features that resonate with your target audience."
+    },
+    {
+        "question": "What is a genre in game design?",
+        "options": [
+            "Only graphics style",
+            "A category of games sharing similar mechanics, gameplay, and conventions",
+            "Only for classification",
+            "A game engine"
+        ],
+        "correctAnswer": "A category of games sharing similar mechanics, gameplay, and conventions",
+        "explanation": "Genres help categorize games and set player expectations about what to experience."
+    },
+    {
+        "question": "What is a unique selling point (USP)?",
+        "options": [
+            "Only marketing",
+            "The distinctive features that differentiate a game from competitors",
+            "Only graphics",
+            "Price point"
+        ],
+        "correctAnswer": "The distinctive features that differentiate a game from competitors",
+        "explanation": "A strong USP helps a game stand out and attract players looking for something new."
+    },
+    {
+        "question": "What is meaningful choice?",
+        "options": [
+            "Only dialogue options",
+            "Decisions that have real consequences and impact on the player's experience",
+            "Only in branching games",
+            "Random selection"
+        ],
+        "correctAnswer": "Decisions that have real consequences and impact on the player's experience",
+        "explanation": "Meaningful choices make players feel their decisions matter and affect the game world."
+    },
+    {
+        "question": "What is pacing of rewards?",
+        "options": [
+            "Only item drops",
+            "The timing and frequency of rewards to maintain motivation without causing burnout",
+            "Only in RPGs",
+            "Payment schedules"
+        ],
+        "correctAnswer": "The timing and frequency of rewards to maintain motivation without causing burnout",
+        "explanation": "Good reward pacing keeps players motivated through regular but not overwhelming rewards."
+    }
+]

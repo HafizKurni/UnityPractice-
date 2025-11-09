@@ -1,0 +1,1025 @@
+[
+    {
+        "question": "Possible release of information about work at a studio is often governed by this kind of legal contract:",
+        "options": [
+            "Civil Discourse Agreement",
+            "Constitution of Intellectual Property",
+            "Contract of Binding",
+            "Non-Disclosure Agreement"
+        ],
+        "correctAnswer": "Non-Disclosure Agreement",
+        "explanation": "A **Non-Disclosure Agreement (NDA)** is a legally binding contract that establishes confidentiality between two or more parties, typically used in studios to protect proprietary information and unreleased game details."
+    },
+    {
+        "question": "Score accumulation, attacking, and player health are examples of:",
+        "options": [
+            "Physics implementation",
+            "Game narrative",
+            "Audio implementation",
+            "Game mechanics"
+        ],
+        "correctAnswer": "Game mechanics",
+        "explanation": "**Game mechanics** are the rules, processes, and interactions that define how a player engages with the game world and its elements, such as scoring, combat, and health systems."
+    },
+    {
+        "question": "Concept art:",
+        "options": [
+            "Helps define game play and mechanics",
+            "Provides a unifying point for art direction",
+            "Is only useful in a first person game",
+            "Lays out every light and material used"
+        ],
+        "correctAnswer": "Provides a unifying point for art direction",
+        "explanation": "**Concept art** is used early in development to visually establish the look, feel, and aesthetic direction of characters, environments, and objects, ensuring the final art assets are visually coherent."
+    },
+    {
+        "question": "This game type often features mechanics such as card games, board games, simple arcade style games, and puzzles:",
+        "options": [
+            "Casual games",
+            "Exploration games",
+            "Installation games",
+            "Console games"
+        ],
+        "correctAnswer": "Casual games",
+        "explanation": "**Casual games** are designed to be easily accessible, quick to play, and often feature simple rules and mechanics like puzzles or simple arcade styles, making them suitable for players of all skill levels."
+    },
+    {
+        "question": "At a game studio, this person is responsible for ensuring the overall look and feel is consistent:",
+        "options": [
+            "Game designer",
+            "Level designer",
+            "Art director",
+            "Concept artist"
+        ],
+        "correctAnswer": "Art director",
+        "explanation": "The **Art director** is the lead artist who oversees all visual elements of a game, making sure the aesthetic style, quality, and tone remain consistent across all assets and environments."
+    },
+    {
+        "question": "To ensure that certain UI canvas appear behind others you need to change:",
+        "options": [
+            "Z-Index",
+            "Render Mode",
+            "Layer Order",
+            "Sort Order"
+        ],
+        "correctAnswer": "Sort Order",
+        "explanation": "In Unity, the **Sort Order** property on a Canvas component determines the draw order. A higher value means the Canvas is drawn later and thus appears in front of canvases with a lower Sort Order."
+    },
+    {
+        "question": "How many audio listeners can be in a Unity scene?",
+        "options": [
+            "Two",
+            "Unlimited",
+            "One",
+            "Zero"
+        ],
+        "correctAnswer": "One",
+        "explanation": "A Unity scene can only have **one Audio Listener** enabled at a time. This component acts as the 'ears' in the scene, receiving audio from all active Audio Sources."
+    },
+    {
+        "question": "Which option begins playing the sound as soon as the GameObject loads?",
+        "options": [
+            "Play At Start",
+            "Load On Awake",
+            "Play On Awake",
+            "Start Loop"
+        ],
+        "correctAnswer": "Play On Awake",
+        "explanation": "The **Play On Awake** property on an Audio Source component, when checked, causes the audio clip assigned to the component to begin playing automatically as soon as the GameObject is initialized."
+    },
+    {
+        "question": "The Project Window allows you to:",
+        "options": [
+            "Add components to GameObjects",
+            "Parent objects in a hierarchy",
+            "Modify the file structure of assets",
+            "Change the maximum size of textures"
+        ],
+        "correctAnswer": "Modify the file structure of assets",
+        "explanation": "The **Project Window** displays all the assets in your project (e.g., scripts, models, textures). It acts as a file explorer where you can create, delete, rename, and move assets and folders, directly modifying the project's file structure."
+    },
+    {
+        "question": "Which window allows parenting of GameObjects?",
+        "options": [
+            "Outliner",
+            "Inspector",
+            "Project",
+            "Hierarchy"
+        ],
+        "correctAnswer": "Hierarchy",
+        "explanation": "The **Hierarchy Window** is where you see all the GameObjects currently in the open Scene. You can drag and drop objects within this window to establish parent-child relationships (parenting)."
+    },
+    {
+        "question": "Which window in the Unity Editor allows you to view, sort, and organize all of the assets for the game?",
+        "options": [
+            "Inspector Window",
+            "Scene View Window",
+            "Hierarchy Window",
+            "Project Window"
+        ],
+        "correctAnswer": "Project Window",
+        "explanation": "The **Project Window** is the interface that displays all the assets available for your game, enabling users to manage (view, sort, organize) the project's file structure."
+    },
+    {
+        "question": "To reconfigure the Unity Editor user interface:",
+        "options": [
+            "Control + click on the tabs and choose Reposition",
+            "Drag windows by their tabs into new locations",
+            "Open the windowprefs.cs script and enter positions",
+            "Choose Window > Window Locations from the menu"
+        ],
+        "correctAnswer": "Drag windows by their tabs into new locations",
+        "explanation": "The Unity Editor is highly customizable; you can simply **drag windows by their tabs** to detach them and dock them in new positions or even on a different monitor to suit your workflow."
+    },
+    {
+        "question": "A Prefab in the Unity Editor is:",
+        "options": [
+            "A modular component attached to a GameObject for scripting and animation",
+            "A special kind of GameObject that accesses Animators without scripting",
+            "A file format that allows the transfer of assets between Unity projects and scenes",
+            "An asset type that stores a GameObject with components and properties"
+        ],
+        "correctAnswer": "An asset type that stores a GameObject with components and properties",
+        "explanation": "A **Prefab** is a pre-configured template of a GameObject saved in your project, which can be instantiated (created) multiple times in any scene while maintaining a link to the original asset, allowing for centralized changes."
+    },
+    {
+        "question": "Saving a scene saves:",
+        "options": [
+            "The current placement of objects in the scene and Hierarchy",
+            "Object transforms, project settings, and undo history",
+            "All associated scenes and asset bundles in a project",
+            "The inspector settings, scripts, assets, and nested Prefab structure"
+        ],
+        "correctAnswer": "The current placement of objects in the scene and Hierarchy",
+        "explanation": "Saving a scene saves the current state of the level, including the position, rotation, and scale (**transforms**) of all GameObjects in the scene, as seen in the **Hierarchy**."
+    },
+    {
+        "question": "Unity can import this transfer file format for models having meshes, bones, skin weights, and animation:",
+        "options": [
+            "HCQ",
+            "FBX",
+            "DXF",
+            "OBJ"
+        ],
+        "correctAnswer": "FBX",
+        "explanation": "**FBX** is a proprietary file format owned by Autodesk and is the industry-standard exchange format for 3D assets, as it can efficiently store complex data like meshes, materials, bones, and animation data."
+    },
+    {
+        "question": "Which tool allows you to manually slice an image into multiple sprites?",
+        "options": [
+            "The Bitmap Tools",
+            "The 2D Prefab Editor",
+            "The UI Canvas",
+            "The Sprite Editor"
+        ],
+        "correctAnswer": "The Sprite Editor",
+        "explanation": "The **Sprite Editor** is a dedicated Unity tool used to manipulate sprites, including automatically or manually slicing a single texture sheet (atlas) into multiple, individual sprites."
+    },
+    {
+        "question": "Which of the following statements best differentiates a Quad from a Plane?",
+        "options": [
+            "Quads can be sculpted using terrain tools",
+            "The Plane has less geometry",
+            "The Plane has internal divisions and more polygons",
+            "The Quad is double-sided"
+        ],
+        "correctAnswer": "The Plane has internal divisions and more polygons",
+        "explanation": "In Unity's built-in primitives, a **Quad** consists of only two triangles and four vertices, whereas a **Plane** consists of multiple subdivisions (often $10 \times 10$ by default), resulting in more polygons and geometry."
+    },
+    {
+        "question": "Modifying the organization of assets is done in the:",
+        "options": [
+            "Inspector Window",
+            "Scene View Window",
+            "Hierarchy Window",
+            "Project Window"
+        ],
+        "correctAnswer": "Project Window",
+        "explanation": "The **Project Window** is where you manage the file organization—creating folders, renaming, and moving assets—for all files within your Unity project."
+    },
+    {
+        "question": "Acceptable formats for audio are:",
+        "options": [
+            "AIFF, MP3, WAV, and Ogg",
+            "WAV, MP4, Ogg, and AVI",
+            "MP3, QuickTime, and Egg",
+            "MIDI, RCA, IFF, and MP3"
+        ],
+        "correctAnswer": "AIFF, MP3, WAV, and Ogg",
+        "explanation": "Unity supports common audio formats, including **AIFF** (uncompressed), **WAV** (uncompressed), **MP3** (compressed), and **Ogg Vorbis** (compressed), which are widely used in game development."
+    },
+    {
+        "question": "The Project Window toolbar allows searching of assets by:",
+        "options": [
+            "Tag and Parent",
+            "Label and Type",
+            "Label and Color",
+            "Type and Tag"
+        ],
+        "correctAnswer": "Label and Type",
+        "explanation": "In the Project Window search bar, you can filter assets by their **Type** (e.g., 't:Texture', 't:Script') and custom **Labels** you have assigned to them."
+    },
+    {
+        "question": "The script type is supported in Unity:",
+        "options": [
+            "Lua",
+            "Python",
+            "C#",
+            "C++"
+        ],
+        "correctAnswer": "C#",
+        "explanation": "Unity's primary and officially supported scripting language is **C#** (pronounced C-sharp), which is used to create scripts that manage gameplay, UI, and editor logic."
+    },
+    {
+        "question": "The breadcrumb trail in the Project Window shows:",
+        "options": [
+            "The file path of the Unity project",
+            "The file path of the selected asset",
+            "The local repository clone",
+            "The structure of the open project"
+        ],
+        "correctAnswer": "The file path of the selected asset",
+        "explanation": "The breadcrumb trail displays the hierarchical folder path from the **Assets** folder down to the currently **selected asset** or folder in the Project Window."
+    },
+    {
+        "question": "The Specular property of a material:",
+        "options": [
+            "Modifies the surface to show more detail than the polygons actually have",
+            "Controls the spreading of light on microsurface detail",
+            "Defines where surfaces will receive high or low amounts of indirect light",
+            "Controls the color and strength of reflection"
+        ],
+        "correctAnswer": "Controls the color and strength of reflection",
+        "explanation": "The **Specular** property (often tied to **Metallic** and **Smoothness** in PBR shaders) controls the **color and intensity** of the highlight that appears when light directly hits the surface, simulating reflection."
+    },
+    {
+        "question": "This material property causes polygons to appear and light as if they had more surface detail:",
+        "options": [
+            "Normal",
+            "Emission",
+            "Smoothness",
+            "Metallic"
+        ],
+        "correctAnswer": "Normal",
+        "explanation": "A **Normal Map** (set via the Normal property) stores directional data that alters how light is reflected across the surface of a low-poly mesh, creating the illusion of intricate surface **detail** without adding extra geometry."
+    },
+    {
+        "question": "This material property controls spreading of light on microsurface detail:",
+        "options": [
+            "Smoothness",
+            "Ambient Occlusion",
+            "Normal",
+            "Metallic"
+        ],
+        "correctAnswer": "Smoothness",
+        "explanation": "In Physical Based Rendering (PBR) materials, **Smoothness** (or Roughness) controls how wide or narrow the specular reflection is. High smoothness results in a tight, mirror-like highlight (less light spread on microsurface detail), while low smoothness results in a wide, diffused highlight (more light spread)."
+    },
+    {
+        "question": "This material rendering mode uses black in an alpha channel to define where a material is exactly NOT appearing:",
+        "options": [
+            "Fade",
+            "Opaque",
+            "Cutout",
+            "Transparency"
+        ],
+        "correctAnswer": "Cutout",
+        "explanation": "The **Cutout** rendering mode uses the alpha channel of the main texture (Albedo) as an absolute mask. Pixels with an alpha value below a specified 'Cutoff' threshold are completely discarded (black area in alpha), making the surface completely invisible/transparent, which is common for things like grass or fences."
+    },
+    {
+        "question": "The Albedo of a material is defined as:",
+        "options": [
+            "The blocking of bounced light by adjacent surfaces",
+            "The color of the material without any lighting data",
+            "The diffuse color of the material in general light",
+            "A raw diffuse color before any weathering is applied"
+        ],
+        "correctAnswer": "The color of the material without any lighting data",
+        "explanation": "**Albedo** refers to the base color of a material, representing the color that the surface reflects when illuminated by white light, entirely independent of lighting or shading effects."
+    },
+    {
+        "question": "In a Rigidbody component, this determines the air resistance from forces affecting the GameObject:",
+        "options": [
+            "Drag",
+            "Interpolation",
+            "Collision Detection",
+            "Mass"
+        ],
+        "correctAnswer": "Drag",
+        "explanation": "**Drag** is a property on the Rigidbody component that simulates fluid resistance (like air or water). A higher drag value will slow down the GameObject's motion (linear) and rotation (angular) more quickly."
+    },
+    {
+        "question": "To add a Box Collider to a GameObject using the top menu, choose:",
+        "options": [
+            "Physics > Collisions > Box",
+            "Objects > Physics > Box Collider",
+            "Components > Physics > Box Collider",
+            "Assets > Create > Colliders > Box"
+        ],
+        "correctAnswer": "Components > Physics > Box Collider",
+        "explanation": "The standard way to add most functional components, including physics components like the **Box Collider**, is via the main menu's **Components** option."
+    },
+    {
+        "question": "In a Rigidbody, this enables objects to fall:",
+        "options": [
+            "Use Gravity",
+            "Scene.gravity",
+            "Mass.Apply",
+            "Enable Mass"
+        ],
+        "correctAnswer": "Use Gravity",
+        "explanation": "The **Use Gravity** checkbox in the Rigidbody component is the setting that determines whether the physics simulation should apply the scene's gravitational force to the GameObject, causing it to **fall**."
+    },
+    {
+        "question": "The role of a Raycast is to:",
+        "options": [
+            "Locate Colliders along the path of a ray",
+            "Provide a placement zone for autonomous agents",
+            "Return lighting information based on normal angle for shaders",
+            "Create obstacles for the player GameObject"
+        ],
+        "correctAnswer": "Locate Colliders along the path of a ray",
+        "explanation": "A **Raycast** is a physics utility that projects an invisible line (a ray) from a specified point in a specified direction and reports whether it **hits a Collider** and, if so, returns information about the hit, such as the contact point and the object hit."
+    },
+    {
+        "question": "This shadow type casts shadows that approximate the natural fuzziness of real shadows due to emission area size and the bouncing of light:",
+        "options": [
+            "Blur",
+            "Area",
+            "Hard",
+            "Soft"
+        ],
+        "correctAnswer": "Soft",
+        "explanation": "**Soft shadows** simulate penumbra (the fuzzy edge of a shadow) by blurring or dithering the shadow's edges, which is a more realistic approximation of shadows cast by real-world light sources that aren't infinitely small."
+    },
+    {
+        "question": "What type of light is casting the shape on the wall and floor?",
+        "options": [
+            "Point",
+            "Directional",
+            "Spot",
+            "Skybox"
+        ],
+        "correctAnswer": "Directional",
+        "explanation": "A **Directional Light** simulates light coming from an infinite distance (like the sun) and casts parallel light rays across the entire scene, resulting in shadows that are all parallel and uniform across surfaces, regardless of the light's position, only its rotation."
+    },
+    {
+        "question": "Changing the intensity of a light adjusts:",
+        "options": [
+            "Color",
+            "Photometric web",
+            "Lumens",
+            "Brightness"
+        ],
+        "correctAnswer": "Brightness",
+        "explanation": "The **Intensity** property of a light component directly controls how **bright** the light source is. Increasing the intensity makes the light appear stronger, brightening the affected areas."
+    },
+    {
+        "question": "On a Light Component, a Culling Mask:",
+        "options": [
+            "Prioritizes the importance of the light in Deferred Rendering",
+            "Determines which layer a light is on for rendering",
+            "Shapes the light based on the alpha channel of a texture",
+            "Determines which layers are affected by the light"
+        ],
+        "correctAnswer": "Determines which layers are affected by the light",
+        "explanation": "The **Culling Mask** (also known as the Light Culling Mask) is a filter on the Light component that lets you specify which specific **Layers** of GameObjects in the scene should receive or be illuminated by that light."
+    },
+    {
+        "question": "This light type emits in a cone, with the light spreading out as it gets farther from the source:",
+        "options": [
+            "Area",
+            "Directional",
+            "Point",
+            "Spot"
+        ],
+        "correctAnswer": "Spot",
+        "explanation": "A **Spot Light** emits light from a single point in a restricted angle (a **cone** shape). The light intensity decreases as it spreads out and gets farther from the source, similar to a real-world flashlight or stage light."
+    },
+    {
+        "question": "Selecting Generate Lightmap UVs in the Import Settings of a model:",
+        "options": [
+            "Forces Lightmaps to use existing UV coordinates for lighting",
+            "Creates a additional set of UV coordinates for Lightmap data",
+            "Maps the shadow maps to the UV coordinates for shading",
+            "Generates lighting data based on scene lighting inputs"
+        ],
+        "correctAnswer": "Creates a additional set of UV coordinates for Lightmap data",
+        "explanation": "**Generate Lightmap UVs** is an import option that automatically unwraps the model and creates a secondary UV channel (UV set 1) dedicated purely to storing the baked lighting and shadow data (**Lightmap data**), separate from the primary UVs used for textures."
+    },
+    {
+        "question": "Which kind of file do Lightmaps use to store data?",
+        "options": [
+            "EXR",
+            "JPG",
+            "TIF",
+            "TGA"
+        ],
+        "correctAnswer": "EXR",
+        "explanation": "Unity typically stores baked Lightmap data in **EXR** (OpenEXR) format files. This format is preferred because it supports high dynamic range (HDR) color, which is essential for accurately storing lighting intensity and color data."
+    },
+    {
+        "question": "To darken the ambient occlusion in baked lighting:",
+        "options": [
+            "Deepening the Dark color towards black",
+            "Increase the Max Distance",
+            "Decrease the number of GI bounces used",
+            "Increase the Ambient Occlusion amount"
+        ],
+        "correctAnswer": "Increase the Ambient Occlusion amount",
+        "explanation": "The **Ambient Occlusion amount** setting in Unity's lighting window controls the strength and visibility of the baked ambient occlusion. **Increasing** this value will make the occlusion (contact shadows) in corners and crevices appear **darker**."
+    },
+    {
+        "question": "Lightmaps:",
+        "options": [
+            "Guide the player through the level using lighting",
+            "Store lighting data that has been pre-calculated",
+            "Determine the quality of the shadows cast in game",
+            "Assign areas of greater or lesser resolution for baking"
+        ],
+        "correctAnswer": "Store lighting data that has been pre-calculated",
+        "explanation": "**Lightmaps** are textures that **store the result of pre-calculated** (baked) indirect lighting, shadows, and Ambient Occlusion for static objects in a scene, which improves performance and visual quality."
+    },
+    {
+        "question": "Light Probes are used to:",
+        "options": [
+            "Determine the necessary specular value of a material",
+            "Sample reflection data at specific points in a scene",
+            "Sample baked lighting at specific points in a scene",
+            "Measure lighting intensity from a camera placement"
+        ],
+        "correctAnswer": "Sample baked lighting at specific points in a scene",
+        "explanation": "**Light Probes** are used to capture and **sample baked lighting** information (both direct and indirect light) at various points in a scene, which is then used to light dynamic (non-static) GameObjects as they move through the scene."
+    },
+    {
+        "question": "This view in the Animation Window shows animations as graphs:",
+        "options": [
+            "Dope Sheet",
+            "Animation component",
+            "Animator",
+            "Curve Editor"
+        ],
+        "correctAnswer": "Curve Editor",
+        "explanation": "The **Curve Editor** view in the Animation Window represents animation properties over time as editable Bézier **curves** (graphs), allowing precise control over the interpolation and timing between keyframes."
+    },
+    {
+        "question": "This view in the Animation Window allows multiple objects' keys to be shown on horizontal tracks:",
+        "options": [
+            "Curve Editor",
+            "Animator",
+            "Dope Sheet",
+            "Animation component"
+        ],
+        "correctAnswer": "Dope Sheet",
+        "explanation": "The **Dope Sheet** view of the Animation Window shows all keyframes as solid squares on horizontal tracks for different properties, focusing on the timing and organization of the **keys** rather than the interpolated values (unlike the Curve Editor)."
+    },
+    {
+        "question": "The play controls shown in red indicate the Unity Editor is in this Mode:",
+        "options": [
+            "Animator Setting",
+            "Real-time Effects",
+            "Animation Record",
+            "Motion Tracking"
+        ],
+        "correctAnswer": "Animation Record",
+        "explanation": "When the **record button** (which turns the play controls **red**) in the Animation Window is active, the Unity Editor is in **Animation Record Mode**, where any changes made to the selected GameObject's transform or component properties are automatically saved as keyframes in the current animation clip."
+    },
+    {
+        "question": "Animations are stored in the Unity project as:",
+        "options": [
+            "Animation clips",
+            "Animation components",
+            "Motion files",
+            "Animator elements"
+        ],
+        "correctAnswer": "Animation clips",
+        "explanation": "Individual animations (a set of keyframes for a single movement or action) are saved as asset files called **Animation Clips** in the Unity project. These clips are then referenced and played by an Animator Controller."
+    },
+    {
+        "question": "The default transition is based on:",
+        "options": [
+            "Speed Factor",
+            "Last Key",
+            "Exit Time",
+            "End Time"
+        ],
+        "correctAnswer": "Exit Time",
+        "explanation": "The **Exit Time** is the default condition used for transitions. When active, the transition begins automatically when the source animation has played through to a specific normalized time (or its end), regardless of the state of other parameters."
+    },
+    {
+        "question": "One way to apply an Animator Controller to a GameObject is:",
+        "options": [
+            "Drag from the Project window onto the GameObject in the Inspector",
+            "Click on the GameObject in the scene while holding Alt/Option + Shift",
+            "Drag from the Inspector onto the GameObject in the Hierarchy",
+            "Click the Insert button with the GameObject selected in the scene"
+        ],
+        "correctAnswer": "Drag from the Project window onto the GameObject in the Inspector",
+        "explanation": "To link an Animator Controller asset to a GameObject, you can drag the Controller asset file from the **Project window** and drop it onto the GameObject's Inspector window (or directly onto the GameObject in the Hierarchy or Scene View). This automatically adds and configures the necessary Animator Component."
+    },
+    {
+        "question": "Which of the following sequences best describes how you would create a new transition:",
+        "options": [
+            "Shift + drag the animation state onto another state",
+            "Choose Create > Animation > Transition from the menu",
+            "Right-click on a state and choose Make Transition",
+            "Right-click in an open area and choose Make Transition"
+        ],
+        "correctAnswer": "Right-click on a state and choose Make Transition",
+        "explanation": "In the Animator Window, the standard process for connecting two states is to **Right-click on the starting state** and select **Make Transition**, then click on the target state."
+    },
+    {
+        "question": "Define the role of the Any state:",
+        "options": [
+            "A state that applies its behaviors to all states",
+            "A limitless state accessible only by Boolean parameters being true",
+            "An animation that counterbalances any other animations",
+            "A state that allows transitions from any other state"
+        ],
+        "correctAnswer": "A state that allows transitions from any other state",
+        "explanation": "The **Any State** is a special node in the Animator Controller that allows you to define a **transition out** of it that can be triggered from **any other state** in the Animator, making it useful for interrupts like 'Hurt' or 'Death' animations."
+    },
+    {
+        "question": "Animator Controllers allow you to:",
+        "options": [
+            "Create and animate controllers for a GameObject",
+            "Animate GameObjects using tangents for speed control",
+            "Arrange and maintain a set of animations for a GameObject",
+            "Trigger events on an animation timeline by proximity"
+        ],
+        "correctAnswer": "Arrange and maintain a set of animations for a GameObject",
+        "explanation": "An **Animator Controller** is an asset that stores a state machine graph, allowing you to visually **arrange and manage** different **animations** (Animation Clips) and define the logic (transitions and parameters) for when to switch between them."
+    },
+    {
+        "question": "To create an Animator Controller:",
+        "options": [
+            "Right-click in the Project window and choose Create > Animator Controller",
+            "Hold Shift and right-click on any open space in the Inspector",
+            "Choose Create > Controllers > Animator from the top menu",
+            "Right-click in the Hierarchy window and choose Create > Animator Controller"
+        ],
+        "correctAnswer": "Right-click in the Project window and choose Create > Animator Controller",
+        "explanation": "The Animator Controller is an asset, and like most assets, it is created through the **Right-click > Create** context menu within the **Project window**."
+    },
+    {
+        "question": "DeltaTime counts seconds between:",
+        "options": [
+            "Scenes",
+            "Frames",
+            "Draw Calls",
+            "Movements"
+        ],
+        "correctAnswer": "Frames",
+        "explanation": "The `Time.deltaTime` variable returns the time in **seconds** that elapsed since the last **frame** was completed. It is crucial for frame-rate independent movement and calculations."
+    },
+    {
+        "question": "Finish the following code to reference the gameObject's position: Vector3 pos = _________________;",
+        "options": [
+            "transform.position",
+            "transform.parent.position",
+            "gameObject.position",
+            "Vector3 (position)"
+        ],
+        "correctAnswer": "transform.position",
+        "explanation": "A GameObject's position is stored in its **Transform component**. To access the position in a script attached to that GameObject, you use the shorthand property **transform.position**."
+    },
+    {
+        "question": "What data type must be used in the following code?___ number = 8.0f;",
+        "options": [
+            "string",
+            "factor",
+            "integer",
+            "float"
+        ],
+        "correctAnswer": "float",
+        "explanation": "The suffix **'f'** immediately following a numerical value in C# (like `8.0f`) explicitly denotes that the number is a **float** (floating-point) data type, used for storing single-precision decimal numbers."
+    },
+    {
+        "question": "Which type of variable is accessible to other scripts?",
+        "options": [
+            "Private",
+            "String",
+            "Integer",
+            "Public"
+        ],
+        "correctAnswer": "Public",
+        "explanation": "A **Public** variable uses the `public` access modifier in C#, making it visible and accessible from other classes (**scripts**), as well as being editable in the Inspector window."
+    },
+    {
+        "question": "A method is used to:",
+        "options": [
+            "Define Classes",
+            "Group Instructions",
+            "Set Parameters",
+            "Delineate Variables"
+        ],
+        "correctAnswer": "Group Instructions",
+        "explanation": "A **method** (or function) is a block of code designed to perform a particular task. It is primarily used to **group related programming instructions** into a reusable unit."
+    },
+    {
+        "question": "What does Max Slope do in navigation?",
+        "options": [
+            "Sets the downward slope for Nav Mesh Agents to balance on",
+            "Defines the steepest angle that Nav Mesh Agents can walk up",
+            "Forces a change in animation to climbing dependent on angle",
+            "Forces a change in animation to climbing dependent on angle"
+        ],
+        "correctAnswer": "Defines the steepest angle that Nav Mesh Agents can walk up",
+        "explanation": "The **Max Slope** setting in Unity's Nav Mesh Baking parameters determines the **maximum angle** of incline (in degrees) that a **Nav Mesh Agent** can successfully traverse. Any terrain exceeding this angle will not be included in the walkable Nav Mesh."
+    },
+    {
+        "question": "The process of creating a Nav Mesh from the level geometry marked as Navigation Static is called:",
+        "options": [
+            "Ordering",
+            "Building",
+            "Baking",
+            "Implementing"
+        ],
+        "correctAnswer": "Baking",
+        "explanation": "The computational process of analyzing the scene geometry to create the **Nav Mesh** data—which defines the walkable surfaces for AI agents—is referred to as **Baking**."
+    },
+    {
+        "question": "Obstacle avoidance is how Nav Mesh Agents:",
+        "options": [
+            "Avoid collisions with other Nav Mesh Agents and geometry",
+            "Use static obstacles to limit Nav Mesh Agents' movement",
+            "Use scripted behavior of Nav Mesh Agents to duck and jump",
+            "Fold the Nav Mesh to deter agents' movements"
+        ],
+        "correctAnswer": "Avoid collisions with other Nav Mesh Agents and geometry",
+        "explanation": "The **obstacle avoidance** system is a set of rules and algorithms that enables Nav Mesh Agents to dynamically steer and adjust their paths to **avoid colliding with each other** and certain other dynamic obstacles (like moving rigidbodies) in real-time."
+    },
+    {
+        "question": "Which of the following best describes the function of a Nav Mesh?",
+        "options": [
+            "Defines walkable surfaces for Nav Mesh Agents",
+            "Establishes player-restricted areas",
+            "Establishes player-restricted areas",
+            "Culls Nav Mesh Agent visibility by line of sight"
+        ],
+        "correctAnswer": "Defines walkable surfaces for Nav Mesh Agents",
+        "explanation": "A **Nav Mesh** (Navigation Mesh) is a generated data structure that outlines the **walkable areas** within a scene, allowing AI agents (Nav Mesh Agents) to calculate paths and move intelligently through the environment."
+    },
+    {
+        "question": "Which method does not return a value?",
+        "options": [
+            "void Start()",
+            "bool IsAlive()",
+            "public class Player()",
+            "public class Player()"
+        ],
+        "correctAnswer": "void Start()",
+        "explanation": "The keyword **void** indicates that a method (like `Start()` or `Update()`) does **not return a value**. Methods with other return types (like `bool`, `int`, `string`, or `Vector3`) are expected to return a value of that specified type."
+    },
+    {
+        "question": "Which of the following sequences best describes how you would create an Animator component on an object?",
+        "options": [
+            "Click on the Components button and choose Layouts > Animator",
+            "Shift-click on an object in the scene and choose Animations > Animator",
+            "Click on the Components button and choose Animations > Animator Controller",
+            "Click on the Add Components button and choose Miscellaneous > Animator"
+        ],
+        "correctAnswer": "Click on the Add Components button and choose Miscellaneous > Animator",
+        "explanation": "In the Inspector window of a GameObject, you click the **Add Component** button, navigate to the component category (often **Miscellaneous** for the Animator), and select **Animator**."
+    },
+    {
+        "question": "In order to define new virtual input axes, you need to configure the key mapping in the:",
+        "options": [
+            "User input script",
+            "Inspector",
+            "Keyboard Values",
+            "Input Manager"
+        ],
+        "correctAnswer": "Input Manager",
+        "explanation": "The **Input Manager** (found in Project Settings) is where you configure and define abstract virtual axes (like 'Horizontal' or 'Jump') and map them to specific physical inputs (keyboard keys, mouse buttons, controller axes)."
+    },
+    {
+        "question": "The Awake method is called when:",
+        "options": [
+            "A script is loaded",
+            "Meshes are loaded",
+            "An animation starts",
+            "The physics are calculated"
+        ],
+        "correctAnswer": "A script is loaded",
+        "explanation": "The **Awake** method is part of Unity's script lifecycle and is called only once for the entire lifetime of the script instance, specifically when the **script is loaded** (or instantiated), even before `Start()`."
+    },
+    {
+        "question": "When enabled, which Collider property allows GameObjects to pass through the Collider?",
+        "options": [
+            "Use Gravity",
+            "Non-Physic material",
+            "Is Trigger",
+            "Is Kinematic"
+        ],
+        "correctAnswer": "Is Trigger",
+        "explanation": "When the **Is Trigger** checkbox on a Collider component is enabled, the collider no longer acts as a solid physical object, allowing other colliders to **pass through** it. Instead, it generates a trigger event that can be captured in code (e.g., `OnTriggerEnter`)."
+    },
+    {
+        "question": "In game design, non-player characters are:",
+        "options": [
+            "Computer-controlled",
+            "Only in role playing games",
+            "Controlled by other players",
+            "Always enemies"
+        ],
+        "correctAnswer": "Computer-controlled",
+        "explanation": "**Non-Player Characters (NPCs)** are any characters in a game that are **controlled by the game's AI** (**computer-controlled**) rather than by a human player."
+    },
+    {
+        "question": "A floating point variable is distinguished by what letter immediately following the number?",
+        "options": [
+            "v",
+            "x",
+            "f",
+            "h"
+        ],
+        "correctAnswer": "f",
+        "explanation": "In C#, a literal numerical value must have the suffix **f** (e.g., `3.14f`) to be explicitly treated as a **float** data type, differentiating it from a `double` (which is the default for floating-point literals without the suffix)."
+    },
+    {
+        "question": "Dragging an Animator Controller onto a GameObject in the Inspector creates an:",
+        "options": [
+            "Animator component",
+            "Instanced Prefab nest",
+            "Animation clip instance",
+            "Animation component"
+        ],
+        "correctAnswer": "Animator component",
+        "explanation": "When you drag an Animator Controller asset onto a GameObject, Unity automatically adds and configures the necessary **Animator component** on that GameObject, and assigns the dropped controller to it."
+    },
+    {
+        "question": "Besides Exit Time, transition conditions can be driven by:",
+        "options": [
+            "Interactions",
+            "Parameters",
+            "Animators",
+            "Conditionality"
+        ],
+        "correctAnswer": "Parameters",
+        "explanation": "In an Animator Controller, transitions between states are driven by either the default **Exit Time** or manually defined **Parameters** (like Bools, Floats, Ints, or Triggers), which are set by scripts to control the state machine logic."
+    },
+    {
+        "question": "In a particle system of smoke, which property is used to change from dense black, to semi-transparent gray, and finally white?",
+        "options": [
+            "Change Color by Duration",
+            "Color Over Lifetime",
+            "Inherit Light From Parent",
+            "Random between Constants"
+        ],
+        "correctAnswer": "Color Over Lifetime",
+        "explanation": "The **Color Over Lifetime** module allows you to define a color gradient that a particle follows throughout its existence, making it perfect for effects like smoke that change color and opacity (alpha) from birth to death."
+    },
+    {
+        "question": "Circle, Edge, Box, and Cone are examples of:",
+        "options": [
+            "Light Cookies",
+            "Camera Framing",
+            "Emitter Shapes",
+            "Mesh Primitives"
+        ],
+        "correctAnswer": "Emitter Shapes",
+        "explanation": "In Unity's particle system (Shuriken), **Circle, Edge, Box, and Cone** are types of **Emitter Shapes** used to define the volume or area from which particles are generated."
+    },
+    {
+        "question": "The Shape section of a particle system defines the geometry of the:",
+        "options": [
+            "Forces",
+            "Player Field",
+            "Emitter",
+            "Particles"
+        ],
+        "correctAnswer": "Emitter",
+        "explanation": "The **Shape** module in the Shuriken particle system controls the geometric form (e.g., cone, sphere, box) of the **Emitter**, determining where particles are born within the system's space."
+    },
+    {
+        "question": "Which Emit From option allows particles to originate from anywhere within the emitter geometry?",
+        "options": [
+            "Volume",
+            "Base Shell",
+            "Volume Shell",
+            "Base"
+        ],
+        "correctAnswer": "Volume",
+        "explanation": "When the Shape module is set to **Volume**, particles are generated from random points throughout the entire interior **volume** of the emitter's defined shape (e.g., inside a box or sphere)."
+    },
+    {
+        "question": "To create an effect showing multiple particles spawning from the originals, you would use a:",
+        "options": [
+            "Sub-emitter",
+            "Particle splitter",
+            "Child-branch",
+            "Cloned system"
+        ],
+        "correctAnswer": "Sub-emitter",
+        "explanation": "A **Sub-emitter** is a separate particle system attached to a parent system. It allows the original particles to trigger the spawning of new, different particles upon specific events, such as when the originals are born, die, or collide (e.g., a burst of sparks when a fire particle dies)."
+    },
+    {
+        "question": "What is the effect applied to the Soundeffects group called?",
+        "options": [
+            "Snapshot",
+            "Attenuation",
+            "Flange",
+            "Lowpass"
+        ],
+        "correctAnswer": "Flange",
+        "explanation": "The image likely shows an Audio Mixer with an effect applied. **Flange** is a time-based audio effect (flanging) that creates a 'sweeping' sound by mixing two identical signals, one of which is slightly delayed, and is one of the built-in effects available on an Audio Mixer Group."
+    },
+    {
+        "question": "To simulate the echoing and distortion of a type of sound environment such as cave, arena, or forest, which of the following audio components would be the best option to use?",
+        "options": [
+            "Flange Filters",
+            "Soundscapes",
+            "Reverb Zones",
+            "Audio Listeners"
+        ],
+        "correctAnswer": "Reverb Zones",
+        "explanation": "**Reverb Zones** are volume components that apply a realistic and adjustable **reverb** (echoing and environmental distortion) effect to sounds based on the listener's position within that volume, simulating spaces like caves, rooms, or arenas."
+    },
+    {
+        "question": "To make a sound play over and over, which of the following needs to be checked?",
+        "options": [
+            "Replay",
+            "Continuous",
+            "Looping",
+            "Repeating"
+        ],
+        "correctAnswer": "Looping",
+        "explanation": "The **Looping** property on an Audio Source component, when enabled, causes the audio clip to automatically restart and **play repeatedly** from the beginning after it has finished."
+    },
+    {
+        "question": "To modify the volume of an audio clip, the clip must be applied to:",
+        "options": [
+            "The amplitude of an audio mixer",
+            "An audio source component",
+            "An audio clip modifier",
+            "A sound properties component"
+        ],
+        "correctAnswer": "An audio source component",
+        "explanation": "The **Audio Source component** is the primary component used to play audio clips in a scene. It contains properties like **Volume** and Pitch that are used to modify the playback of the assigned audio clip."
+    },
+    {
+        "question": "Which method gets a reference to a component on a GameObject?",
+        "options": [
+            "GetComponent",
+            "FindComponent",
+            "GameObject.Find",
+            "Component.reference"
+        ],
+        "correctAnswer": "GetComponent",
+        "explanation": "The **GetComponent<T>()** method is the standard way in C# scripting to retrieve a reference to a component of a specific type (represented by `<T>`) that is attached to the same GameObject as the script."
+    },
+    {
+        "question": "In this line of code, which of these does not set playerPosition to 0,0,0? Vector3 playerPosition = _________;",
+        "options": [
+            "Vector3.zero",
+            "Vector3 (0)",
+            "new Vector3 (0,0,0)",
+            "new Vector3.default"
+        ],
+        "correctAnswer": "Vector3 (0)",
+        "explanation": "The static properties `Vector3.zero` and the constructor `new Vector3(0,0,0)` both correctly set the vector to the origin (0,0,0). `Vector3(0)` is not a valid way to initialize a `Vector3` in C#."
+    },
+    {
+        "question": "A __________ executes a set of instructions and can either return a value or not return a value.",
+        "options": [
+            "Method",
+            "Subroutine",
+            "Variable",
+            "Pragma"
+        ],
+        "correctAnswer": "Method",
+        "explanation": "A **Method** (or function) is a block of code that **executes a sequence of instructions**. Its definition can include a return type (e.g., `int`, `bool`) for functions that return a value, or `void` for functions that do not return a value."
+    },
+    {
+        "question": "This Transition Parameter type is reset by the controller when consumed by a transition:",
+        "options": [
+            "Float",
+            "Integer",
+            "Bool",
+            "Trigger"
+        ],
+        "correctAnswer": "Trigger",
+        "explanation": "A **Trigger** is a special parameter type in the Animator that is designed to be instantly reset to false by the Animator Controller immediately after it is **consumed** (used) to execute a state transition. It is typically used for one-shot events like an attack or a jump."
+    },
+    {
+        "question": "To create this placeholder for animation in the Animator Window, you would first right-click in any open area. Your next action would then be to choose:",
+        "options": [
+            "Make > New",
+            "New from Blend Tree",
+            "Create > Empty",
+            "Create > State"
+        ],
+        "correctAnswer": "Create > Empty",
+        "explanation": "The full sequence to create a new, unassigned state is to right-click in the Animator window and choose **Create > State > Empty**. This creates a placeholder state to which you can later assign an animation clip."
+    },
+    {
+        "question": "In which UI component would you use a Sprite?",
+        "options": [
+            "Raw Image",
+            "Texture",
+            "Image",
+            "Button"
+        ],
+        "correctAnswer": "Image",
+        "explanation": "The **Image** UI component is designed to display a **Sprite** asset. The Raw Image component is generally used to display a Texture asset instead."
+    },
+    {
+        "question": "What method is called when this button object is clicked?",
+        "options": [
+            "Runtime Only",
+            "AudioSource.Play",
+            "Button.Play",
+            "Player.OnClick"
+        ],
+        "correctAnswer": "AudioSource.Play",
+        "explanation": "Based on the image showing an Audio Source component dragged into the OnClick list and the function set to `AudioSource.Play()`, the **AudioSource.Play** method is the one executed when the button is clicked, starting the playback of the sound."
+    },
+    {
+        "question": "In the image shown, what has caused the change in property names of the Rect Transform?",
+        "options": [
+            "Moving the pivot",
+            "Splitting the anchor",
+            "Choosing Screen Space",
+            "Adding a slider"
+        ],
+        "correctAnswer": "Splitting the anchor",
+        "explanation": "When the anchors are **split** (meaning the minimum and maximum anchors are set to different values), the **Rect Transform** properties change from position/width/height to Left, Right, Top, and Bottom offsets, which are relative to the anchor's edges."
+    },
+    {
+        "question": "Some of the available options for the Transition property of a button are:",
+        "options": [
+            "Sprite Swap and Color Tint",
+            "Sprite Tint and Animator",
+            "Animator and Animation",
+            "Color Over Life and None"
+        ],
+        "correctAnswer": "Sprite Swap and Color Tint",
+        "explanation": "The **Transition** property on the Unity Button component determines the visual effect when the button is interacted with. Standard options include **Color Tint** (changes the color) and **Sprite Swap** (changes the displayed sprite)."
+    },
+    {
+        "question": "Which component allows the canvas to resize with a display?",
+        "options": [
+            "Event System",
+            "Canvas Transform",
+            "Rect Transform",
+            "Canvas Scaler"
+        ],
+        "correctAnswer": "Canvas Scaler",
+        "explanation": "The **Canvas Scaler** component, attached to the root Canvas, controls the overall scale and pixel density of the UI. It can be set to scale with the screen size (Scale With Screen Size) to ensure the UI element positions and sizes are consistent across different display resolutions."
+    },
+    {
+        "question": "Android, web, and iOS are some of the supported platforms for:",
+        "options": [
+            "Performance Monitoring",
+            "Rapid Sync",
+            "Unity Cloud Build",
+            "Unity Ads"
+        ],
+        "correctAnswer": "Unity Cloud Build",
+        "explanation": "**Unity Cloud Build** is a service that automatically compiles and builds your project for various supported platforms (like **Android**, **Web**, and **iOS**) in the cloud after a code commit, rather than requiring the build process to be run locally."
+    },
+    {
+        "question": "Differentiate between Rewarded and Simple Ads:",
+        "options": [
+            "Rewarded Ads provide more money per click",
+            "Simple Ads are unlimited",
+            "Rewarded Ads cannot be skipped by default",
+            "Simple Ads are static images"
+        ],
+        "correctAnswer": "Rewarded Ads cannot be skipped by default",
+        "explanation": "**Rewarded Ads** are a monetization type that typically provides the user with an in-game reward for watching a full-screen video ad. By design, these ads are usually non-skippable (**cannot be skipped by default**) to ensure the user fully engages before receiving the reward."
+    },
+    {
+        "question": "Which identifier is used to link a project data feed to Unity Analytics?",
+        "options": [
+            "Scene Name",
+            "Project Name",
+            "ID Certificate",
+            "Project ID"
+        ],
+        "correctAnswer": "Project ID",
+        "explanation": "The **Project ID** is a unique identifier assigned to a Unity project and is used to establish the connection for sending and collecting data through services like **Unity Analytics** and Unity Ads."
+    },
+    {
+        "question": "In order to utilize Unity Cloud Build, your project must be synced to:",
+        "options": [
+            "A source control repository",
+            "Unity Asset Server",
+            "An external hard drive",
+            "Network attached storage"
+        ],
+        "correctAnswer": "A source control repository",
+        "explanation": "Unity Cloud Build works by monitoring a connected **source control repository** (like Git, Mercurial, or SVN). When code is pushed to the repository, the service detects the change and automatically triggers a new build."
+    },
+    {
+        "question": "An image for an Image component must be imported as this type:",
+        "options": [
+            "PNG",
+            "Texture",
+            "Alpha",
+            "Sprite"
+        ],
+        "correctAnswer": "Sprite",
+        "explanation": "For an image to be correctly used in a Unity UI **Image component**, its Texture Type setting in the Inspector must be set to **Sprite (2D and UI)** during import."
+    }
+]

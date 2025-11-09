@@ -1,0 +1,453 @@
+[
+    {
+        "question": "What is the primary purpose of a critique in video game development?",
+        "options": [
+            "To criticize individuals on their team",
+            "To provide constructive feedback on work to improve quality and foster collaboration",
+            "To assign blame for problems",
+            "To delay project schedules"
+        ],
+        "correctAnswer": "To provide constructive feedback on work to improve quality and foster collaboration",
+        "explanation": "Critiques in game development are structured feedback sessions designed to improve work quality, share knowledge, and maintain a collaborative team environment focused on the project's success."
+    },
+    {
+        "question": "What does a Non-Disclosure Agreement (NDA) protect?",
+        "options": [
+            "Employee vacation time",
+            "Confidential company information, trade secrets, and intellectual property from unauthorized disclosure",
+            "Only physical assets",
+            "Marketing materials only"
+        ],
+        "correctAnswer": "Confidential company information, trade secrets, and intellectual property from unauthorized disclosure",
+        "explanation": "An NDA is a legally binding contract that prevents individuals from sharing confidential information, game mechanics, design documents, code, and other proprietary information with unauthorized parties."
+    },
+    {
+        "question": "What is Intellectual Property (IP) in game development?",
+        "options": [
+            "Physical game cartridges",
+            "Creations of the mind including game design, code, art, music, story, and characters that are protected by law",
+            "Only source code",
+            "Only game artwork"
+        ],
+        "correctAnswer": "Creations of the mind including game design, code, art, music, story, and characters that are protected by law",
+        "explanation": "Intellectual Property encompasses all creative and technical work produced during game development, protected through copyrights, trademarks, patents, and trade secrets."
+    },
+    {
+        "question": "Why is communication important in game development teams?",
+        "options": [
+            "It's not important",
+            "To share jokes only",
+            "To align vision, solve problems collaboratively, and coordinate work across different departments",
+            "To report on hours worked"
+        ],
+        "correctAnswer": "To align vision, solve problems collaboratively, and coordinate work across different departments",
+        "explanation": "Effective communication ensures that designers, artists, programmers, and other team members work toward the same goals and can quickly address technical and creative challenges."
+    },
+    {
+        "question": "What is a common job title for someone who oversees game development?",
+        "options": [
+            "Data Analyst",
+            "Producer",
+            "Accountant",
+            "Custodian"
+        ],
+        "correctAnswer": "Producer",
+        "explanation": "A Producer oversees the entire development process, manages budgets, schedules, resources, and coordinates efforts across all disciplines to ensure the game is delivered on time and within budget."
+    },
+    {
+        "question": "What are the primary responsibilities of a Game Programmer?",
+        "options": [
+            "Creating 3D models",
+            "Developing software, writing code, implementing game mechanics and systems",
+            "Designing game levels",
+            "Marketing the game"
+        ],
+        "correctAnswer": "Developing software, writing code, implementing game mechanics and systems",
+        "explanation": "Game Programmers write the code that brings games to life, working with designers and artists to implement mechanics, physics, AI, rendering systems, and ensure smooth gameplay."
+    },
+    {
+        "question": "What is the role of a Game Designer?",
+        "options": [
+            "Only creating artwork",
+            "Writing all game code",
+            "Conceptualizing and planning game mechanics, story, levels, and player experience",
+            "Managing finances"
+        ],
+        "correctAnswer": "Conceptualizing and planning game mechanics, story, levels, and player experience",
+        "explanation": "Game Designers create the blueprint for games, defining how players interact with the game, what challenges they face, and the overall vision and experience."
+    },
+    {
+        "question": "What is the responsibility of a Game Artist?",
+        "options": [
+            "Writing all the game code",
+            "Creating visual assets including 3D models, textures, animations, and visual effects",
+            "Only managing schedules",
+            "Testing for bugs"
+        ],
+        "correctAnswer": "Creating visual assets including 3D models, textures, animations, and visual effects",
+        "explanation": "Game Artists create all visual content including character models, environments, animations, particle effects, and UI art that make games look and feel good."
+    },
+    {
+        "question": "What does a Quality Assurance (QA) Tester do?",
+        "options": [
+            "Programs all game code",
+            "Tests games to find bugs, balance issues, and ensure quality before release",
+            "Only designs levels",
+            "Creates marketing materials"
+        ],
+        "correctAnswer": "Tests games to find bugs, balance issues, and ensure quality before release",
+        "explanation": "QA Testers systematically play through games, identify technical issues, balance problems, and provide feedback to developers to improve the final product."
+    },
+    {
+        "question": "What is professionalism in game development?",
+        "options": [
+            "Only wearing formal clothes",
+            "Maintaining ethical standards, meeting deadlines, respecting NDAs, and collaborating effectively",
+            "Never asking questions",
+            "Working alone"
+        ],
+        "correctAnswer": "Maintaining ethical standards, meeting deadlines, respecting NDAs, and collaborating effectively",
+        "explanation": "Professionalism in game development includes respecting confidentiality agreements, delivering quality work on time, working well with others, and maintaining ethical practices."
+    },
+    {
+        "question": "What is the purpose of version control in game development?",
+        "options": [
+            "To make work slower",
+            "To track code and asset changes, enable collaboration, and prevent data loss",
+            "Only for programmers",
+            "To delete old files"
+        ],
+        "correctAnswer": "To track code and asset changes, enable collaboration, and prevent data loss",
+        "explanation": "Version control systems (like Git) allow multiple team members to work on the same project safely, track changes, and revert to previous versions if needed."
+    },
+    {
+        "question": "How should you handle receiving critical feedback?",
+        "options": [
+            "Take it personally and get defensive",
+            "Listen carefully, ask for clarification, and use it to improve your work",
+            "Ignore it completely",
+            "Report the person giving feedback"
+        ],
+        "correctAnswer": "Listen carefully, ask for clarification, and use it to improve your work",
+        "explanation": "Professional feedback is valuable for improvement. The best approach is to receive it openly, understand the reasoning, and apply it to create better work."
+    },
+    {
+        "question": "What is the importance of documentation in game development?",
+        "options": [
+            "It's unnecessary",
+            "To record design decisions, technical approaches, and procedures for team reference and continuity",
+            "Only for management",
+            "To slow down development"
+        ],
+        "correctAnswer": "To record design decisions, technical approaches, and procedures for team reference and continuity",
+        "explanation": "Documentation helps teams maintain consistency, onboard new members, troubleshoot issues, and preserve knowledge about the game's design and systems."
+    },
+    {
+        "question": "What is a common challenge in remote game development teams?",
+        "options": [
+            "Having too much communication",
+            "Maintaining effective communication and coordination across time zones",
+            "Meetings being too short",
+            "Having too much time together"
+        ],
+        "correctAnswer": "Maintaining effective communication and coordination across time zones",
+        "explanation": "Remote teams must use appropriate tools, establish clear documentation, schedule regular meetings, and ensure everyone stays informed despite physical distance."
+    },
+    {
+        "question": "What should you do if you discover a security breach or confidential information leaking?",
+        "options": [
+            "Post it on social media",
+            "Ignore it",
+            "Immediately report it to your manager or appropriate authority",
+            "Tell colleagues but not management"
+        ],
+        "correctAnswer": "Immediately report it to your manager or appropriate authority",
+        "explanation": "Security breaches must be reported immediately to minimize damage and allow the company to respond appropriately to protect its intellectual property."
+    },
+    {
+        "question": "What is a typical game development cycle?",
+        "options": [
+            "Only programming",
+            "Pre-production, production, testing, and post-release support phases",
+            "Only creating artwork",
+            "Only planning"
+        ],
+        "correctAnswer": "Pre-production, production, testing, and post-release support phases",
+        "explanation": "Game development typically includes planning/pre-production, main development/production, quality assurance/testing, and ongoing support after launch."
+    },
+    {
+        "question": "What is the role of a Project Manager in game development?",
+        "options": [
+            "Only programming",
+            "Managing schedules, resources, tasks, and ensuring project stays on track and within budget",
+            "Creating artwork only",
+            "Testing only"
+        ],
+        "correctAnswer": "Managing schedules, resources, tasks, and ensuring project stays on track and within budget",
+        "explanation": "Project Managers coordinate efforts across teams, break down large projects into manageable tasks, monitor progress, and resolve issues to keep projects on schedule."
+    },
+    {
+        "question": "Why is team diversity important in game development?",
+        "options": [
+            "It's not important",
+            "Different perspectives lead to better creative solutions and broader appeal of games",
+            "All teams should be identical",
+            "It complicates communication"
+        ],
+        "correctAnswer": "Different perspectives lead to better creative solutions and broader appeal of games",
+        "explanation": "Diverse teams bring varied ideas, experiences, and viewpoints that lead to more innovative solutions and games that appeal to broader audiences."
+    },
+    {
+        "question": "What is crunch in game development?",
+        "options": [
+            "Eating snacks during work",
+            "Intense, extended work periods near release deadlines",
+            "A type of game",
+            "Regular work schedule"
+        ],
+        "correctAnswer": "Intense, extended work periods near release deadlines",
+        "explanation": "Crunch refers to working excessive hours near deadlines. While sometimes inevitable, excessive crunch can lead to burnout and reduced quality."
+    },
+    {
+        "question": "What is work-life balance in the context of game development careers?",
+        "options": [
+            "Working 24/7 on games",
+            "Maintaining healthy boundaries between work and personal time to prevent burnout",
+            "Never working outside office hours",
+            "Ignoring work completely outside the office"
+        ],
+        "correctAnswer": "Maintaining healthy boundaries between work and personal time to prevent burnout",
+        "explanation": "Work-life balance is important for long-term career sustainability, mental health, and creativity. Companies should support reasonable schedules and prevent excessive crunch."
+    },
+    {
+        "question": "What are soft skills in game development?",
+        "options": [
+            "Only technical programming skills",
+            "Communication, teamwork, problem-solving, and time management abilities",
+            "Only artistic skills",
+            "Only project management"
+        ],
+        "correctAnswer": "Communication, teamwork, problem-solving, and time management abilities",
+        "explanation": "Soft skills are non-technical abilities crucial for success, including how you work with others, communicate ideas, solve problems, and manage time."
+    },
+    {
+        "question": "What should you do if you disagree with a creative decision?",
+        "options": [
+            "Sabotage the project",
+            "Express your concerns professionally, listen to the reasoning, and support the final decision",
+            "Refuse to work",
+            "Spread negativity"
+        ],
+        "correctAnswer": "Express your concerns professionally, listen to the reasoning, and support the final decision",
+        "explanation": "Professional teams welcome input and discussion, but ultimately someone makes the decision. It's important to voice concerns constructively then support the team's direction."
+    },
+    {
+        "question": "What is mentorship in game development?",
+        "options": [
+            "Criticizing junior staff",
+            "More experienced developers guiding and teaching less experienced team members",
+            "Only during formal training",
+            "Never happening in games"
+        ],
+        "correctAnswer": "More experienced developers guiding and teaching less experienced team members",
+        "explanation": "Mentorship accelerates learning, helps junior developers grow their skills, and builds stronger team relationships through knowledge sharing and guidance."
+    },
+    {
+        "question": "What is a common ethical concern in game development?",
+        "options": [
+            "Making too many games",
+            "Respecting player privacy, avoiding predatory monetization, and ensuring game safety",
+            "All ethical concerns have been resolved",
+            "Ethics don't matter in games"
+        ],
+        "correctAnswer": "Respecting player privacy, avoiding predatory monetization, and ensuring game safety",
+        "explanation": "Modern game development includes ethical responsibilities such as protecting player data, avoiding manipulative monetization, and ensuring content safety."
+    },
+    {
+        "question": "What is a portfolio in game development?",
+        "options": [
+            "A boring document",
+            "A collection of your best work showcasing your skills and experience to potential employers",
+            "Only for artists",
+            "Unnecessary for jobs"
+        ],
+        "correctAnswer": "A collection of your best work showcasing your skills and experience to potential employers",
+        "explanation": "A strong portfolio demonstrates your abilities, creativity, technical skills, and experience. It's crucial for landing jobs in the game industry."
+    },
+    {
+        "question": "What should you include in a game development portfolio?",
+        "options": [
+            "Only one project",
+            "Game projects, contributions to team projects, code samples, artwork, and descriptions of your role",
+            "Only personal projects",
+            "No descriptions needed"
+        ],
+        "correctAnswer": "Game projects, contributions to team projects, code samples, artwork, and descriptions of your role",
+        "explanation": "A comprehensive portfolio should show diverse work, clearly explain what you contributed, and demonstrate your skills in your specialization."
+    },
+    {
+        "question": "What is networking in the game industry?",
+        "options": [
+            "Only for salespeople",
+            "Building professional relationships through conferences, online communities, and industry events",
+            "Computer networks only",
+            "Not important for careers"
+        ],
+        "correctAnswer": "Building professional relationships through conferences, online communities, and industry events",
+        "explanation": "Networking helps you learn about opportunities, share knowledge, find collaborators, and build relationships that advance your career."
+    },
+    {
+        "question": "What is the benefit of continuous learning in game development?",
+        "options": [
+            "No benefit",
+            "Technology evolves, new tools emerge, and staying current keeps your skills valuable",
+            "Skills never change",
+            "Experience is everything"
+        ],
+        "correctAnswer": "Technology evolves, new tools emerge, and staying current keeps your skills valuable",
+        "explanation": "Game development is rapidly evolving. Continuous learning through courses, reading documentation, and experimenting keeps your skills competitive."
+    },
+    {
+        "question": "What is a healthy approach to criticism of your work?",
+        "options": [
+            "Taking it as a personal attack",
+            "Viewing it as feedback to improve, separating criticism of work from criticism of self",
+            "Avoiding all criticism",
+            "Never asking for feedback"
+        ],
+        "correctAnswer": "Viewing it as feedback to improve, separating criticism of work from criticism of self",
+        "explanation": "Mature professionals understand that critiquing work is not personal attack—it's an opportunity to improve and create better products."
+    },
+    {
+        "question": "What is the importance of clear role definition in teams?",
+        "options": [
+            "Roles don't matter",
+            "Clear roles prevent confusion, enable accountability, and reduce duplicate work",
+            "Everyone should do everything",
+            "Roles make work harder"
+        ],
+        "correctAnswer": "Clear roles prevent confusion, enable accountability, and reduce duplicate work",
+        "explanation": "When everyone understands their responsibilities and who does what, teams work more efficiently and avoid gaps or overlapping efforts."
+    },
+    {
+        "question": "What is a potential consequence of violating an NDA?",
+        "options": [
+            "A warning only",
+            "Legal action, financial penalties, and damage to professional reputation",
+            "No consequences",
+            "Only verbal reprimand"
+        ],
+        "correctAnswer": "Legal action, financial penalties, and damage to professional reputation",
+        "explanation": "NDAs are legally binding. Violations can result in lawsuits, substantial fines, and lasting damage to your career reputation in the industry."
+    },
+    {
+        "question": "What is the role of feedback loops in team development?",
+        "options": [
+            "Waste of time",
+            "Regular feedback helps identify issues, improves processes, and keeps team members informed",
+            "Only for management",
+            "Should be avoided"
+        ],
+        "correctAnswer": "Regular feedback helps identify issues, improves processes, and keeps team members informed",
+        "explanation": "Continuous feedback enables teams to improve workflows, address problems quickly, and ensure everyone understands project status and expectations."
+    },
+    {
+        "question": "What is the importance of meeting deadlines in game development?",
+        "options": [
+            "Deadlines are just suggestions",
+            "Meeting deadlines maintains team trust, ensures release schedules, and demonstrates professionalism",
+            "Deadlines don't matter",
+            "You should always miss deadlines"
+        ],
+        "correctAnswer": "Meeting deadlines maintains team trust, ensures release schedules, and demonstrates professionalism",
+        "explanation": "Deadlines are critical for coordinating work, planning releases, maintaining publisher relationships, and demonstrating reliability."
+    },
+    {
+        "question": "What is a Tools Programmer in game development?",
+        "options": [
+            "Someone who sells tools",
+            "A programmer who creates software tools to streamline development for artists, designers, and other programmers",
+            "Only maintenance work",
+            "Someone who uses tools only"
+        ],
+        "correctAnswer": "A programmer who creates software tools to streamline development for artists, designers, and other programmers",
+        "explanation": "Tools Programmers create custom editors, pipelines, and utilities that make game development faster and more efficient for the entire team."
+    },
+    {
+        "question": "What is the importance of maintaining code quality?",
+        "options": [
+            "Code quality doesn't matter",
+            "Quality code is easier to maintain, debug, and scale; it reduces technical debt and bugs",
+            "Speed is always more important",
+            "Quality slows development"
+        ],
+        "correctAnswer": "Quality code is easier to maintain, debug, and scale; it reduces technical debt and bugs",
+        "explanation": "Well-written, clean code is easier for teams to understand, maintain, and extend. Poor code quality creates technical debt that slows future development."
+    },
+    {
+        "question": "What is the role of a Game Producer?",
+        "options": [
+            "Only creative decisions",
+            "Overseeing entire development, managing budget, schedule, resources, and coordinating all disciplines",
+            "Only programming",
+            "Only art direction"
+        ],
+        "correctAnswer": "Overseeing entire development, managing budget, schedule, resources, and coordinating all disciplines",
+        "explanation": "Producers are project leaders responsible for all aspects of game development, from initial planning through release and post-launch support."
+    },
+    {
+        "question": "What does 'agile' mean in game development?",
+        "options": [
+            "Only physical exercise",
+            "Iterative development methodology using sprints, regular feedback, and flexibility to adapt to changes",
+            "Fast development always",
+            "No planning needed"
+        ],
+        "correctAnswer": "Iterative development methodology using sprints, regular feedback, and flexibility to adapt to changes",
+        "explanation": "Agile development breaks work into short sprints, gathers feedback regularly, and adapts to changes rather than following strict predetermined plans."
+    },
+    {
+        "question": "What is the importance of diversity in game design perspectives?",
+        "options": [
+            "It doesn't matter",
+            "Different viewpoints create more inclusive, innovative games that appeal to broader audiences",
+            "All designers should think alike",
+            "Diversity complicates design"
+        ],
+        "correctAnswer": "Different viewpoints create more inclusive, innovative games that appeal to broader audiences",
+        "explanation": "When design teams include people from different backgrounds and experiences, they create games that appeal to and include more diverse players."
+    },
+    {
+        "question": "What should you do if you see someone violating company policy?",
+        "options": [
+            "Ignore it completely",
+            "Report it to appropriate authority to maintain integrity and company standards",
+            "Tell only your friends",
+            "Post it on social media"
+        ],
+        "correctAnswer": "Report it to appropriate authority to maintain integrity and company standards",
+        "explanation": "Professional responsibility includes maintaining standards and integrity by reporting policy violations through proper channels."
+    },
+    {
+        "question": "What is the value of peer code reviews?",
+        "options": [
+            "Waste of time",
+            "Catching bugs early, sharing knowledge, improving code quality, and ensuring standards",
+            "Only for new programmers",
+            "Should be avoided"
+        ],
+        "correctAnswer": "Catching bugs early, sharing knowledge, improving code quality, and ensuring standards",
+        "explanation": "Code reviews by team members catch issues before they become problems, spread knowledge across the team, and maintain consistent quality standards."
+    },
+    {
+        "question": "What is professional etiquette in remote game development?",
+        "options": [
+            "No etiquette needed remotely",
+            "Being on time for meetings, clear communication, respecting others' time, and maintaining professionalism online",
+            "Only in-person has etiquette",
+            "Etiquette is unnecessary"
+        ],
+        "correctAnswer": "Being on time for meetings, clear communication, respecting others' time, and maintaining professionalism online",
+        "explanation": "Remote professionalism includes reliable meeting attendance, clear written communication, respect for others' schedules, and appropriate online conduct."
+    }
+]

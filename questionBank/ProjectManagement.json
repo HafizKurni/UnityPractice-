@@ -1,0 +1,508 @@
+[
+    {
+        "question": "What is project management in game development?",
+        "options": [
+            "Only documentation",
+            "Planning, organizing, and controlling game development to deliver on time and within budget",
+            "Only scheduling",
+            "Team communication"
+        ],
+        "correctAnswer": "Planning, organizing, and controlling game development to deliver on time and within budget",
+        "explanation": "Project management coordinates all aspects of game development: people, resources, timeline, and budget."
+    },
+    {
+        "question": "What is the Project Iron Triangle?",
+        "options": [
+            "A shape in design",
+            "The relationship between Scope, Time, and Cost; changing one affects the others",
+            "Only for large projects",
+            "A scheduling tool"
+        ],
+        "correctAnswer": "The relationship between Scope, Time, and Cost; changing one affects the others",
+        "explanation": "The iron triangle shows how scope, time, and cost are interdependent; you can typically only optimize two."
+    },
+    {
+        "question": "What is scope in project management?",
+        "options": [
+            "The timeline",
+            "The defined features, content, and systems to be created",
+            "Only features",
+            "The budget"
+        ],
+        "correctAnswer": "The defined features, content, and systems to be created",
+        "explanation": "Scope defines what will be built; clear scope prevents feature creep and keeps projects on track."
+    },
+    {
+        "question": "What is a Work Breakdown Structure (WBS)?",
+        "options": [
+            "A team hierarchy",
+            "A hierarchical decomposition of project work into manageable tasks and deliverables",
+            "Only for large games",
+            "A budget document"
+        ],
+        "correctAnswer": "A hierarchical decomposition of project work into manageable tasks and deliverables",
+        "explanation": "WBS breaks complex work into smaller, estimable tasks, making planning and tracking more accurate."
+    },
+    {
+        "question": "What is Agile project management?",
+        "options": [
+            "Only for small teams",
+            "An iterative approach with flexible planning and continuous feedback",
+            "Only for software",
+            "Waterfall alternative"
+        ],
+        "correctAnswer": "An iterative approach with flexible planning and continuous feedback",
+        "explanation": "Agile enables rapid iteration and adaptation to changes, popular in modern game development."
+    },
+    {
+        "question": "What is Scrum?",
+        "options": [
+            "A rugby term",
+            "An agile framework with sprints, daily standups, and iterative development",
+            "Only a scheduling method",
+            "A team role"
+        ],
+        "correctAnswer": "An agile framework with sprints, daily standups, and iterative development",
+        "explanation": "Scrum is the most popular agile framework, organizing work into fixed time periods called sprints."
+    },
+    {
+        "question": "What is a Sprint in Scrum?",
+        "options": [
+            "A quick run",
+            "A fixed time period (typically 1-4 weeks) where the team completes planned work",
+            "Only for track events",
+            "A daily meeting"
+        ],
+        "correctAnswer": "A fixed time period (typically 1-4 weeks) where the team completes planned work",
+        "explanation": "Sprints provide rhythm and focus to development, typically lasting 2 weeks."
+    },
+    {
+        "question": "What is the Product Backlog in Scrum?",
+        "options": [
+            "Only completed tasks",
+            "An ordered list of features and requirements for the product",
+            "Only bugs",
+            "Development history"
+        ],
+        "correctAnswer": "An ordered list of features and requirements for the product",
+        "explanation": "The product backlog is the master list of work maintained by the Product Owner."
+    },
+    {
+        "question": "What is the Sprint Backlog?",
+        "options": [
+            "All remaining work",
+            "Items selected from the Product Backlog to be completed in the current sprint",
+            "Only testing tasks",
+            "Completed items"
+        ],
+        "correctAnswer": "Items selected from the Product Backlog to be completed in the current sprint",
+        "explanation": "The sprint backlog is the subset of product backlog items committed to for the current sprint."
+    },
+    {
+        "question": "What is a Daily Standup?",
+        "options": [
+            "Morning exercise",
+            "A brief daily meeting where team members share progress, plans, and blockers",
+            "Only for meetings",
+            "A project review"
+        ],
+        "correctAnswer": "A brief daily meeting where team members share progress, plans, and blockers",
+        "explanation": "Daily standups keep everyone aligned and identify issues early."
+    },
+    {
+        "question": "What is a Sprint Review?",
+        "options": [
+            "Feedback on the team",
+            "A meeting at the end of a sprint where the team demonstrates completed work to stakeholders",
+            "Only for managers",
+            "A planning meeting"
+        ],
+        "correctAnswer": "A meeting at the end of a sprint where the team demonstrates completed work to stakeholders",
+        "explanation": "Sprint reviews validate work and gather feedback for next iterations."
+    },
+    {
+        "question": "What is Sprint Planning?",
+        "options": [
+            "Team building",
+            "A meeting where the team selects backlog items and commits to sprint goals",
+            "Only scheduling",
+            "Resource allocation"
+        ],
+        "correctAnswer": "A meeting where the team selects backlog items and commits to sprint goals",
+        "explanation": "Sprint planning establishes what will be accomplished in the upcoming sprint."
+    },
+    {
+        "question": "What is the Product Owner role in Scrum?",
+        "options": [
+            "The manager",
+            "Responsible for the product vision, backlog prioritization, and stakeholder communication",
+            "Only a developer",
+            "QA lead"
+        ],
+        "correctAnswer": "Responsible for the product vision, backlog prioritization, and stakeholder communication",
+        "explanation": "The Product Owner ensures the team builds the right product according to business goals."
+    },
+    {
+        "question": "What is the Scrum Master role?",
+        "options": [
+            "A manager",
+            "Facilitates the Scrum process, removes blockers, and coaches the team",
+            "Only a developer",
+            "Project lead"
+        ],
+        "correctAnswer": "Facilitates the Scrum process, removes blockers, and coaches the team",
+        "explanation": "Scrum Masters ensure the team follows Scrum practices and help resolve impediments."
+    },
+    {
+        "question": "What is Waterfall project management?",
+        "options": [
+            "Only for streaming",
+            "A sequential approach where phases are completed one after another",
+            "Modern approach",
+            "Only for games"
+        ],
+        "correctAnswer": "A sequential approach where phases are completed one after another",
+        "explanation": "Waterfall is traditional; each phase must complete before the next starts."
+    },
+    {
+        "question": "What is version control in game development?",
+        "options": [
+            "Keeping track of game versions",
+            "A system tracking and managing changes to code and assets over time",
+            "Only for code",
+            "Backup system"
+        ],
+        "correctAnswer": "A system tracking and managing changes to code and assets over time",
+        "explanation": "Version control enables collaboration, change tracking, and history recovery."
+    },
+    {
+        "question": "What is Git?",
+        "options": [
+            "Only a company",
+            "A distributed version control system for tracking code and file changes",
+            "Only for software",
+            "A backup tool"
+        ],
+        "correctAnswer": "A distributed version control system for tracking code and file changes",
+        "explanation": "Git is the industry standard for version control enabling team collaboration."
+    },
+    {
+        "question": "What is a repository in version control?",
+        "options": [
+            "A storage facility",
+            "A centralized storage location for all project files and their version history",
+            "Only for databases",
+            "A backup"
+        ],
+        "correctAnswer": "A centralized storage location for all project files and their version history",
+        "explanation": "Repositories store all versions of project files enabling rollback and collaboration."
+    },
+    {
+        "question": "What is a commit in version control?",
+        "options": [
+            "A promise",
+            "A snapshot of changes saved with a descriptive message",
+            "Only for databases",
+            "A deployment"
+        ],
+        "correctAnswer": "A snapshot of changes saved with a descriptive message",
+        "explanation": "Commits record specific changes with context, allowing tracking of project evolution."
+    },
+    {
+        "question": "What is a branch in version control?",
+        "options": [
+            "A tree structure",
+            "A parallel line of development allowing independent work without affecting main code",
+            "Only for features",
+            "A copy"
+        ],
+        "correctAnswer": "A parallel line of development allowing independent work without affecting main code",
+        "explanation": "Branches enable multiple features to be developed simultaneously without conflicts."
+    },
+    {
+        "question": "What is a merge in version control?",
+        "options": [
+            "Combining teams",
+            "Integrating changes from one branch into another",
+            "Only combining code",
+            "A backup operation"
+        ],
+        "correctAnswer": "Integrating changes from one branch into another",
+        "explanation": "Merges bring together work from different branches, managing conflicts if they arise."
+    },
+    {
+        "question": "What is a milestone in project management?",
+        "options": [
+            "Only completion",
+            "A significant point in development marking progress or a deliverable",
+            "Only for large projects",
+            "An achievement"
+        ],
+        "correctAnswer": "A significant point in development marking progress or a deliverable",
+        "explanation": "Milestones track major progress points like alpha, beta, or gold master."
+    },
+    {
+        "question": "What is a deadline in project management?",
+        "options": [
+            "Only the end date",
+            "A fixed date by which work must be completed",
+            "Only for testing",
+            "A target goal"
+        ],
+        "correctAnswer": "A fixed date by which work must be completed",
+        "explanation": "Deadlines enforce schedules and help teams prioritize work."
+    },
+    {
+        "question": "What is resource allocation?",
+        "options": [
+            "Only hiring",
+            "Assigning people and equipment to tasks and phases",
+            "Only for money",
+            "Team organization"
+        ],
+        "correctAnswer": "Assigning people and equipment to tasks and phases",
+        "explanation": "Resource allocation ensures tasks have necessary people and tools."
+    },
+    {
+        "question": "What is a burn-down chart?",
+        "options": [
+            "A safety chart",
+            "A visual showing remaining work decreasing over a sprint or project",
+            "Only for meetings",
+            "A performance metric"
+        ],
+        "correctAnswer": "A visual showing remaining work decreasing over a sprint or project",
+        "explanation": "Burn-down charts track progress and help identify if sprint goals will be met."
+    },
+    {
+        "question": "What is velocity in Scrum?",
+        "options": [
+            "Team speed",
+            "The average amount of work a team completes per sprint used for estimation",
+            "Only a metric",
+            "Project pace"
+        ],
+        "correctAnswer": "The average amount of work a team completes per sprint used for estimation",
+        "explanation": "Velocity helps predict future sprint capacity and improves estimation accuracy."
+    },
+    {
+        "question": "What is scope creep?",
+        "options": [
+            "A type of bug",
+            "Uncontrolled expansion of project scope adding features beyond original plans",
+            "Only for large projects",
+            "Feature growth"
+        ],
+        "correctAnswer": "Uncontrolled expansion of project scope adding features beyond original plans",
+        "explanation": "Scope creep increases costs and delays; controlled change management is essential."
+    },
+    {
+        "question": "What is a risk in project management?",
+        "options": [
+            "Dangerous activity",
+            "An uncertain event that could impact project success",
+            "Only technical issues",
+            "Team conflict"
+        ],
+        "correctAnswer": "An uncertain event that could impact project success",
+        "explanation": "Risk management identifies potential issues early and develops mitigation strategies."
+    },
+    {
+        "question": "What is issue tracking?",
+        "options": [
+            "Tracking people",
+            "A system for recording, tracking, and resolving project problems and bugs",
+            "Only for bugs",
+            "Team management"
+        ],
+        "correctAnswer": "A system for recording, tracking, and resolving project problems and bugs",
+        "explanation": "Issue trackers (like Jira) organize problems and ensure they're addressed."
+    },
+    {
+        "question": "What is communication in project management?",
+        "options": [
+            "Only meetings",
+            "Exchanging information between team members and stakeholders to ensure alignment",
+            "Only for problems",
+            "Status reports"
+        ],
+        "correctAnswer": "Exchanging information between team members and stakeholders to ensure alignment",
+        "explanation": "Communication prevents misunderstandings and keeps everyone informed."
+    },
+    {
+        "question": "What is a stakeholder in project management?",
+        "options": [
+            "Team member",
+            "Anyone with an interest in or affected by the project's success",
+            "Only investors",
+            "Manager"
+        ],
+        "correctAnswer": "Anyone with an interest in or affected by the project's success",
+        "explanation": "Stakeholders include developers, managers, publishers, and players."
+    },
+    {
+        "question": "What is the critical path in scheduling?",
+        "options": [
+            "The main road",
+            "The longest sequence of dependent tasks determining minimum project duration",
+            "Only for large projects",
+            "The priority"
+        ],
+        "correctAnswer": "The longest sequence of dependent tasks determining minimum project duration",
+        "explanation": "Critical path analysis identifies which tasks directly impact the overall timeline."
+    },
+    {
+        "question": "What is dependency tracking?",
+        "options": [
+            "Team relationships",
+            "Monitoring which tasks depend on others being completed first",
+            "Only for large projects",
+            "Task hierarchy"
+        ],
+        "correctAnswer": "Monitoring which tasks depend on others being completed first",
+        "explanation": "Dependency tracking prevents tasks from starting before their prerequisites complete."
+    },
+    {
+        "question": "What is a retrospective in Scrum?",
+        "options": [
+            "Looking at past games",
+            "A meeting where the team reflects on the sprint and identifies improvements",
+            "Only for reviews",
+            "A planning meeting"
+        ],
+        "correctAnswer": "A meeting where the team reflects on the sprint and identifies improvements",
+        "explanation": "Retrospectives drive continuous improvement in team processes and practices."
+    },
+    {
+        "question": "What is documentation in project management?",
+        "options": [
+            "Only written records",
+            "Creating records of decisions, designs, and processes for knowledge sharing",
+            "Only technical specs",
+            "Keeping notes"
+        ],
+        "correctAnswer": "Creating records of decisions, designs, and processes for knowledge sharing",
+        "explanation": "Documentation preserves knowledge and helps onboard new team members."
+    },
+    {
+        "question": "What is a production pipeline?",
+        "options": [
+            "Manufacturing system",
+            "The workflow and processes for creating, testing, and deploying game features",
+            "Only for large studios",
+            "Quality control"
+        ],
+        "correctAnswer": "The workflow and processes for creating, testing, and deploying game features",
+        "explanation": "Production pipelines ensure consistency and efficiency in development."
+    },
+    {
+        "question": "What is budgeting in project management?",
+        "options": [
+            "Limiting spending",
+            "Estimating and allocating financial resources across project activities",
+            "Only for large projects",
+            "Cost control"
+        ],
+        "correctAnswer": "Estimating and allocating financial resources across project activities",
+        "explanation": "Budgeting ensures resources are available and spending stays controlled."
+    },
+    {
+        "question": "What is a kickoff meeting?",
+        "options": [
+            "A soccer event",
+            "An initial meeting establishing project goals, team roles, and expectations",
+            "Only for sports",
+            "A celebration"
+        ],
+        "correctAnswer": "An initial meeting establishing project goals, team roles, and expectations",
+        "explanation": "Kickoff meetings align everyone on project vision and expectations."
+    },
+    {
+        "question": "What is a status report?",
+        "options": [
+            "Team feedback",
+            "A periodic summary of project progress, issues, and upcoming work",
+            "Only for managers",
+            "Meeting notes"
+        ],
+        "correctAnswer": "A periodic summary of project progress, issues, and upcoming work",
+        "explanation": "Status reports keep stakeholders informed of project health."
+    },
+    {
+        "question": "What is change management in projects?",
+        "options": [
+            "Team changes",
+            "A process for evaluating, approving, and implementing requested changes",
+            "Only for large projects",
+            "Scope adjustment"
+        ],
+        "correctAnswer": "A process for evaluating, approving, and implementing requested changes",
+        "explanation": "Change management prevents chaos while allowing necessary adaptations."
+    },
+    {
+        "question": "What is quality assurance in project management?",
+        "options": [
+            "Only testing",
+            "Ensuring the product meets defined standards and customer expectations",
+            "Only for games",
+            "Bug fixing"
+        ],
+        "correctAnswer": "Ensuring the product meets defined standards and customer expectations",
+        "explanation": "QA processes verify the game works correctly and delivers intended experience."
+    },
+    {
+        "question": "What is continuous integration in development?",
+        "options": [
+            "Only testing",
+            "Frequently integrating code changes with automated testing to catch issues early",
+            "Only for large teams",
+            "Continuous updates"
+        ],
+        "correctAnswer": "Frequently integrating code changes with automated testing to catch issues early",
+        "explanation": "CI reduces integration problems by catching conflicts early."
+    },
+    {
+        "question": "What is deployment in project management?",
+        "options": [
+            "Team positioning",
+            "The process of releasing the game to players",
+            "Only for final release",
+            "Publishing"
+        ],
+        "correctAnswer": "The process of releasing the game to players",
+        "explanation": "Deployment includes beta releases, patches, and live launches."
+    },
+    {
+        "question": "What is post-launch support?",
+        "options": [
+            "Marketing",
+            "Ongoing maintenance, bug fixes, and updates after game release",
+            "Only for MMOs",
+            "Community management"
+        ],
+        "correctAnswer": "Ongoing maintenance, bug fixes, and updates after game release",
+        "explanation": "Post-launch support keeps players engaged and addresses issues."
+    },
+    {
+        "question": "What is project closure?",
+        "options": [
+            "Cancelling the project",
+            "The final phase where the project is formally concluded and lessons are documented",
+            "Only at the end",
+            "Team disbandment"
+        ],
+        "correctAnswer": "The final phase where the project is formally concluded and lessons are documented",
+        "explanation": "Closure includes post-mortems and documentation to capture learnings."
+    },
+    {
+        "question": "What is conflict resolution in team management?",
+        "options": [
+            "Team arguments",
+            "Addressing disagreements to reach productive solutions",
+            "Only for large teams",
+            "Avoiding issues"
+        ],
+        "correctAnswer": "Addressing disagreements to reach productive solutions",
+        "explanation": "Healthy conflict resolution strengthens teams and improves decisions."
+    }
+]
