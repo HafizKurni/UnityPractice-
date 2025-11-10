@@ -14,6 +14,45 @@
             background-color: #4f46e5; /* Indigo 600 */
             border-radius: 4px;
         }
+        /* Custom styles for Flashcard Mode */
+        .card-flip {
+            perspective: 1000px;
+            cursor: pointer;
+        }
+        .card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+        .is-flipped .card-inner {
+            transform: rotateY(180deg);
+        }
+        .card-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden; /* Safari */
+            backface-visibility: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 2rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .card-front {
+            background-color: #e0e7ff; /* Indigo 100 */
+            border: 2px solid #6366f1; /* Indigo 500 */
+        }
+        .card-back {
+            background-color: #d1fae5; /* Green 100 */
+            border: 2px solid #34d399; /* Green 400 */
+            transform: rotateY(180deg);
+        }
     </style>
 </head>
 <body class="bg-gray-100 min-h-screen p-4 sm:p-8">
@@ -23,28 +62,96 @@
             <h1 class="text-3xl font-bold text-indigo-700">Unity Development Quiz (Unity Version 2022.3)</h1>
             <p class="text-gray-500 mt-1">Select a quiz category or generate a mixed-topic quiz.</p>
         </header>
-
+        
         <div id="quiz-setup" class="space-y-6">
-            <h2 class="text-xl font-semibold text-gray-700">Select Quiz Mode</h2>
+            <h2 class="text-xl font-semibold text-gray-700">Select Mode & Category</h2>
             
-            <div id="category-selection-form" class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-6 sm:space-y-0 sm:space-x-4 p-4 bg-gray-50 rounded-lg shadow-inner border border-gray-200">
-                
-                <label for="category-dropdown" class="font-medium text-gray-700 w-full sm:w-auto">Category:</label>
-                <select id="category-dropdown" class="flex-grow py-2 px-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 text-gray-800 bg-white">
-                    </select>
-
-                <label for="question-count-input" class="font-medium text-gray-700">Count:</label>
-                <input type="number" id="question-count-input" value="10" min="1" class="w-20 py-2 px-3 border border-gray-300 rounded-lg text-center text-gray-800 focus:ring-indigo-500 focus:border-indigo-500">
-                
-                <button id="start-category-quiz" 
-                        class="py-2 px-4 bg-indigo-600 text-white text-sm font-semibold rounded-lg shadow-md hover:bg-indigo-700 transition duration-300">
-                    Start Category Quiz
+            <div class="flex border-b border-gray-300">
+                <button id="tab-quiz" class="px-4 py-2 text-sm font-medium border-b-2 border-indigo-600 text-indigo-600 bg-gray-50 transition duration-150">
+                    Quiz Mode
+                </button>
+                <button id="tab-flashcard" class="px-4 py-2 text-sm font-medium border-b-2 border-transparent text-gray-500 hover:text-indigo-600 hover:border-indigo-300 transition duration-150">
+                    Flashcard Mode
                 </button>
             </div>
-            <button id="start-mixed-quiz" class="w-full py-3 px-6 bg-green-600 text-white font-semibold rounded-lg shadow-md hover:bg-green-700 transition duration-300">
-                Start Mixed 60-Question Quiz (Random Topics)
+
+            <div id="mode-content-container">
+
+                <div id="quiz-mode-content" class="space-y-6">
+                    <div id="category-selection-form" class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-3 sm:space-y-0 sm:space-x-4 p-4 bg-gray-50 rounded-lg shadow-inner border border-gray-200">
+                        
+                        <label for="category-dropdown" class="font-medium text-gray-700 w-full sm:w-auto whitespace-nowrap">Category:</label>
+                        <select id="category-dropdown" class="flex-grow py-2 px-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 text-gray-800 bg-white">
+                            </select>
+
+                        <label for="question-count-input" class="font-medium text-gray-700 whitespace-nowrap">Count:</label>
+                        <input type="number" id="question-count-input" value="10" min="1" class="w-20 py-2 px-3 border border-gray-300 rounded-lg text-center text-gray-800 focus:ring-indigo-500 focus:border-indigo-500">
+                        
+                        <button id="start-category-quiz" 
+                                class="py-2 px-4 bg-indigo-600 text-white text-sm font-semibold rounded-lg shadow-md hover:bg-indigo-700 transition duration-300 whitespace-nowrap">
+                            Start Quiz
+                        </button>
+                    </div>
+
+                    <button id="start-mixed-quiz" class="w-full py-3 px-6 bg-green-600 text-white font-semibold rounded-lg shadow-md hover:bg-green-700 transition duration-300">
+                        Start Mixed 60-Question Quiz (Random Topics)
+                    </button>
+                </div>
+
+                <div id="flashcard-mode-content" class="space-y-6 hidden">
+                    
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-3 sm:space-y-0 sm:space-x-4 p-4 bg-gray-50 rounded-lg shadow-inner border border-gray-200">
+                        <label for="flashcard-category-dropdown" class="font-medium text-gray-700 w-full sm:w-auto whitespace-nowrap">Category:</label>
+                        <select id="flashcard-category-dropdown" class="flex-grow py-2 px-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 text-gray-800 bg-white">
+                            </select>
+                        <button id="start-flashcard-session" 
+                                class="py-2 px-4 bg-purple-600 text-white text-sm font-semibold rounded-lg shadow-md hover:bg-purple-700 transition duration-300 whitespace-nowrap">
+                            Start Flashcards
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        
+        <div id="flashcard-container" class="hidden">
+            <div class="flex justify-between items-center mb-6 pb-2 border-b">
+                <p class="text-lg font-medium text-gray-700">Card <span id="current-card-index">0</span> of <span id="total-card-count">0</span></p>
+                <p class="text-lg font-medium text-purple-600" id="flashcard-category-label"></p>
+            </div>
+            
+            <div id="flashcard-card" class="card-flip h-64 mb-6" onclick="document.getElementById('flashcard-card').classList.toggle('is-flipped')">
+                <div class="card-inner">
+                    <div class="card-face card-front">
+                        <span class="text-xs font-semibold uppercase text-indigo-700 mb-2">Question</span>
+                        <p id="card-question-text" class="text-xl font-bold text-gray-800"></p>
+                        <span class="mt-4 text-xs text-indigo-500 italic">Click to reveal answer</span>
+                    </div>
+                    <div class="card-face card-back">
+                        <span class="text-xs font-semibold uppercase text-green-700 mb-2">Answer</span>
+                        <p id="card-answer-text" class="text-xl font-bold text-gray-800"></p>
+                        <div id="card-explanation-area" class="mt-4 pt-4 border-t border-green-400 max-h-20 overflow-y-auto w-full">
+                            <h4 class="text-sm font-semibold text-green-800">Explanation:</h4>
+                            <p id="card-explanation-text" class="text-sm text-gray-600"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex space-x-4">
+                <button id="prev-card" class="flex-grow py-3 bg-gray-400 text-white font-semibold rounded-lg shadow-md hover:bg-gray-500 transition duration-300">
+                    Previous
+                </button>
+                <button id="next-card" class="flex-grow py-3 bg-purple-600 text-white font-semibold rounded-lg shadow-md hover:bg-purple-700 transition duration-300">
+                    Next Card
+                </button>
+            </div>
+
+            <button id="end-flashcard-session" class="mt-4 w-full py-2 text-sm text-gray-600 hover:text-red-500 transition duration-300">
+                End Session and Return to Setup
             </button>
         </div>
+
 
         <div id="quiz-container" class="hidden">
             <div class="flex justify-between items-center mb-6 pb-2 border-b">
@@ -74,7 +181,12 @@
         <div id="quiz-completion" class="hidden text-center p-10 bg-green-50 rounded-lg shadow-md">
             <h2 class="text-2xl font-bold text-green-700 mb-4">Quiz Complete! 🎉</h2>
             <p class="text-xl text-gray-600 mb-6">Your Final Score: <span id="final-score" class="font-extrabold text-3xl text-green-900"></span> / <span id="final-total"></span></p>
-            <button id="restart-quiz" class="py-2 px-4 bg-indigo-600 text-white font-semibold rounded-lg shadow-md hover:bg-indigo-700 transition duration-300" onclick="window.location.reload();">
+            
+            <button onclick="
+                document.getElementById('quiz-completion').classList.add('hidden');
+                document.getElementById('quiz-setup').classList.remove('hidden');
+            " 
+            class="py-2 px-4 bg-indigo-600 text-white font-semibold rounded-lg shadow-md hover:bg-indigo-700 transition duration-300">
                 Back to Category Selection
             </button>
         </div>
@@ -82,7 +194,7 @@
 <script>
     // --- CONSTANTS ---
     const MAX_MIXED_QUESTIONS = 60; 
-    const DEFAULT_QUESTION_COUNT = 40; // New default count
+    const DEFAULT_QUESTION_COUNT = 40; 
 
     // Hardcode the list of all JSON files to fetch here:
     const hardcodedJsonFiles = [
@@ -101,7 +213,8 @@
         "ProjectManagement.json",
         "Services.json",
         "UnityDevMock2025.json",
-        "UserInterface.json"
+        "UserInterface.json",
+        "Quizez.json"
     ];
 
     // --- QUIZ STATE ---
@@ -110,6 +223,12 @@
     let currentQuestionIndex = 0;
     let score = 0;
     let questionOrder = [];
+
+    // --- FLASHCARD STATE ---
+    let flashcardQuestions = [];
+    let flashcardIndex = 0;
+    let flashcardMode = false;
+
 
     // --- DOM Elements ---
     const quizSetupEl = document.getElementById('quiz-setup');
@@ -124,15 +243,33 @@
     const totalQCountEl = document.getElementById('total-q-count');
     const quizScoreEl = document.getElementById('quiz-score');
     const quizCompletionEl = document.getElementById('quiz-completion');
-    const finalScoreEl = document.getElementById('final-score');
-    const finalTotalEl = document.getElementById('final-total');
     const startMixedQuizBtn = document.getElementById('start-mixed-quiz');
-    const restartQuizBtn = document.getElementById('restart-quiz');
     
-    // NEW DOM REFERENCES
+    // Quiz Mode Elements
     const categoryDropdown = document.getElementById('category-dropdown');
     const countInput = document.getElementById('question-count-input');
     const startCategoryQuizBtn = document.getElementById('start-category-quiz');
+    const quizModeContent = document.getElementById('quiz-mode-content');
+    
+    // Flashcard Mode Elements
+    const flashcardModeContent = document.getElementById('flashcard-mode-content');
+    const flashcardCategoryDropdown = document.getElementById('flashcard-category-dropdown');
+    const startFlashcardSessionBtn = document.getElementById('start-flashcard-session');
+    const flashcardContainer = document.getElementById('flashcard-container');
+    const cardQuestionText = document.getElementById('card-question-text');
+    const cardAnswerText = document.getElementById('card-answer-text');
+    const cardExplanationText = document.getElementById('card-explanation-text');
+    const currentCardIndexEl = document.getElementById('current-card-index');
+    const totalCardCountEl = document.getElementById('total-card-count');
+    const flashcardCard = document.getElementById('flashcard-card');
+    const prevCardBtn = document.getElementById('prev-card');
+    const nextCardBtn = document.getElementById('next-card');
+    const endFlashcardSessionBtn = document.getElementById('end-flashcard-session');
+    const flashcardCategoryLabel = document.getElementById('flashcard-category-label');
+
+    // Tab Elements
+    const tabQuiz = document.getElementById('tab-quiz');
+    const tabFlashcard = document.getElementById('tab-flashcard');
 
     
     // --- UTILITY FUNCTIONS ---
@@ -145,22 +282,16 @@
         return array; 
     }
 
-    /**
-     * Converts a filename into a clean category title, handling CamelCase and separating letters from numbers.
-     */
     const getCategoryTitle = (filename) => {
         return filename
             .replace(/\.json$/, '')
-            // 1. Separate CamelCase: FolderAmaze3002 -> Folder Amaze3002
             .replace(/([A-Z])/g, ' $1') 
-            // 2. Separate letters from numbers: Amaze3002 -> Amaze 3002
             .replace(/([a-zA-Z])(\d)/g, '$1 $2')
             .trim();
     };
 
     // --- ASYNCHRONOUS DATA LOADING FUNCTIONS ---
     
-    /** Fetches and caches the questions for a single category. */
     const fetchCategoryQuestions = async (filename) => {
         const categoryTitle = getCategoryTitle(filename);
         if (questionBankCache[categoryTitle]) {
@@ -183,58 +314,161 @@
         }
     };
 
-    const initializeSetup = async () => {
-    categoryDropdown.innerHTML = '<option value="">Loading...</option>';
-    
-    // 1. Fetch all files concurrently
-    const categoryPromises = hardcodedJsonFiles.map(filename => fetchCategoryQuestions(filename));
-    await Promise.all(categoryPromises);
+    // --- QUIZ SETUP AND MODE MANAGEMENT ---
 
-    // 2. Clear loading message and populate dropdown
-    categoryDropdown.innerHTML = '';
-    
-    if (Object.keys(questionBankCache).length === 0) {
-        categoryDropdown.innerHTML = '<option value="">Error Loading Categories</option>';
-        return;
-    }
-    
-    let firstCategoryTitle = null;
-
-    Object.keys(questionBankCache).forEach(categoryTitle => {
-        const questions = questionBankCache[categoryTitle];
-        const count = questions.length;
-        
-        const option = document.createElement('option');
-        option.value = categoryTitle;
-        
-        // --- MODIFIED LINE HERE ---
-        // Display the name and the total count (SumNumber)
-        option.textContent = `${categoryTitle} (${count})`; 
-        // --------------------------
-        
-        option.setAttribute('data-max', count); // Store max count in the option
-        categoryDropdown.appendChild(option);
-        
-        if (!firstCategoryTitle) {
-            firstCategoryTitle = categoryTitle;
+    const switchMode = (mode) => {
+        if (mode === 'quiz') {
+            tabQuiz.classList.add('border-indigo-600', 'text-indigo-600', 'bg-gray-50');
+            tabQuiz.classList.remove('border-transparent', 'text-gray-500', 'hover:text-indigo-600', 'hover:border-indigo-300');
+            tabFlashcard.classList.remove('border-indigo-600', 'text-indigo-600', 'bg-gray-50');
+            tabFlashcard.classList.add('border-transparent', 'text-gray-500', 'hover:text-indigo-600', 'hover:border-indigo-300');
+            quizModeContent.classList.remove('hidden');
+            flashcardModeContent.classList.add('hidden');
+            flashcardMode = false;
+        } else if (mode === 'flashcard') {
+            tabFlashcard.classList.add('border-indigo-600', 'text-indigo-600', 'bg-gray-50');
+            tabFlashcard.classList.remove('border-transparent', 'text-gray-500', 'hover:text-indigo-600', 'hover:border-indigo-300');
+            tabQuiz.classList.remove('border-indigo-600', 'text-indigo-600', 'bg-gray-50');
+            tabQuiz.classList.add('border-transparent', 'text-gray-500', 'hover:text-indigo-600', 'hover:border-indigo-300');
+            flashcardModeContent.classList.remove('hidden');
+            quizModeContent.classList.add('hidden');
+            flashcardMode = true;
         }
-    });
-    
-    // 3. Set up event listeners for single category quiz and mixed quiz
-    startCategoryQuizBtn.onclick = handleCategoryStart;
-    startMixedQuizBtn.onclick = handleMixedQuizStart;
-    
-    // 4. Update max input field when the dropdown changes
-    categoryDropdown.addEventListener('change', updateCountInputMax);
-    
-    // Set initial max value for the first category and default count to 40
-    if (firstCategoryTitle) {
-        countInput.value = DEFAULT_QUESTION_COUNT;
-        updateCountInputMax();
     }
-};
+
+    const initializeSetup = async () => {
+        // Set initial state
+        categoryDropdown.innerHTML = '<option value="">Loading...</option>';
+        flashcardCategoryDropdown.innerHTML = '<option value="">Loading...</option>';
+        countInput.value = DEFAULT_QUESTION_COUNT;
+        switchMode('quiz'); // Start in Quiz Mode
+
+        // 1. Fetch all files concurrently
+        const categoryPromises = hardcodedJsonFiles.map(filename => fetchCategoryQuestions(filename));
+        await Promise.all(categoryPromises);
+
+        // 2. Clear loading message
+        categoryDropdown.innerHTML = '';
+        flashcardCategoryDropdown.innerHTML = '';
+        
+        if (Object.keys(questionBankCache).length === 0) {
+            categoryDropdown.innerHTML = '<option value="">Error Loading Categories</option>';
+            flashcardCategoryDropdown.innerHTML = '<option value="">Error Loading Categories</option>';
+            return;
+        }
+        
+        let firstCategoryTitle = null;
+
+        Object.keys(questionBankCache).forEach(categoryTitle => {
+            const questions = questionBankCache[categoryTitle];
+            const count = questions.length;
+            
+            // Populate Quiz Dropdown
+            const quizOption = document.createElement('option');
+            quizOption.value = categoryTitle;
+            quizOption.textContent = `${categoryTitle} (${count})`; 
+            quizOption.setAttribute('data-max', count); 
+            categoryDropdown.appendChild(quizOption);
+
+            // Populate Flashcard Dropdown
+            const cardOption = document.createElement('option');
+            cardOption.value = categoryTitle;
+            cardOption.textContent = `${categoryTitle} (${count} cards)`; 
+            flashcardCategoryDropdown.appendChild(cardOption);
+            
+            if (!firstCategoryTitle) {
+                firstCategoryTitle = categoryTitle;
+            }
+        });
+        
+        // 3. Set up listeners
+        tabQuiz.onclick = () => switchMode('quiz');
+        tabFlashcard.onclick = () => switchMode('flashcard');
+        
+        startCategoryQuizBtn.onclick = handleCategoryStart;
+        startMixedQuizBtn.onclick = handleMixedQuizStart;
+        startFlashcardSessionBtn.onclick = handleFlashcardStart;
+
+        categoryDropdown.addEventListener('change', updateCountInputMax);
+        
+        // Set initial max value for the first category
+        if (firstCategoryTitle) {
+            countInput.value = DEFAULT_QUESTION_COUNT;
+            updateCountInputMax();
+        }
+
+        endFlashcardSessionBtn.onclick = () => {
+            flashcardContainer.classList.add('hidden');
+            quizSetupEl.classList.remove('hidden');
+        };
+    };
     
-    /** Updates the Max attribute and current value of the question count input field. */
+    // --- FLASHCARD LOGIC ---
+
+    const handleFlashcardStart = () => {
+        const categoryTitle = flashcardCategoryDropdown.value;
+        if (!categoryTitle) {
+            alert("Please select a category to start the flashcard session.");
+            return;
+        }
+
+        const questions = questionBankCache[categoryTitle];
+        if (!questions || questions.length === 0) {
+            alert("This category has no questions loaded.");
+            return;
+        }
+
+        // Prepare flashcards: deep copy and shuffle
+        flashcardQuestions = JSON.parse(JSON.stringify(questions));
+        shuffleArray(flashcardQuestions);
+        flashcardIndex = 0;
+
+        // Update UI
+        flashcardMode = true;
+        quizSetupEl.classList.add('hidden');
+        flashcardContainer.classList.remove('hidden');
+        flashcardCategoryLabel.textContent = `Category: ${categoryTitle}`;
+        
+        loadFlashcard();
+    }
+
+    const loadFlashcard = () => {
+        if (flashcardIndex < 0) {
+            flashcardIndex = 0;
+        } else if (flashcardIndex >= flashcardQuestions.length) {
+            flashcardIndex = flashcardQuestions.length - 1;
+        }
+
+        const card = flashcardQuestions[flashcardIndex];
+
+        // Reset flip state
+        flashcardCard.classList.remove('is-flipped');
+
+        // Update card text
+        cardQuestionText.textContent = card.question;
+        cardAnswerText.textContent = card.correctAnswer;
+        
+        // Handle optional explanation
+        const explanation = card.explanation || "No detailed explanation provided for this question.";
+        cardExplanationText.textContent = explanation;
+        document.getElementById('card-explanation-area').style.display = card.explanation ? 'block' : 'none';
+
+
+        // Update index count
+        currentCardIndexEl.textContent = flashcardIndex + 1;
+        totalCardCountEl.textContent = flashcardQuestions.length;
+
+        // Update navigation buttons state
+        prevCardBtn.disabled = flashcardIndex === 0;
+        nextCardBtn.disabled = flashcardIndex === flashcardQuestions.length - 1;
+
+        prevCardBtn.onclick = () => { flashcardIndex--; loadFlashcard(); };
+        nextCardBtn.onclick = () => { flashcardIndex++; loadFlashcard(); };
+    }
+
+
+    // --- QUIZ LOGIC (Largely Unchanged) ---
+
     const updateCountInputMax = () => {
         const selectedOption = categoryDropdown.options[categoryDropdown.selectedIndex];
         if (!selectedOption) return;
@@ -244,22 +478,19 @@
         countInput.max = maxCount;
         countInput.min = Math.min(1, maxCount); 
         
-        // Check current value against new max/min limits and default value
         let currentValue = parseInt(countInput.value);
         
         if (currentValue > maxCount) {
             countInput.value = maxCount;
         } else if (currentValue < 1 || isNaN(currentValue)) {
-            countInput.value = Math.min(1, maxCount); // Always default to at least 1
+            countInput.value = Math.min(1, maxCount);
         }
         
-        // If current value is small, set it back towards the preferred default (40) if possible
         if (currentValue === 1 || currentValue === 10) {
              countInput.value = Math.min(DEFAULT_QUESTION_COUNT, maxCount);
         }
     };
 
-    /** Handles starting a quiz for the currently selected category based on input count. */
     const handleCategoryStart = () => {
         const categoryTitle = categoryDropdown.value;
         if (!categoryTitle) {
@@ -272,7 +503,6 @@
         let count = parseInt(countInput.value);
         const max = parseInt(countInput.max);
         
-        // Validation and adjustment
         if (isNaN(count) || count < 1) {
             count = 1;
             countInput.value = 1;
@@ -282,11 +512,9 @@
             alert(`Requested count (${count}) exceeds available questions. Starting with the maximum available (${max}).`);
         }
 
-        // Prepare quiz questions (deep copy and shuffle)
         let quizQuestions = JSON.parse(JSON.stringify(questions));
         shuffleArray(quizQuestions);
         
-        // Trim the list to the desired count
         quizQuestions = quizQuestions.slice(0, count);
 
         if (quizQuestions.length > 0) {
@@ -297,7 +525,6 @@
     };
 
 
-    /** Handles starting the Mixed Quiz (still max 60 questions). */
     const handleMixedQuizStart = async () => {
         let allQuestions = [];
         
@@ -316,8 +543,6 @@
 
         startQuiz(mixedQuestions);
     };
-
-    // --- QUIZ FLOW FUNCTIONS (startQuiz, loadQuestion, handleAnswer, showCompletionScreen remain unchanged) ---
 
     const startQuiz = (questions) => {
         currentQuizQuestions = questions;
@@ -345,20 +570,16 @@
         const actualIndex = questionOrder[currentQuestionIndex];
         const q = currentQuizQuestions[actualIndex];
 
-        // Reset UI
         optionsContainerEl.innerHTML = '';
         resultAreaEl.classList.add('hidden');
         resultAreaEl.classList.remove('border-red-500', 'border-green-500');
         nextQuestionBtn.classList.add('hidden');
         currentQIndexEl.textContent = currentQuestionIndex + 1;
 
-        // Set question text
         questionTextEl.textContent = q.question;
         
-        // Shuffle options for added randomness
         const shuffledOptions = shuffleArray([...q.options]);
 
-        // Create option buttons
         shuffledOptions.forEach((option, index) => {
             const button = document.createElement('button');
             button.textContent = option;
